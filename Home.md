@@ -1,1 +1,3 @@
-Welcome to the alba wiki!
+Actualmente nuestros wiki esta en http://dev.pressenter.com.ar/alba/
+
+Ayudanos a migrarlo a GitHub!
