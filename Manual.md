@@ -141,7 +141,7 @@ Recomendaciones iniciales
 
    2. Interfaz de ALBA.
 
-        2.1. 2.1 La pantalla principal de ALBA.
+        2.1. La pantalla principal de ALBA.
         2.2. Los elementos más importantes de las pantallas.
 
               2.2.1. El menú desplegable.
