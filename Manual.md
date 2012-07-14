@@ -354,17 +354,17 @@ Capítulo 1. Instalación del programa
 
    Los requerimientos del servidor son:
 
-     * Procesador Pentiun III
-     * Ram 256
+     * Procesador: Pentium III
+     * Memoria RAM: 256
 
    Nota: Los requerimientos de hardware del servidor, son
    relativos a la cantidad de terminales.
 
    Los requerimientos para la terminal son:
 
-     * Procesador Pentiun II en adelante.
-     * Ram 128 en adelante (recomendado)
-     * Resolución 800 x 600 mínima (recomendado 1024 x 768)
+     * Procesador : Pentium II en adelante.
+     * Memoria RAM : 128 en adelante (recomendado)
+     * Resolución : 800 x 600 mínima (recomendado 1024 x 768)
      __________________________________________________________
 
 1.1.2. Requerimientos de software
@@ -392,284 +392,26 @@ Capítulo 1. Instalación del programa
 
 1.1.3. Instalación
 
-   La instalación puede realizarse de manera manual o automática.
+   La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.
      __________________________________________________________
 
-1.1.3.1. Instalación Automática:
+Si ud. ya tiene instalada la aplicacion, pot favor revise la documentación para Actualizacion.(!!)
 
-   El sistema cuenta con un instalador para simplificar el proceso
-   a los usuarios con menos experiencia. Para su utilización debe
-   realizar los siguientes pasos:
-
-   I) Descargue el instalador desde:
-
-   http://www.proyectoalba.com.ar/alba-installer/dist/install/alba
-   _loader.txt
-
-   II) Una vez descargado, renómbrelo reemplazando la extensión
-   txt por php. El nombre del archivo descargado será entonces
-   alba_loader.php
-
-   III) Suba este archivo a su servidor (por ftp, sftp, etc).
-
-   IV) Para lanzar la instalación automática ejecute:
-   http://su_servidor/su_directorio/alba_loader.php
-
-   V) El programa de instalación descargará los archivos
-   necesarios, hará verificaciones sobre la existencia de los
-   programas requeridos y los permisos de escritura. Debe
-   completar información sobre: servidor, usuario, contraseña y
-   nombre de la base de datos.
-
-   VI) En el momento de visualizar el ingreso al sistema, recuerde
-   que los datos por defecto son: Usuario -> admin Contraseña ->
-   admin
      __________________________________________________________
 
-1.1.3.2. Instalación Manual
+En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql? sobre una distribución de GNU/Linux Debian o Ubuntu. La idea es tener una versión desde el repositorio GitHub?, para poder instalarlo de forma local en su computadora.
 
-   Es posible hacer una instalación manual del sistema. Para ello
-   es necesario seguir los siguientes pasos:
+Básicamente el proceso de la instalación desde cero consta de 3 pasos:
 
-   1) Obtenga el código fuente.
+    Obtener el código fuente
+    Crear los archivos de configuración
+    Cargar una base de datos inicial 
 
-   Puede hacerlo bajando el archivo de una versión liberada o de
-   la que se encuentra en desarrollo por SVN.
 
-   (Desde:
-   http://alba.pressenter.com.ar/cgi-bin/trac.cgi/wiki/ObtenerElCo
-   digo puede hacerlo.)
-
-   2) Si obtuvo el código de una versión definida, descomprima el
-   archivo descargado en un directorio accesible vía web. Si
-   desacargó la versión del SVN procure hacerlo también en el
-   directorio sugerido:/var/www/educacion/
-
-   En caso de tener que descomprimir el archivo alba-1.0X.tar.gz
-   descomprímalo con el siguiente comando:
-
-   tar xvzf alba-1.0X.tar.gz
-
-   Si descargó el alba-1.0X.tar.bz2 con este otro: tar xvjf
-   alba-1.0X.tar.bz2
-
-   Esto creará un nuevo directorio dentro de educacion y, a los
-   efectos de este instructivo, siempre llamaremos a este
-   directorio creado "alba". Se obtendrá entonces :
-   /var/www/educacion/alba
-
-   Luego de la descompresión pueden verse dos directorios
-   considerados principales (alba y dist) entre otros.
-
-      ft@ntbk:/var/www/educacion/alba$ ls -l
-      drwxr-xr-x 14 ft ft 4096  2006-06-27 14:21 alba
-      drwxr-xr-x 10 ft ft 4096  2006-06-27 14:35 dist
-      -rw-r--r-- 10 ft ft 16474 2006-06-27 14:35 index.php
-      drwxr-xr-x 10 ft ft 4096  2006-06-27 14:35 installer
-
-   3) Verifique los links simbólicos
-
-   Un link symfofy que apunte a dist/symfony-0.6.x/data/ en el
-   directorio alba/data.
-
-   Este link se visualizará de la siguiente forma:
-
-  ft@ntbk:/var/www/educacion/alba$ ls -l alba/data
-  drwxr-xr-x 3 ft ft 4096 2006-04-07 14:21 model
-  drwxr-xr-x 3 ft ft 4096 2006-04-07 14:21 plugins
-  drwxr-xr-x 3 ft ft 4096 2006-06-27 14:21 sql
-  lrwxrwxrwx 1 ft ft   30 2006-06-27 14:21 symfony -> ../../dist/symfony
--0.6.2/data/ -->
-
-   Los links pake, phing y symfony/lib desde el dist
-   respectivamente, en el directorio alba/lib :
-
-   Estos link, se deben visualizar de esta manera:/
-
-    ft@ntbk:/var/www/educacion/alba$ ls -l alba/lib
-    drwxr-xr-x 5 ft ft 4096 2006-06-27 14:21 model
-    lrwxrwxrwx 1 ft ft   15 2006-04-07 14:21 pake -> ../../dist/pake
-    lrwxrwxrwx 1 ft ft   24 2006-04-07 14:21 phing -> ../../dist/phing.s
-andbox
-    drwxr-xr-x 3 ft ft 4096 2006-04-07 14:21 plugins
-    lrwxrwxrwx 1 ft ft   29 2006-06-27 14:21 symfony -> ../../dist/symfo
-ny-0.6.2/lib/
-
-   4) Instale y configure la Base de Datos.
-
-   Debe acceder al directorio /var/www/educacion/alba/data/sql/
-   para utilizar tres archivos que facilitarán la tarea.
-
-   Para poder realizar los puntos siguientes debe tener los
-   permisos necesarios en el Mysql y conocer el usuario y
-   contraseña de su servidor, caso contrario solicítelo a su
-   administrador.
-
-   a) Cree la base de datos:
-
-    ft@ntbk:/var/www/educacion/alba/data/sql$ mysql -u root < create-db.
-sql
-
-   b) Cree las tablas:
-
-     ft@ntbk:/var/www/educacion/alba/data/sql$ mysql -u root alba < sche
-ma.sql
-
-   Aquí usted puede seleccionar insertar los datos iniciales o los
-   datos de ejemplo.
-
-   c) Inserte los datos:
-
-   Iniciales:
-    ft@ntbk:/var/www/educacion/alba/data/sql$ mysql -u root alba < datos
-_desde_cero.sql
-
-   o
-
-   Ejemplo:
-
-    ft@ntbk:/var/www/educacion/alba/data/sql$ mysql -u root alba < datos
-_ejemplo.sql
-
-   Este ejemplo fue desarrollado utilizando el usuario root sin
-   contraseña, en caso de tener una contraseña agregue el
-   parámetro -p.
-
-   5) Edite los archivos de configuración de la aplicación:
-
-   Los archivo .dist contienen una configuración predeterminada,
-   que será necesario cambiar. Actualmente visualizará los
-   siguientes archivos:
-
-    ft@ntbk:/var/www/educacion/alba$ ls -l alba/config/
-    -rw-r--r-- 1 ft ft   290 2006-04-07 14:19 apache.conf.dist
-    -rw-r--r-- 1 ft ft     9 2006-04-07 14:19 config.php
-    -rw-r--r-- 1 ft ft   119 2006-04-07 14:19 databases.yml.dist
-    -rw-r--r-- 1 ft ft  1968 2006-04-07 14:19 propel.ini.dist
-    -rw-r--r-- 1 ft ft    22 2006-04-07 14:19 properties.ini
-    -rw-r--r-- 1 ft ft    33 2006-04-07 14:19 rsync_exclude.txt
-    -rw-r--r-- 1 ft ft 24324 2006-06-27 14:20 schema.xml
-    -rw-r--r-- 1 ft ft   116 2006-04-07 14:19 schema.xml.sample
-
-   Edite el archivo databases.yml.dist cambiando la linea 5 por
-   los datos correspondientes a su servidor.
-
-    ft@ntbk:/var/www/educacion/alba$ cat -n alba/config/databases.yml
-    1  all:
-    2    propel:
-    3      class:          sfPropelDatabase
-    4      param:
-    5        dsn:          mysql://USERDB:PASSDB@SERVER/DBNAME
-    6        datasource: alba
-
-   Edite el archivo propel.ini.dist cambiando las líneas 4 y 5 por
-   los datos correspondientes a su servidor.
-
-    ft@ntbk:/var/www/educacion/alba$ cat -n alba/config/propel.ini.dist
-    1  propel.targetPackage       = model
-    2  propel.project             = alba
-    3  propel.database            = mysql
-    4  propel.database.createUrl  = mysql://USERDB:PASSDB@SERVER/
-    5  propel.database.url        = mysql://USERDB:PASSDB@SERVER/DBNAME
-    6
-    7  propel.addGenericAccessors = true
-    8  propel.addGenericMutators  = true
-    9  propel.addTimeStamp        = false
-
-   6) Renombre los siguientes archivos ya editados retirando el
-   .dist:
-
-   databases.yml: debe contener los datos de conexión a la base
-
-   propel.ini: debe contener los paths correctos
-
-   7) Compruebe que en el directorio alba/web exista un link
-   llamado sf apuntando a data/symfony/web/sf/
-
-   Nota: Si el sistema corre en un directorio diferente del
-   wwwroot (por ejemplo en un directorio de usuario /~ft) se debe
-   agregar un Alias en la configuración de Apache ya que de otra
-   forma /sf no es alcanzable por el servidor web.
-
-   El directorio alba/web con el link creado quedará de la
-   siguiente forma:
-
-    ft@ntbk:/var/www/educacion/alba$ ls -l -a alba/web/
-    drwxr-xr-x  3 ft ft 4096 2006-06-27 14:21 css
-    -rw-r--r--  1 ft ft   27 2006-04-07 14:21 error.php
-    -rw-r--r--  1 ft ft  613 2006-04-07 14:21 .htaccess.dist
-    drwxr-xr-x  3 ft ft 4096 2006-06-27 14:21 images
-    -rw-r--r--  1 ft ft  377 2006-04-07 14:21 index.php
-    drwxr-xr-x  4 ft ft 4096 2006-06-27 14:21 js
-    -rw-r--r--  1 ft ft  375 2006-04-07 14:21 principal_dev.php
-    -rw-r--r--  1 ft ft   24 2006-04-07 14:21 robots.txt
-    lrwxrwxrwx  1 ft ft   23 2006-04-07 14:21 sf -> ../data/symfony/web/
-sf/
-    -rw-r--r--  1 ft ft  391 2006-04-07 14:21 unavailable.html
-    drwxr-xr-x  4 ft ft 4096 2006-04-07 14:21 uploads
-
-   Dé permisos a los usuarios en los siguientes directorios:
-
-    ft@ntbk:/var/www/educacion/alba$ chmod 777 alba/cache
-    ft@ntbk:/var/www/educacion/alba$ chmod 777 alba/log
-    ft@ntbk:/var/www/educacion/alba$ chmod 777 alba/web/uploads
-    ft@ntbk:/var/www/educacion/alba$ chmod 777 alba/web/tmp
-
-   Cree en el directorio /var/www/educacion/alba un link llamado
-   public_html apuntando a /var/www/educacion/alba/alba/web
-
-    ft@ntbk:/var/www/educacion/alba$ ln -s /var/www/educacion/alba/alba/
-web public_html
-
-   10) Renombre el archivo .htaccess.dist dentro de alba/web
-   quitando la extensión .dist , y edítelo cambiando en la línea
-   17 REWRITE_PATH por /alba/public_html/index.php
-
-   En el archivo original, estos datos figuran de la siguiente
-   manera:
-
-    ft@ntbk:/var/www/educacion/alba$ cat -n alba/web/.htaccess
-    1  Options +FollowSymLinks +ExecCGI
-    2
-    3  < IfModule mod_rewrite.c>
-    4    RewriteEngine On
-    5
-    6    # we skip all files with .something
-    7    RewriteCond %{REQUEST_URI} \..+$
-    8    RewriteCond %{REQUEST_URI} !\.html$
-    9    RewriteRule .* - [L]
-    10
-    11    # we check if the .html version is here (caching)
-    12    RewriteRule ^$ index.html [QSA]
-    13    RewriteRule ^([^.]+)$ $1.html [QSA]
-    14    RewriteCond %{REQUEST_FILENAME} !-f
-    15
-    16    # no, so we redirect to our front web controller
-    17    RewriteRule ^(.*)$ REWRITE_PATH/index.php [QSA,L]
-    18  < /IfModule>
-    19
-    20  # big crash from our front web controller
-    21  ErrorDocument 500 "< h2>Application error< /h2>symfony
-    application failed to start properly"
-
-   11) Por medio del navegador ingrese al sistema ALBA. En el
-   ejemplo propuesto el ingreso se realizaría a través de
-   http://su_servidor/alba/public_html/principal_dev.php
-
-   12) En el momento de visualizar el ingreso al sistema, recuerde
-   que los datos por defecto son: Usuario --> admin Contraseña -->
-   admin.
-
-   NOTA: Para un ambiente de producción se recomienda apuntar la
-   raíz web (wwwroot) al directorio web del symfony
-   (/var/www/educacion/alba/alba/web/). En caso de no contar con
-   el acceso a la configuración de su servidor web, puede aumentar
-   el nivel de seguridad generando un archivo .htaccess para
-   restringir el acceso a otros directorios. Se recuerda a los
-   usuarios, que se trata de una versión beta.
+   
      __________________________________________________________
 
-1.2. Instalación en Windows
+1.2. Instalación en Windows 
 
    Nota: Recordamos que el sistema fue probado en la versión XP.
      __________________________________________________________
@@ -678,7 +420,7 @@ web public_html
 
    Los requerimientos del servidor son:
 
-     * Procesador Pentiun III
+     * Procesador Pentium III
      * Ram 256
 
    Nota: Los requerimientos de hardware del servidor, son
@@ -686,7 +428,7 @@ web public_html
 
    Los requerimientos para la terminal son:
 
-     * Procesador Pentiun II en adelante
+     * Procesador Pentium II en adelante
      * Ram 128 en adelante (recomendado)
      * Resolución 800 x 600 mínima (recomendado 1024 x 768)
      __________________________________________________________
