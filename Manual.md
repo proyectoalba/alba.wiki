@@ -420,6 +420,7 @@ Suponiendo que la instalación se realizará en /var/www, debemos tener en cuent
 
 
 **Descargar el código fuente** Desde el repositorio de _GitHub_
+
 _(si tiene pensado participar del desarrollo)_
 
 La siguiente tarea a realizar es obtener el código fuente desde el repositorio de _GitHub_, estando parados en el directorio /var/www debemos escribir:
@@ -427,6 +428,7 @@ La siguiente tarea a realizar es obtener el código fuente desde el repositorio 
      ftoledo@ntbkragnarok:/var/www$ sudo git clone git://github.com/proyectoalba/alba.git alba
 
 **Desde el paquete comprimido en GitHub **
+
 _(si solo desea ejecutar la aplicación)_
 
 Descargar desde el siguiente enlace y descomprimir:
