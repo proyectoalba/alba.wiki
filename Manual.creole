@@ -454,6 +454,7 @@ Si ingresamos al directorio alba, tenemos que visualizar un listado similar al s
 
 Si todo terminó correctamente, debemos poder ejecutar el comando ''symfony'' que es una herramienta de desarrollo para luego lanzar algunas tareas.
 
+
 {{{
 ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony
 Usage:
@@ -534,13 +535,6 @@ test
 == Configuraciones ==
  
 Ahora, generamos una nueva base de datos en el mysql que llamaremos '''albadev''' y le damos permisos al usuario '''alba''' para '''localhost''' con la clave '''miclave''':
-
-{{{#!div style="background: #ffd; border: 3px ridge"
- En nuestro ejemplo, el usuario ''root'' administrador del mysql no posee clave, en caso contrario debe usar el parámetro ''-p'' para que pregunte por el mismo.
-}}}
-
-
-
    
      __________________________________________________________
 
