@@ -398,7 +398,7 @@ La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHu
 
      Si ud. ya tiene instalada la aplicacion, pot favor revise la documentación para Actualizacion.(!!)
 
-     __________________________________________________________
+__________________________________________________________
 
 En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql? sobre una distribución de GNU/Linux Debian o Ubuntu. La idea es tener una versión desde el repositorio GitHub?, para poder instalarlo de forma local en su computadora.
 
@@ -408,7 +408,7 @@ Básicamente el proceso de la instalación desde cero consta de 3 pasos:
     2.Crear los archivos de configuración
     3.Cargar una base de datos inicial 
 
-Paquetes necesarios
+**Paquetes necesarios**
 
 Se deben instalar los siguientes paquetes para poder ejecutar la aplicación en nuestro equipo:
 
@@ -416,7 +416,43 @@ Se deben instalar los siguientes paquetes para poder ejecutar la aplicación en 
      sudo aptitude install apache2 mysql-server libapache2-mod-php5 php5-cli php5-gd php5-mysql php5-xsl git
 
 
-Suponiendo que la instalación se realizará en /var/www, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces por ejemplo, debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
+Suponiendo que la instalación se realizará en /var/www, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
+
+
+**Descargar el código fuente** Desde el repositorio de _GitHub_
+_(si tiene pensado participar del desarrollo)_
+
+La siguiente tarea a realizar es obtener el código fuente desde el repositorio de _GitHub_, estando parados en el directorio /var/www debemos escribir:
+
+     ftoledo@ntbkragnarok:/var/www$ sudo git clone git://github.com/proyectoalba/alba.git alba
+
+**Desde el paquete comprimido en GitHub **
+_(si solo desea ejecutar la aplicación)_
+
+Descargar desde el siguiente enlace y descomprimir:
+
+[ https://github.com/proyectoalba/alba/zipball/master]( https://github.com/proyectoalba/alba/zipball/master)
+
+Si ingresamos al directorio alba, tenemos que visualizar un listado similar al siguiente:
+
+     ftoledo@ntbkragnarok:/var/www$ cd alba
+     ftoledo@ntbkragnarok:/var/www/alba$ sudo ls -l
+     total 48
+     drwxr-xr-x  4 ragnarok ragnarok 4096 may 13 19:55 apps
+     drwxr-xr-x  3 ragnarok ragnarok 4096 may 13 19:55 batch
+     drwxr-xrwx  4 ragnarok ragnarok 4096 jul 14 00:36 cache
+     drwxr-xr-x  4 ragnarok ragnarok 4096 jul 13 18:47 config
+     drwxr-xr-x  5 ragnarok ragnarok 4096 jul 14 00:36 data
+     drwxr-xr-x  5 ragnarok ragnarok 4096 may 13 19:55 doc
+     drwxr-xr-x  9 ragnarok ragnarok 4096 may 13 21:08 lib
+     drwxr-xrwx  3 ragnarok ragnarok 4096 jul 11 19:26 log
+     drwxr-xr-x  6 ragnarok ragnarok 4096 may 13 19:56 plugins
+     -rwxr-xr-x  1 ragnarok ragnarok  446 may 13 19:56 symfony
+     drwxr-xr-x  6 ragnarok ragnarok 4096 jul 14 00:38 test
+     drwxr-xr-x 11 ragnarok ragnarok 4096 may 13 19:56 web
+     ftoledo@ntbkragnarok:/var/www/alba$
+
+
 
 
    
