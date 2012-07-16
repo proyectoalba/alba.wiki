@@ -458,12 +458,12 @@ Si todo terminó correctamente, debemos poder ejecutar el comando ''symfony'' qu
     Usage:
       symfony [options] task_name [arguments]
 
-Options:  
+`Options:  
   --dry-run     -n  Do a dry run without executing actions.  
   --help        -H  Display this help message.  
   --quiet       -q  Do not log messages to standard output.  
   --trace       -t  Turn on invoke/execute tracing, enable full backtrace.  
-  --version     -V  Display the program version.  ``` 
+  --version     -V  Display the program version. `
 
      __________________________________________________________
 
