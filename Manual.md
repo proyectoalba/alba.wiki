@@ -412,7 +412,9 @@ Paquetes necesarios
 
 Se deben instalar los siguientes paquetes para poder ejecutar la aplicación en nuestro equipo:
 
+
    sudo aptitude install apache2 mysql-server libapache2-mod-php5 php5-cli php5-gd php5-mysql php5-xsl git
+
 
 Suponiendo que la instalación se realizará en /var/www, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces por ejemplo, debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
 
