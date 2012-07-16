@@ -454,9 +454,16 @@ Si ingresamos al directorio alba, tenemos que visualizar un listado similar al s
 
 Si todo terminó correctamente, debemos poder ejecutar el comando ''symfony'' que es una herramienta de desarrollo para luego lanzar algunas tareas.
 
-`ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony
+```ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony
 Usage:
-  symfony [options] task_name [arguments]`
+  symfony [options] task_name [arguments]
+
+Options:
+  --dry-run     -n  Do a dry run without executing actions.
+  --help        -H  Display this help message.
+  --quiet       -q  Do not log messages to standard output.
+  --trace       -t  Turn on invoke/execute tracing, enable full backtrace.
+  --version     -V  Display the program version.```
 
      __________________________________________________________
 
