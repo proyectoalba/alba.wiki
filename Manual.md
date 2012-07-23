@@ -276,74 +276,139 @@ Recomendaciones iniciales
    4-1. Información cargada como Ejemplo.
 
    Lista de figuras
+
    1-1. ingreso al sistema
+
    1-2. Bienvenida al sistema
+
    1-3. Recuadro superior
+
    2-1. Elementos de la pantalla principal.
+
    2-2. El menú desplegable.
+
    2-3. Botones de la barra inferior.
+
    2-4. Barras de acciones.
+
    2-5. Ventanas de filtros.
+
    2-6. Vistas de calendarios.
+
    5-1. Listados de conceptos de baja.
+
    5-2. Listados de tipo de Asistencia.
+
    5-3. Escala de notas.
+
    5-4. Tipos de entrada al legajo pedagógica.
+
    5-5. Categorías del boletín de concepto.
+
    5-6. Tipos de docente.
+
    5-7. Motivos de baja.
+
    5-8. Ciclos lectivos.
+
    5-9. Períodos.
+
    5-10. Tipos de intervalo de horario escolar.
+
    5-11. Calendario de vacunas:
+
    5-12. Tipos de locaciones.
+
    5-13. Tipos de espacios.
+
    5-14. Tipos de espacios.
+
    5-15. Tipos de espacios.
+
    6-1. Listado de cuentas.
+
    6-2. Edición de cuenta.
+
    6-3. Listado de responsables.
+
    7-1. Buscar cuenta.
+
    7-2. Búsqueda de alumnos.
+
    7-3. Legajo pedagógico.
+
    7-4. Entrada al legajo pedagógico.
+
    7-5. Asistencia por alumno.
+
    7-6. Búsqueda por alumno.
+
    7-7. Listado de alumnos para acciones.
+
    7-8. Vacuna por alumno.
+
    7-9. Búsqueda de alumnos para nota de conceptos.
+
    7-10. Notas del concepto del boletín.
+
    7-11. Notas del boletín.
+
    8-1. Listado de docentes.
+
    8-2. Listado de Actividades/Materias por Docente
+
    8-3. Editar las actividades del docente.
+
    8-4. Horarios tentativos del docente.
+
    8-5. Editar horarios tentativos por docente
+
    9-1. Creación de nuevo Grado/Año
+
    9-2. Listado de orientaciones.
+
    9-3. Alta de división.
+
    9-4. Asignar alumno a sección/división.
+
    9-5. Listado de actividades/materias.
+
    9-6. Listado de actividades por año.
+
    9-7. Alta relación actividades del año.
+
    10-1. Visualización del ciclo lectivo actual.
-   10-2. Visualización de los turnos relativos al ciclo ectivo
-          actual.
+
+   10-2. Visualización de los turnos relativos al ciclo lectivo actual.
 
    10-3. Visualización de períodos
+
    10-4. Listado de horario escolar.
+
    10-5. Modificación (y alta) de horario escolar.
+
    10-6. Recurrencia y frecuencia.
+
    10-7. Generación manual de horarios por división.
+
    10-8. Horarios por docente.
+
    10-9. Lista de divisiones y botóún "Ver horario".
+
    11-1. Listado de locaciones.
+
    11-2. Listado de espacios.
+
    11-3. Editar espacio
+
    12-1. Búsqueda de alumno para certificado.
+
    12-2. Biblioteca de contenidos.
+
    12-3. Visualización de boletines.
+
    13-1. Búsqueda de alumno para certificado.
+
      __________________________________________________________
 
 Capítulo 1. Instalación del programa
