@@ -642,10 +642,16 @@ Debemos modificar esos dos nuevos archivos con nuestro editor de texto preferido
 Las variables son las siguientes:
 
 **%USERDB%** = usuario que tiene acceso en el mysql a la base de datos creada para el sistema (alba) 
+
 **%PASSDB%** = contraseña del usuario en el mysql (miclave) 
+
 **%SERVER%** = nombre del servidor donde está instalado el mysql, si está en la misma PC poner localhost 
+
 **%DBNAME%** = nombre de la base de datos (albadev) 
+
 **%PROTOCOL%** = nombre del motor de base de datos (mysql) 
+
+
 
 Si revisamos los cambios el archivo _config/databases.yml_ debe quedar así:
 
