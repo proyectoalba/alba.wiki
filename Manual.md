@@ -1088,6 +1088,48 @@ Una vez que terminamos con todas las configuraciones, lanzamos la tarea para car
     >> propel    load data from "/var/www/alba/data/fixtures"
  
 
+**Posibles errores de esta etapa**
+
+Puede ser que la cantidad de memoria utilizada por Symfony en esta etapa sea mayor que el límite puesto para php en la configuración por defecto. Si aparecen mensajes de error relacionados con esto, debemos aumentar el valor de la directiva PHP de límite de memoria,  _memory_limit_ a 256 Mb.
+
+Editar el archivo _/etc/php5/apache/php.ini_ y dejar la directiva así:
+
+    memory_limit = 256M
+
+Editar el archivo /etc/php5/cli/php.ini y dejar la directiva así:
+
+    memory_limit = 256M
+
+Otro error puede ser un mensaje como este:
+
+    ./symfony propel:build-all-load
+    >> schema    converting "/var/www/src/alba/config/schema.yml" to XML
+    >> schema    putting /var/www/src/alba/config/generated-schema.xml
+    >> propel    Running "om" phing task
+    [propel-om] Could not perform XLST transformation.  Make sure PHP has been compiled/configured to     support XSLT.
+    >> file-     /var/www/src/alba/config/generated-schema.xml
+    >> autoload  reloading autoloading
+                                                                                
+      Phing was run before and used many custom classes that might conflict with    
+      your model classes. In case of errors try running "propel:build-forms" and    
+      "propel:build-filters" alone. This is due to a PHP limitation that cannot be  
+      fixed in symfony.                                                             
+                                                                                
+    >> propel    generating form classes
+    PHP Fatal error:  Allowed memory size of 33554432 bytes exhausted (tried to allocate 19456 bytes) in     /var/www/src/alba/lib/model/om/BaseActividad.php on line 675
+
+    Fatal error: Allowed memory size of 33554432 bytes exhausted (tried to allocate 19456 bytes) in /var/www/src/alba/lib/model/om/BaseActividad.php on line 675
+
+Se soluciona instalando el paquete php5-xsl de la siguiente manera:
+
+    apt-get install php5-xsl
+
+**Ingreso al sistema**
+
+Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el ingreso se realiza a través de  http://localhost/alba/web/principal_dev.php
+
+
+
      __________________________________________________________
 
 1.2. Instalación en Windows 
