@@ -625,6 +625,463 @@ Ahora,
     mysql> exit
     Bye
     ftoledo@ntbkragnarok:/var/www/alba$
+
+
+Creamos los archivos de configuración _config/databases.yml_ y _config/propel.ini_ a partir de los ejemplos (.dist) que se encuentran en el directorio config:
+
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo cp config/databases.yml.dist config/databases.yml 
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo cp config/propel.ini.dist config/propel.ini 
+
+> Tenga en cuenta que todos los comandos anteriores fueron ejecutados relativos al directorio del proyecto, en este caso _/var/www/alba_
+
+Debemos modificar esos dos nuevos archivos con nuestro editor de texto preferido y cambiar las variables segun nuestra configuracion:
+
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo nano config/databases.yml 
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo nano config/propel.ini 
+
+Las variables son las siguientes:
+
+**%USERDB%** = usuario que tiene acceso en el mysql a la base de datos creada para el sistema (alba) 
+**%PASSDB%** = contraseña del usuario en el mysql (miclave) 
+**%SERVER%** = nombre del servidor donde está instalado el mysql, si está en la misma PC poner localhost 
+**%DBNAME%** = nombre de la base de datos (albadev) 
+**%PROTOCOL%** = nombre del motor de base de datos (mysql) 
+
+Si revisamos los cambios el archivo _config/databases.yml_ debe quedar así:
+
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo cat config/databases.yml
+    dev:
+      propel:
+        param:
+          classname: DebugPDO
+    test:
+      propel:
+        param:
+          classname: DebugPDO
+    all:
+      propel:
+        class: sfPropelDatabase
+        param:
+          dsn: 'mysql:host=localhost;dbname=albadev'
+          username: alba
+          password: miclave
+          enconding: utf8
+          classname: PropelPDO
+          datasource: propel
+
+y para _config/propel.ini_:
+
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo cat config/propel.ini
+    # Archivo generado por el instalador de Alba %TIMESTAMP%
+
+    propel.targetPackage       = lib.model
+    propel.project             = alba
+
+    propel.database            = mysql
+    propel.database.driver     = mysql
+    propel.database.url        = mysql:dbname=albadev;host=localhost
+    propel.database.user       = alba
+    propel.database.password   = miclave
+    propel.database.encoding   = utf8
+
+    propel.addGenericAccessors = true
+    propel.addGenericMutators  = true
+    propel.addTimeStamp        = false
+    propel.schema.validate     = false
+
+    ; directories
+    propel.home                    = .
+    propel.output.dir              = ${propel.home}
+    propel.schema.dir              = ${propel.output.dir}/config
+    propel.conf.dir                = ${propel.output.dir}/config
+    propel.phpconf.dir             = ${propel.output.dir}/config
+    propel.sql.dir                 = ${propel.output.dir}/data/sql
+    propel.runtime.conf.file       = runtime-conf.xml
+    propel.php.dir                 = ${propel.output.dir}
+    propel.default.schema.basename = schema
+    propel.datadump.mapper.from    = *schema.xml
+    propel.datadump.mapper.to      = *data.xml
+ 
+    ; builder settings
+    propel.builder.peer.class              = plugins.sfPropelPlugin.lib.builder.SfPeerBuilder
+    propel.builder.object.class            = plugins.sfPropelPlugin.lib.builder.SfObjectBuilder
+    propel.builder.objectstub.class        = plugins.sfPropelPlugin.lib.builder.SfExtensionObjectBuilder
+    propel.builder.peerstub.class          = plugins.sfPropelPlugin.lib.builder.SfExtensionPeerBuilder
+    propel.builder.objectmultiextend.class = plugins.sfPropelPlugin.lib.builder.SfMultiExtendObjectBuilder
+    propel.builder.mapbuilder.class        = plugins.sfPropelPlugin.lib.builder.SfMapBuilderBuilder
+    propel.builder.interface.class         = propel.engine.builder.om.php5.PHP5InterfaceBuilder
+    propel.builder.node.class              = propel.engine.builder.om.php5.PHP5NodeBuilder
+    propel.builder.nodepeer.class          = propel.engine.builder.om.php5.PHP5NodePeerBuilder
+    propel.builder.nodestub.class          = propel.engine.builder.om.php5.PHP5ExtensionNodeBuilder
+    propel.builder.nodepeerstub.class      = propel.engine.builder.om.php5.PHP5ExtensionNodePeerBuilder
+ 
+    propel.mysql.tableType = InnoDB
+    propel.mysql.encoding = utf8
+    propel.mysql.engine = Engine
+    propel.packageObjectModel = true
+
+    propel.builder.addIncludes  = false
+    propel.builder.addComments  = false
+    propel.builder.addBehaviors = false
+ 
+    propel.defaultTimeStampFormat = Y-m-d H:i:s
+    propel.defaultTimeFormat = H:i:s
+    propel.defaultDateFormat = Y-m-d
+    propel.builder.nestedset.class         = plugins.sfPropelPlugin.lib.builder.SfNestedSetBuilder
+    propel.builder.nestedsetpeer.class     = plugins.sfPropelPlugin.lib.builder.SfNestedSetPeerBuilder
+ 
+
+Algunos directorios necesitan permisos de escritura como cache y log. Symfony nos proporciona una tarea que nos facilita esto:
+
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony fix-perms
+    >> chmod 777 /var/www/alba/web/uploads
+    >> chmod 777 /var/www/alba/cache
+    >> chmod 777 /var/www/alba/log
+    >> chmod 777 /var/www/alba/symfony
+    >> chmod 666 /var/www/alba/cache/project_autoload.cache
+    >> chmod 777 /var/www/alba/web/uploads/alumnos
+    >> chmod 777 /var/www/alba/web/uploads/informes
+    >> chmod 777 /var/www/alba/web/uploads/assets
+    >> chmod 666 /var/www/alba/web/uploads/informes/solicitud_legajo.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/...acion_de_estudios_primarios.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/organizacion.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/responsable.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/constancia_alumno_regular.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/certificado_de_estudios.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/alumnos_por_division.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/locacion.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/constancia_general.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/cuenta.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/docente.odt
+    >> chmod 666 /var/www/alba/web/uploads/informes/solicitud_de_pase.odt
+
+Debemos ejecutar tambien, la tarea para que Symfony nos cree los directorios correctos de imágenes y estilos que traen los plugins. En GNU/Linux se agregan enlaces simbólicos (symlinks) en el directorio web del proyecto.
+
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony plugin:publish-assets
+    >> plugin    Configuring plugin - sfProtoculousPlugin
+    >> plugin    Configuring plugin - sfPropelPlugin
+    >> plugin    Configuring plugin - sfCompat10Plugin
+    >> plugin    Configuring plugin - albaToolsPlugin
+    >> plugin    Configuring plugin - sfMediaLibraryPlugin
+
+
+**Datos iniciales**
+
+Una vez que terminamos con todas las configuraciones, lanzamos la tarea para cargar una base de datos inicial:
+
+> **IMPORTANTE:** _Esta tarea siempre elimina todos los datos de la base e instala los datos de ejemplo desde cero._ **NO UTILIZE NUNCA ESTA TAREA EN PRODUCCION.**
+
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony propel:build-all-load
+    >> schema    converting "/var/www/alba/config/schema.yml" to XML
+    >> schema    putting /var/www/alba/config/generated-schema.xml
+    >> propel    Running "om" phing task
+    >> file-     /var/www/alba/config/generated-schema-transformed.xml
+    >> file-     /var/www/alba/config/generated-schema.xml
+    >> autoload  reloading autoloading
+                                                                                
+      Phing was run before and used many custom classes that might conflict with    
+      your model classes. In case of errors try running "propel:build-forms" and    
+      "propel:build-filters" alone. This is due to a PHP limitation that cannot be  
+      fixed in symfony.                                                             
+                                                                                
+    >> propel    generating form classes
+    >> tokens    /var/www/alba/lib/form/EscalanotaForm.class.php
+    >> tokens    /var/www/alba/lib/form/DocenteForm.class.php
+    >> tokens    /var/www/alba/lib/form/RolPermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/OrganizacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelDivisionActividadDocenteForm.class.php
+    >> tokens    /var/www/alba/lib/form/OrientacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/CuentaForm.class.php
+    >> tokens    /var/www/alba/lib/form/LegajocategoriaForm.class.php
+    >> tokens    /var/www/alba/lib/form/EstablecimientoForm.class.php
+    >> tokens    /var/www/alba/lib/form/PermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelEstablecimientoLocacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/BaseFormPropel.class.php
+    >> tokens    /var/www/alba/lib/form/NiveltipoForm.class.php
+    >> tokens    /var/www/alba/lib/form/BoletinActividadesForm.class.php
+    >> tokens    /var/www/alba/lib/form/PeriodoForm.class.php
+    >> tokens    /var/www/alba/lib/form/AnioForm.class.php
+    >> tokens    /var/www/alba/lib/form/DocenteHorarioForm.class.php
+    >> tokens    /var/www/alba/lib/form/RolResponsableForm.class.php
+    >> tokens    /var/www/alba/lib/form/ActividadForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelUsuarioPermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/LocacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/HorarioescolarForm.class.php
+    >> tokens    /var/www/alba/lib/form/CargobajaForm.class.php
+    >> tokens    /var/www/alba/lib/form/ExamenForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelDocenteEstablecimientoForm.class.php
+    >> tokens    /var/www/alba/lib/form/InformeForm.class.php
+    >> tokens    /var/www/alba/lib/form/DistritoescolarForm.class.php
+    >> tokens    /var/www/alba/lib/form/EspacioForm.class.php
+    >> tokens    /var/www/alba/lib/form/UsuarioPermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/TurnoForm.class.php
+    >> tokens    /var/www/alba/lib/form/TipodocenteForm.class.php
+    >> tokens    /var/www/alba/lib/form/ConceptoForm.class.php
+    >> tokens    /var/www/alba/lib/form/LegajosaludForm.class.php
+    >> tokens    /var/www/alba/lib/form/TipoespacioForm.class.php
+    >> tokens    /var/www/alba/lib/form/BoletinConceptualForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelAnioActividadForm.class.php
+    >> tokens    /var/www/alba/lib/form/TipoinformeForm.class.php
+    >> tokens    /var/www/alba/lib/form/AsistenciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelCalendariovacunacionAlumnoForm.class.php
+    >> tokens    /var/www/alba/lib/form/TipoivaForm.class.php
+    >> tokens    /var/www/alba/lib/form/LegajoadjuntoForm.class.php
+    >> tokens    /var/www/alba/lib/form/AlumnoForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelRolresponsableResponsableForm.class.php
+    >> tokens    /var/www/alba/lib/form/ResponsableForm.class.php
+    >> tokens    /var/www/alba/lib/form/HorarioescolartipoForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelAnioActividadDocenteForm.class.php
+    >> tokens    /var/www/alba/lib/form/ConceptobajaForm.class.php
+    >> tokens    /var/www/alba/lib/form/PaisForm.class.php
+    >> tokens    /var/www/alba/lib/form/TipolocacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/TipoasistenciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/ProvinciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/FeriadoForm.class.php
+    >> tokens    /var/www/alba/lib/form/AdjuntoForm.class.php
+    >> tokens    /var/www/alba/lib/form/EstadosalumnosForm.class.php
+    >> tokens    /var/www/alba/lib/form/PreferenciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/CalendariovacunacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/EventoForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelAlumnoDivisionForm.class.php
+    >> tokens    /var/www/alba/lib/form/LegajopedagogicoForm.class.php
+    >> tokens    /var/www/alba/lib/form/RolForm.class.php
+    >> tokens    /var/www/alba/lib/form/UsuarioForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelRolPermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/CarreraForm.class.php
+    >> tokens    /var/www/alba/lib/form/RepeticionForm.class.php
+    >> tokens    /var/www/alba/lib/form/TipodocumentoForm.class.php
+    >> tokens    /var/www/alba/lib/form/UsuarioRolForm.class.php
+    >> tokens    /var/www/alba/lib/form/CiclolectivoForm.class.php
+    >> tokens    /var/www/alba/lib/form/DivisionForm.class.php
+    >> tokens    /var/www/alba/lib/form/RelUsuarioPreferenciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/ModuloForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseTipodocenteForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseAsistenciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseHorarioescolarForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseUsuarioRolForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseLegajosaludForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseOrientacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseTipodocumentoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseProvinciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseCiclolectivoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseDistritoescolarForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseTipolocacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseInformeForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseEscalanotaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRel...oActividadDocenteForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseAdjuntoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseEstablecimientoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseOrganizacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseDivisionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseCarreraForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRepeticionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseConceptoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseBoletinActividadesForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseLocacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BasePaisForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRelUsuarioPreferenciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseDocenteHorarioForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseTipoespacioForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseActividadForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseFeriadoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseTipoinformeForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseConceptobajaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseDocenteForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseModuloForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRel...nsableResponsableForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseTipoivaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseBoletinConceptualForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseLegajocategoriaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRelUsuarioPermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRolPermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseUsuarioPermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseExamenForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseCalendariovacunacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseLegajopedagogicoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseEspacioForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseAlumnoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRolResponsableForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseHorarioescolartipoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseCargobajaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRelRolPermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseCuentaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRel...ecimientoLocacionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseNiveltipoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRelAlumnoDivisionForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseUsuarioForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BasePreferenciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRel...nActividadDocenteForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BasePermisoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRolForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BasePeriodoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRel...teEstablecimientoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseTurnoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseLegajoadjuntoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseTipoasistenciaForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseResponsableForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseEventoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRel...ovacunacionAlumnoForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseEstadosalumnosForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseAnioForm.class.php
+    >> tokens    /var/www/alba/lib/form/base/BaseRelAnioActividadForm.class.php
+    >> propel    generating filter form classes
+    >> tokens    /var/www/alba/lib/filter/PaisFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelDivisio...idadDocenteFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/ConceptoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/ExamenFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/AsistenciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/TipoespacioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/PermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/AlumnoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/CiclolectivoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelRolresp...ResponsableFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelUsuarioPermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/AdjuntoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/DocenteFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/PeriodoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/DistritoescolarFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/CargobajaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/HorarioescolartipoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/FeriadoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelEstable...ntoLocacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/BoletinConceptualFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/LegajoadjuntoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/UsuarioRolFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RolResponsableFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelAnioActividadFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/CalendariovacunacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/LegajopedagogicoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/AnioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/ModuloFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/UsuarioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/TipoasistenciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/ActividadFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RolFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/TipodocenteFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/ResponsableFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/DivisionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/EstadosalumnosFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/TipolocacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/HorarioescolarFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/TipoivaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/LegajocategoriaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelUsuarioPreferenciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/ConceptobajaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/BoletinActividadesFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/EscalanotaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/TurnoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/ProvinciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/InformeFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelAlumnoDivisionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/UsuarioPermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelAnioActividadDocenteFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/CuentaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/TipoinformeFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/CarreraFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/OrientacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/EspacioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelRolPermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RolPermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/PreferenciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/TipodocumentoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/LocacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelCalenda...acionAlumnoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/EventoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/OrganizacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/NiveltipoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RelDocente...blecimientoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/RepeticionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/EstablecimientoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/DocenteHorarioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/LegajosaludFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseL...opedagogicoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseCuentaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseNiveltipoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseTurnoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseTipoivaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseB...nConceptualFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseProvinciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseD...ritoescolarFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseDivisionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BasePreferenciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseL...jocategoriaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseE...blecimientoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseB...ActividadesFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseFeriadoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseOrganizacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseRepeticionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseCarreraFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseUsuarioPermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...ioActividadFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseUsuarioRolFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseRelRolPermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseH...escolartipoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseRolResponsableFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseRolPermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseEstadosalumnosFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...idadDocenteFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseConceptobajaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseAlumnoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseOrientacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...ntoLocacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseLegajosaludFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseModuloFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseEscalanotaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseRolFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseAnioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...PreferenciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseLocacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseAsistenciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseConceptoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseTipoinformeFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseFormFilterPropel.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BasePeriodoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseC...ovacunacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseTipodocumentoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseEventoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseTipolocacionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseAdjuntoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseCargobajaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseEspacioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...ResponsableFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseResponsableFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...idadDocenteFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BasePermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseTipodocenteFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...mnoDivisionFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseTipoespacioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseExamenFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...acionAlumnoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseTipoasistenciaFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseLegajoadjuntoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseInformeFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseHorarioescolarFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseCiclolectivoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BasePaisFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseDocenteHorarioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseDocenteFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseUsuarioFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseActividadFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...arioPermisoFormFilter.class.php
+    >> tokens    /var/www/alba/lib/filter/base/BaseR...blecimientoFormFilter.class.php
+    >> schema    converting "/var/www/alba/config/schema.yml" to XML
+    >> schema    putting /var/www/alba/config/generated-schema.xml
+    >> propel    Running "sql" phing task
+    >> file-     /var/www/alba/config/generated-schema-transformed.xml
+    >> file-     /var/www/alba/config/generated-schema.xml
+    --------------------------------------------------------                                                                   
+    -  This command will remove all data in your database. -
+    -  Are you sure you want to proceed? (y/N)             - 
+    --------------------------------------------------------                                                       
+    y 
+                                                       
+    >> schema    converting "/var/www/alba/config/schema.yml" to XML
+    >> schema    putting /var/www/alba/config/generated-schema.xml
+    >> propel    Running "insert-sql" phing task
+    >> file-     /var/www/alba/config/generated-schema.xml
+    >> propel    load data from "/var/www/alba/data/fixtures"
+ 
+
      __________________________________________________________
 
 1.2. Instalación en Windows 
