@@ -1126,10 +1126,10 @@ Se soluciona instalando el paquete php5-xsl de la siguiente manera:
 
 **Ingreso al sistema**
 
-Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el ingreso se realiza a través de  http://localhost/alba/web/principal_dev.php
+Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el ingreso se realiza a través de  [http://localhost/alba/web/principal_dev.php](http://localhost/alba/web/principal_dev.php)
 
 
-
+[[imagen de ingreso al sistema]]
      __________________________________________________________
 
 1.2. Instalación en Windows 
