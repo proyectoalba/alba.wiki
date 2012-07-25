@@ -589,10 +589,42 @@ Si todo terminó correctamente, debemos poder ejecutar el comando ''symfony'' qu
       :schema-to-yml              Creates schema.yml from schema.xml (propel-convert-xml-schema)
     test
       :all                        Launches all tests (test-all)
-  :coverage                   Outputs test code coverage
-  :functional                 Launches functional tests (test-functional)
-  :unit                       Launches unit tests (test-unit)
+      :coverage                   Outputs test code coverage
+      :functional                 Launches functional tests (test-functional)
+      :unit                       Launches unit tests (test-unit)
 
+**Configuraciones**
+
+Ahora, generamos una nueva base de datos en el mysql que llamaremos _albadev_ y le damos permisos al usuario alba para localhost con la clave _miclave_:
+
+> En nuestro ejemplo, el usuario root administrador del mysql no posee clave, en caso contrario debe usar el parámetro_ -p_ para que pregunte por el mismo.
+
+Ahora, 
+
+    ftoledo@ntbkragnarok:/var/www/alba$ sudo mysql 
+
+    Welcome to the MySQL monitor.  Commands end with ; or \g.
+    Your MySQL connection id is 437
+    Server version: 5.1.57-3 (Debian)
+
+    Copyright (c) 2000, 2010, Oracle and/or its affiliates. All rights reserved.
+    This software comes with ABSOLUTELY NO WARRANTY. This is free software,
+    and you are welcome to modify and redistribute it under the GPL v2 license
+
+    Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+    mysql> create database albadev;
+    Query OK, 1 row affected (0.14 sec)
+
+    mysql> grant all on albadev.* to alba@localhost identified by 'miclave';
+    Query OK, 0 rows affected (0.58 sec)
+
+    mysql> flush privileges;
+    Query OK, 0 rows affected (0.18 sec)
+
+    mysql> exit
+    Bye
+    ftoledo@ntbkragnarok:/var/www/alba$
      __________________________________________________________
 
 1.2. Instalación en Windows 
