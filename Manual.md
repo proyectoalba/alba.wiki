@@ -548,12 +548,12 @@ Si todo terminó correctamente, debemos poder ejecutar el comando ''symfony'' qu
       :module                     Generates a new module (init-module)
       :project                    Generates a new project (init-project)
       :task                       Creates a skeleton class for a new task
-i18n
-  :extract                    Extracts i18n strings from php files
-  :find                       Finds non "i18n ready" strings in an application
-log
-  :clear                      Clears log files (log-purge)
-  :rotate                     Rotates an application log files (log-rotate)
+    i18n
+      :extract                    Extracts i18n strings from php files
+      :find                       Finds non "i18n ready" strings in an application
+    log
+      :clear                      Clears log files (log-purge)
+      :rotate                     Rotates an application log files (log-rotate)
 plugin
   :add-channel                Add a new PEAR channel
   :install                    Installs a plugin (plugin-install)
