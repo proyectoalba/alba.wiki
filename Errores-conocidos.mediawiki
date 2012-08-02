@@ -10,7 +10,7 @@ Parse error: syntax error, unexpected ',', expecting '(' in /var/www/alba/alba/b
 Se debe a que no tiene instalado el cliente para línea de comando de php5. (ej: paquete en debian php5-cli)
 También puede deberse a que esté usando php4.
 
-== 2) Warning: require_once(PEAR.php): ==
+== 2) Warning: require_once(PEAR.php) ==
 
 {{{
 Warning: require_once(PEAR.php): failed to open stream: No such file or directory in /var/www/alba/dist/phing.sandbox/lib/Zip.php on line 21
