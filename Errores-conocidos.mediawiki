@@ -1,6 +1,4 @@
-[[PageOutline]]
 = Errores conocidos =
-
 == 1) Parse error: syntax error, unexpected ',', expecting ==
 
 Si visualiza este error (por ejemplo ejecutar desde la línea de comandos el symfony):
@@ -11,7 +9,7 @@ Parse error: syntax error, unexpected ',', expecting '(' in /var/www/alba/alba/b
 
 Se debe a que no tiene instalado el cliente para línea de comando de php5. (ej: paquete en debian php5-cli)
 También puede deberse a que esté usando php4.
-----
+
 == 2) Warning: require_once(PEAR.php): ==
 
 {{{
@@ -21,7 +19,7 @@ Fatal error: require_once(): Failed opening required 'PEAR.php' (include_path='/
 }}}
 
 Se debe a que no tiene instalado Pear (ej: paquete de debian php-pear)
-----
+
 == 3) Internal Server Error ==
 
 Si al entrar al sitio visualiza este error:
@@ -53,14 +51,13 @@ ntbkragnarok:~#
 
 Luego debe reiniciar el Apache para que el módulo se active.
 
-
 Otro posible error es que no tenga configurado en el Apache la opción: 
 {{{
 AllowOverride All
 }}}
 
 '''Nota:''' recuerde que estas acciones se deben realizar como usuario '''root''' en el sistema.
-----
+
 == 4) Error de php.ini: ==
 
 {{{
@@ -72,7 +69,6 @@ The current value is "1" (php.ini location: "/etc/php5/apache2/php.ini"). [err00
 A partir de la versión de symfony 0.6.3 es necesario cambiar la configuración del php.ini.
 (si no tiene acceso sobre ese archivo, debe hacerlo desde un .htaccess)
 
-----
 == 5) Errores 404 (Not Found): ==
 
 Si bien debe tener instalado el mod_rewrite del Apache, compruebe que en la configuración 
@@ -81,9 +77,7 @@ del virtual host, en el directorio, tenga la opción ''!AllowOverride All'' para
 
 directivas del archivo .htaccess.
 
-----
 == 6) Error 500 ==
-
 
 Por favor compruebe si en el log del apache encuentra el siguiente texto:
 
@@ -98,16 +92,14 @@ Options Indexes ExecCGI Includes SymLinksIfOwnerMatch
 
 AllowOverride Indexes AuthConfig FileInfo Limit
 }}}
-----
-== 7) PHP con safe_mode = on ==
 
+== 7) PHP con safe_mode = on ==
 
 Si esta corriendo php con la opción ''safe_mode = on'' 
 
 y obtiene mensajes de warning acerca de no poder usar ''chmod'' o ''mkdir''
 
 deberá cambiar los permisos de los archivos segun #218
-----
 
 == 8) Limite de memoria de php ==
 
@@ -146,7 +138,6 @@ El archivo php.ini puede buscarlo en:
 
  - Lamp en Linux: /opt/lampp/etc
 
-----
 
 == 9) Hosting no tiene habilitado algunas funciones como ini_set ==
 
@@ -163,7 +154,6 @@ Fatal error: Call to undefined function class_implements() in cache/principal/pr
 Hasta el momento la única solución que existe es cambiar de hosting o pedir que habiliten esas funciones.
 El problema este es que Symfony necesita estas funciones para poder actuar correctamente.
 
-----
 
 == 10) Deprecated: Function eregi() is deprecated ==
  
@@ -171,17 +161,13 @@ Leer [http://devthought.com/tumble/2009/06/fix-ereg-is-deprecated-errors-in-php-
 
 Gracias Héctor González por enviar la solución
 
-----
-
 == 11) Pantalla en blanco al ingresar ==
 
 Una de las posibles causas de éste error es que no se tenga acceso para escribir en los directorios '''cache''' y '''log''' que se encuentran en la raíz del proyecto.
 Verificar que tenga los permisos suficientes para crear archivos en esos dos directorios para el usuario que se ejecuta el servidor web (''www-data'' en debian/ubuntu, ''httpd'' en fedora/redhat).
 
 Siempre intente ejecutar el sistema el modo depuración cuando ocurre éste problema como se indica en ReporteDeErrores
-----
 
 == 12) No veo imágenes ni estilos correctamente ==
 
 Recuerde ejecutar la tarea ''symfony plugin:publish-assets''
-----
