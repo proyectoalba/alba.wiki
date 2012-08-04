@@ -461,7 +461,7 @@ Capítulo 1. Instalación del programa
 La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.
      __________________________________________________________
 
-     Si ud. ya tiene instalada la aplicacion, pot favor revise la documentación para Actualizacion.(!!)
+     Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
 
 __________________________________________________________
 
