@@ -1130,6 +1130,8 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
 
 [[imagen de ingreso al sistema]]
+
+![Prueba](https://github.com/proyectoalba/alba/blob/master/doc/manual/img/alba.jpg)
      __________________________________________________________
 
 1.2. Instalación en Windows 
