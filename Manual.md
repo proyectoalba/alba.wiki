@@ -1129,9 +1129,8 @@ Se soluciona instalando el paquete php5-xsl de la siguiente manera:
 Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el ingreso se realiza a través de  [http://localhost/alba/web/principal_dev.php](http://localhost/alba/web/principal_dev.php)
 
 
-[[imagen de ingreso al sistema]]
+[[/img/figura1.png]]
 
-![Prueba](https://github.com/proyectoalba/alba/blob/master/doc/manual/img/alba.jpg)
      __________________________________________________________
 
 1.2. Instalación en Windows 
@@ -1296,7 +1295,11 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
    Figura 1-1. ingreso al sistema
 
-   [figura1.png]
+<<<<<<< HEAD
+   [/img/figura1.png]]
+=======
+   [[/img/figura1.png]]
+>>>>>>> 04a759a6a720b6e9380d400545e7b5a8b9a4775b
 
    Importante
 
@@ -1312,7 +1315,7 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
    Figura 1-2. Bienvenida al sistema
 
-   [figura2.png]
+   [[/img/figura2.png]]
 
    En el vértice superior derecho de la pantalla, podrá ver el
    usuario activo (así como el detalle del establecimiento y el
@@ -1321,7 +1324,7 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
    Figura 1-3. Recuadro superior
 
-   [figura3.png]
+   [[/img/figura3.png]]
      __________________________________________________________
 
 1.4. Salida del sistema
@@ -1356,7 +1359,7 @@ Capítulo 2. Interfaz de ALBA.
 
    Figura 2-1. Elementos de la pantalla principal.
 
-   [figura4.png]
+   [[/img/figura4.png]]
 
    1- Encabezado. 2- Información actual sobre: usuario,
    establecimiento y ciclo lectivo. 3- Barra de menú desplegable.
@@ -1381,7 +1384,7 @@ Capítulo 2. Interfaz de ALBA.
 
    Figura 2-2. El menú desplegable.
 
-   [figura5.png]
+   [[/img/figura5.png]]
      __________________________________________________________
 
 2.2.2. Los botones de la barra inferior.
@@ -1398,7 +1401,7 @@ Capítulo 2. Interfaz de ALBA.
 
    Figura 2-3. Botones de la barra inferior.
 
-   [figura6.png]
+   [[/img/figura6.png]]
      __________________________________________________________
 
 2.2.3. Las barras de acciones.
@@ -1413,7 +1416,7 @@ Capítulo 2. Interfaz de ALBA.
 
    Figura 2-4. Barras de acciones.
 
-   [figura7.png]
+   [[/img/figura7.png]]
 
    Algunos ejemplos se indican en esta lista:
 
@@ -1442,7 +1445,7 @@ Capítulo 2. Interfaz de ALBA.
 
    Figura 2-5. Ventanas de filtros.
 
-   [figura8.png]
+   [[/img/figura8.png]]
      __________________________________________________________
 
 2.2.5. Los listados de los datos.
@@ -1489,7 +1492,7 @@ Capítulo 2. Interfaz de ALBA.
 
    Figura 2-6. Vistas de calendarios.
 
-   [figura8bis.png]
+   [[/img/figura8bis.png]]
      __________________________________________________________
 
 Capítulo 3. Diccionario de conceptos
@@ -1891,7 +1894,7 @@ Capítulo 5. Administración
 
    Figura 5-1. Listados de conceptos de baja.
 
-   [figura9.png]
+   [[/img/figura9.png]]
 
    2) tipos de asistencia que utilice el establecimiento: donde se
    definen asistencia e inasistencia, un nombre corto usual y un
@@ -1906,7 +1909,7 @@ Capítulo 5. Administración
 
    Figura 5-2. Listados de tipo de Asistencia.
 
-   [figura10.png]
+   [[/img/figura10.png]]
 
    3) escala de notas: permite definir, según el establecimiento,
    valores para la evaluación (ya sea numérica o conceptual) y si
@@ -1916,7 +1919,7 @@ Capítulo 5. Administración
 
    Figura 5-3. Escala de notas.
 
-   [figura11.png]
+   [[/img/figura11.png]]
 
    4) tipos de entrada al legajo pedagógico: clasifica la
    información textual que se ingresará en los legajos pedagógicos
@@ -1931,7 +1934,7 @@ Capítulo 5. Administración
 
    Figura 5-4. Tipos de entrada al legajo pedagógica.
 
-   [figura12.png]
+   [[/img/figura12.png]]
 
    5) categorías del boletín de concepto: complementa la "escala
    de notas" (punto 3), ofreciendo definir otros ítems que
@@ -1942,7 +1945,7 @@ Capítulo 5. Administración
 
    Figura 5-5. Categorías del boletín de concepto.
 
-   [figura13.png]
+   [[/img/figura13.png]]
      __________________________________________________________
 
 5.2.3. Docentes.
@@ -1955,7 +1958,7 @@ Capítulo 5. Administración
 
    Figura 5-6. Tipos de docente.
 
-   [figura14.png]
+   [[/img/figura14.png]]
 
    2) motivos de baja: se establecen las posibles motivaciones de
    las bajas de docentes, por ejemplo: renuncia, retiro, ascenso
@@ -1965,7 +1968,7 @@ Capítulo 5. Administración
 
    Figura 5-7. Motivos de baja.
 
-   [figura15.png]
+   [[/img/figura15.png]]
      __________________________________________________________
 
 5.2.4. Calendarios y Horarios.
@@ -1979,7 +1982,7 @@ Capítulo 5. Administración
 
    Figura 5-8. Ciclos lectivos.
 
-   [figura16.png]
+   [[/img/figura16.png]]
 
    2) Períodos: los períodos organizan el ciclo lectivo en partes
    (como bimestres, trimestres, etc.) Es necesario indicar los
@@ -1988,7 +1991,7 @@ Capítulo 5. Administración
 
    Figura 5-9. Períodos.
 
-   [figura17.png]
+   [[/img/figura17.png]]
 
    3) turnos: permite definir los turnos del establecimiento. En
    la carga se solicita el nombre (descripción) del turno y el
@@ -2005,7 +2008,7 @@ Capítulo 5. Administración
 
    Figura 5-10. Tipos de intervalo de horario escolar.
 
-   [figura18.png]
+   [[/img/figura18.png]]
 
    5) feriados del año: define los feriados celebrados duranten el
    ciclo lectivo. Como existen feriados inamovibles y otros
@@ -2029,7 +2032,7 @@ Capítulo 5. Administración
 
    Figura 5-11. Calendario de vacunas:
 
-   [figura19.png]
+   [[/img/figura19.png]]
      __________________________________________________________
 
 5.2.5. Locaciones y Espacios.
@@ -2044,7 +2047,7 @@ Capítulo 5. Administración
 
    Figura 5-12. Tipos de locaciones.
 
-   [figura20.png]
+   [[/img/figura20.png]]
 
    2) tipos de espacios: define los espacios que pueden
    gestionarse en cada locación según criterios de funcionalidad.
@@ -2053,7 +2056,7 @@ Capítulo 5. Administración
 
    Figura 5-13. Tipos de espacios.
 
-   [figura21.png]
+   [[/img/figura21.png]]
      __________________________________________________________
 
 5.3. Seguridad.
@@ -2093,7 +2096,7 @@ Capítulo 5. Administración
 
    Figura 5-14. Tipos de espacios.
 
-   [figura22.png]
+   [[/img/figura22.png]]
 
    Si se define que el usuario debe contar con los permisos de
    determinado rol (ver sección siguiente), al seleccionarlo en el
@@ -2121,7 +2124,7 @@ Capítulo 5. Administración
 
    Figura 5-15. Tipos de espacios.
 
-   [figura23.png]
+   [[/img/figura23.png]]
      __________________________________________________________
 
 5.3.3. Permiso.
@@ -2154,7 +2157,7 @@ Capítulo 6. Cuentas
 
    Figura 6-1. Listado de cuentas.
 
-   [figura24.png]
+   [[/img/figura24.png]]
      __________________________________________________________
 
 6.1.1. Crear una cuenta nueva
@@ -2185,7 +2188,7 @@ Capítulo 6. Cuentas
 
    Figura 6-2. Edición de cuenta.
 
-   [figura25.png]
+   [[/img/figura25.png]]
 
    Al agregar tanto alumnos como responsables desde esta pantalla,
    quedarán asociados a la cuenta correspondiente. En ambos casos,
@@ -2215,7 +2218,7 @@ Capítulo 6. Cuentas
 
    Figura 6-3. Listado de responsables.
 
-   [figura26.png]
+   [[/img/figura26.png]]
 
    Accediendo desde el apellido del responsable (clickeando), se
    permite la edición de los datos del mismo. Le recordamos que el
@@ -2255,7 +2258,7 @@ Capítulo 7. Alumnos
 
    Figura 7-1. Buscar cuenta.
 
-   [figura27.png]
+   [[/img/figura27.png]]
 
    El link "Nueva Cuenta" abrirá un cuadro sobre la superficie de
    la ventana, donde se deben incorporar todos los datos necesario
@@ -2293,7 +2296,7 @@ Capítulo 7. Alumnos
 
    Figura 7-2. Búsqueda de alumnos.
 
-   [figura28.png]
+   [[/img/figura28.png]]
 
    Las siguientes son las acciones que se pueden realizar una vez
    individualizado el alumno sobre el que se trabajará y su
@@ -2318,7 +2321,7 @@ Capítulo 7. Alumnos
 
    Figura 7-3. Legajo pedagógico.
 
-   [figura29.png]
+   [[/img/figura29.png]]
 
    El listado muestra la fecha, el título, el resumen de la
    entrada, la categoría y los botones de acciones de edición; y
@@ -2339,7 +2342,7 @@ Capítulo 7. Alumnos
 
    Figura 7-4. Entrada al legajo pedagógico.
 
-   [figura30.png]
+   [[/img/figura30.png]]
      __________________________________________________________
 
 7.3.3. Asistencia
@@ -2365,7 +2368,7 @@ Capítulo 7. Alumnos
 
    Figura 7-5. Asistencia por alumno.
 
-   [figura31.png]
+   [[/img/figura31.png]]
 
    Esta pantalla también permite regresar al listado de alumnos y
    a la cuenta asociada al alumno particular del cual se muestra
@@ -2381,14 +2384,14 @@ Capítulo 7. Alumnos
 
    Figura 7-6. Búsqueda por alumno.
 
-   [figura32.png]
+   [[/img/figura32.png]]
 
    En el caso de ingresar por división ALBA listará los alumnos de
    la misma para acceder a alguno en particular.
 
    Figura 7-7. Listado de alumnos para acciones.
 
-   [figura33.png]
+   [[/img/figura33.png]]
 
    Al acceder a un alumno en particular ALBA permite visualizar y
    utilizar todos los comandos de edición de los registros de
@@ -2399,7 +2402,7 @@ Capítulo 7. Alumnos
 
    Figura 7-8. Vacuna por alumno.
 
-   [figura34.png]
+   [[/img/figura34.png]]
 
    Como puede verse, la vista de vacunas por alumno permite una
    nueva búsqueda a partir del filtro que se encuentra a la
@@ -2467,7 +2470,7 @@ Capítulo 7. Alumnos
 
    Figura 7-9. Búsqueda de alumnos para nota de conceptos.
 
-   [figura35.png]
+   [[/img/figura35.png]]
 
    La carga de notas de concepto permite tanto valores ( por
    ejemplo B, MB, R etc.) como texto descriptivo (en el casillero
@@ -2477,7 +2480,7 @@ Capítulo 7. Alumnos
 
    Figura 7-10. Notas del concepto del boletín.
 
-   [figura36.png]
+   [[/img/figura36.png]]
 
    Recuerde utilizar siempre el botón inferior Grabar para guardar
    los cambios ingresados en el listado de notas de concepto de
@@ -2493,7 +2496,7 @@ Capítulo 7. Alumnos
 
    Figura 7-11. Notas del boletín.
 
-   [figura37.png]
+   [[/img/figura37.png]]
 
    Según la tabla de valores para calificar, podrán utilizarse
    tanto letras como números. Recuerde que debe seleccionar la
@@ -2523,7 +2526,7 @@ Capítulo 8. Docentes
 
    Figura 8-1. Listado de docentes.
 
-   [figura38.png]
+   [[/img/figura38.png]]
      __________________________________________________________
 
 8.1.1. Actividades por docentes
@@ -2533,7 +2536,7 @@ Capítulo 8. Docentes
 
    Figura 8-2. Listado de Actividades/Materias por Docente
 
-   [figura39.png]
+   [[/img/figura39.png]]
 
    Al ingresar a la Edición de un docente, a través del botón de
    la barra de acciones, es posible editar también las Actividades
@@ -2545,7 +2548,7 @@ Capítulo 8. Docentes
 
    Figura 8-3. Editar las actividades del docente.
 
-   [figura40.png]
+   [[/img/figura40.png]]
      __________________________________________________________
 
 8.1.2. Horarios tentativos por docente
@@ -2556,7 +2559,7 @@ Capítulo 8. Docentes
 
    Figura 8-4. Horarios tentativos del docente.
 
-   [figura41.png]
+   [[/img/figura41.png]]
 
    La disponibilidad expresada en el texto anterior se genera al
    ingresar los datos en la siguiente pantalla a la cual se accede
@@ -2566,7 +2569,7 @@ Capítulo 8. Docentes
 
    Figura 8-5. Editar horarios tentativos por docente
 
-   [figura42.png]
+   [[/img/figura42.png]]
 
    Como se puede ver en la pantalla la Edición o Alta de los
    Horarios tentativos de un determinado docente, los eventos que
@@ -2609,7 +2612,7 @@ Capítulo 9. Gestión Escolar
 
    Figura 9-1. Creación de nuevo Grado/Año
 
-   [figura43.png]
+   [[/img/figura43.png]]
      __________________________________________________________
 
 9.2. Definir Orientaciones
@@ -2622,7 +2625,7 @@ Capítulo 9. Gestión Escolar
 
    Figura 9-2. Listado de orientaciones.
 
-   [figura44.png]
+   [[/img/figura44.png]]
      __________________________________________________________
 
 9.3. Definir Secciones/Divisiones
@@ -2641,7 +2644,7 @@ Capítulo 9. Gestión Escolar
 
    Figura 9-3. Alta de división.
 
-   [figura45.png]
+   [[/img/figura45.png]]
      __________________________________________________________
 
 9.4. Asignar Alumno a Sección/División
@@ -2659,7 +2662,7 @@ Capítulo 9. Gestión Escolar
 
    Figura 9-4. Asignar alumno a sección/división.
 
-   [figura46.png]
+   [[/img/figura46.png]]
 
    Para relacionar ambos elementos, se debe seleccionar un alumno
    y una división y cliquear el botón de guardado. Es posible
@@ -2676,7 +2679,7 @@ Capítulo 9. Gestión Escolar
 
    Figura 9-5. Listado de actividades/materias.
 
-   [figura47.png]
+   [[/img/figura47.png]]
 
    A través del botón inferior "Nuevo" ALBA permitirá dar de alta
    nuevas materias o actividades brindadas por el establecimiento
@@ -2695,7 +2698,7 @@ Capítulo 9. Gestión Escolar
 
    Figura 9-6. Listado de actividades por año.
 
-   [figura48.png]
+   [[/img/figura48.png]]
 
    Al elegir "Nuevo" en el botón inferior se desplegará las
    categorías de Año, Actividad, Orientación y Horas semanales
@@ -2705,7 +2708,7 @@ Capítulo 9. Gestión Escolar
 
    Figura 9-7. Alta relación actividades del año.
 
-   [figura49.png]
+   [[/img/figura49.png]]
      __________________________________________________________
 
 Capítulo 10. Calendarios y Horarios
@@ -2731,7 +2734,7 @@ Capítulo 10. Calendarios y Horarios
 
    Figura 10-1. Visualización del ciclo lectivo actual.
 
-   [figura50.png]
+   [[/img/figura50.png]]
      __________________________________________________________
 
 10.1.2. Turnos
@@ -2746,7 +2749,7 @@ Capítulo 10. Calendarios y Horarios
    Figura 10-2. Visualización de los turnos relativos al ciclo
    ectivo actual.
 
-   [figura51.png]
+   [[/img/figura51.png]]
 
    Para desplegar la selección de los horarios, recuerde cliquear
    en los triángulos invertidos negros posicionados al costado de
@@ -2767,7 +2770,7 @@ Capítulo 10. Calendarios y Horarios
 
    Figura 10-3. Visualización de períodos
 
-   [figura52.png]
+   [[/img/figura52.png]]
 
    Importante
 
@@ -2808,7 +2811,7 @@ Capítulo 10. Calendarios y Horarios
 
    Figura 10-4. Listado de horario escolar.
 
-   [figura53.png]
+   [[/img/figura53.png]]
 
    Para las modificaciones así como las altas de estos eventos
    será necesario definir (además del nombre y la descripción) los
@@ -2822,7 +2825,7 @@ Capítulo 10. Calendarios y Horarios
 
    Figura 10-5. Modificación (y alta) de horario escolar.
 
-   [figura54.png]
+   [[/img/figura54.png]]
 
    La repetición del evento: que puede utilizarse o no según sea
    el caso colocando el tilde en la casilla. El criterio de
@@ -2842,7 +2845,7 @@ Capítulo 10. Calendarios y Horarios
 
    Figura 10-6. Recurrencia y frecuencia.
 
-   [figura55.png]
+   [[/img/figura55.png]]
 
    El tipo de horario escolar (hora de clase, actividad
    extracurricular, etc.) y el turno (mañana, tarde, etc.) también
@@ -2868,7 +2871,7 @@ Capítulo 10. Calendarios y Horarios
 
    Figura 10-7. Generación manual de horarios por división.
 
-   [figura56.png]
+   [[/img/figura56.png]]
 
    El listado permite la edición de cada una de las entradas (que
    mostrarán los criterios de repetición detallados) y, a través
@@ -2898,7 +2901,7 @@ Capítulo 10. Calendarios y Horarios
 
    Figura 10-8. Horarios por docente.
 
-   [figura57.png]
+   [[/img/figura57.png]]
      __________________________________________________________
 
 10.3.2. (Horario seg´n) Secci´n/Divisi´n
@@ -2911,7 +2914,7 @@ Capítulo 10. Calendarios y Horarios
 
    Figura 10-9. Lista de divisiones y botóún "Ver horario".
 
-   [figura58.png]
+   [[/img/figura58.png]]
      __________________________________________________________
 
 Capítulo 11. Locaciones y Espacios
@@ -2926,7 +2929,7 @@ Capítulo 11. Locaciones y Espacios
 
    Figura 11-1. Listado de locaciones.
 
-   [figura59.png]
+   [[/img/figura59.png]]
      __________________________________________________________
 
 11.2. Listado de espacios por locación
@@ -2937,7 +2940,7 @@ Capítulo 11. Locaciones y Espacios
 
    Figura 11-2. Listado de espacios.
 
-   [figura60.png]
+   [[/img/figura60.png]]
 
    Ambos elementos (espacios y locaciones) permiten todas la
    edición. La siguiente figura muestra un típico formulario de
@@ -2945,7 +2948,7 @@ Capítulo 11. Locaciones y Espacios
 
    Figura 11-3. Editar espacio
 
-   [figura61.png]
+   [[/img/figura61.png]]
      __________________________________________________________
 
 Capítulo 12. Informes y Cosultas
@@ -2961,7 +2964,7 @@ Capítulo 12. Informes y Cosultas
 
    Figura 12-1. Búsqueda de alumno para certificado.
 
-   [figura62.png]
+   [[/img/figura62.png]]
 
    Una de las herramientas más interesantes es la Biblioteca de
    contenidos que permite el almacenamiento de documentos (de
@@ -2973,7 +2976,7 @@ Capítulo 12. Informes y Cosultas
 
    Figura 12-2. Biblioteca de contenidos.
 
-   [figura63.png]
+   [[/img/figura63.png]]
 
    Recuerde que para que el documento esté ingresado a una carpeta
    determinada tiene que seleccionarla (haciendo click). El nombre
@@ -2990,7 +2993,7 @@ Capítulo 12. Informes y Cosultas
 
    Figura 12-3. Visualización de boletines.
 
-   [figura64.png]
+   [[/img/figura64.png]]
      __________________________________________________________
 
 Capítulo 13. Ayuda
@@ -3005,7 +3008,7 @@ Capítulo 13. Ayuda
 
    Figura 13-1. Búsqueda de alumno para certificado.
 
-   [figura65.png]
+   [[/img/figura65.png]]
      __________________________________________________________
 
 13.2. Manual en línea.
