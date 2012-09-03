@@ -1135,7 +1135,9 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
 1.2. Instalación en Windows 
 
-   Nota: Recordamos que el sistema fue probado en la versión XP.
+Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación haciendo clic aquí.](http://www.youtube.com/watch?v=zFUT2boFCNE&feature=share&list=UUbQw3N7lOQqb_SwgXMK9vqQ )
+
+     Nota: Recordamos que el sistema ha sido probado en la versión XP y Windows 7.
      __________________________________________________________
 
 1.2.1. Requerimientos de hardware:
