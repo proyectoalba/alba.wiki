@@ -458,7 +458,7 @@ Capítulo 1. Instalación del programa
 1.1.3. Instalación
 
 
-La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.Puede encontrar un [Videotutorial de instalación (YouTube)](http://www.youtube.com/watch?v=sORPfhv382M&feature=g-upl)
+La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.Puede encontrar un [videotutorial de instalación (YouTube) haciendo clic aquí](http://www.youtube.com/watch?v=sORPfhv382M&feature=g-upl)
      __________________________________________________________
 
      Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
