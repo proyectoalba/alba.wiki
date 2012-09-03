@@ -14,3 +14,4 @@ Estamos actualizando y trasladándola ... ayudanos a migrarla a GitHub! :-)
 
 ### 0. [[Bienvenido-a-ALBA]]
 ### 1. [[Instalación-del-programa]]
+### 2. [[Interfaz de ALBA]]
