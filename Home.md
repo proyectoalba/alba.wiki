@@ -10,4 +10,7 @@ Estamos actualizando y trasladándola ... ayudanos a migrarla a GitHub! :-)
 
 
 ## * [[Errores-conocidos]]
-# * [[Manual]]
+# * Manual
+
+### 0. [[Bienvenido-a-ALBA]]
+### 1. [[Instalación-del-programa]]
