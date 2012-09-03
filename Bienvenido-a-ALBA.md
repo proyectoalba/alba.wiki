@@ -1,14 +1,12 @@
 [[alba.jpg|width=150px]]
 
-Sistema Libre de Gestión Educativa
+**_Sistema Libre de Gestión Educativa_**
 
-Equipo de Trabajo del Proyecto Alba
+   Equipo de Trabajo del Proyecto Alba.  Buenos Aires, Argentina.
 
-   Copyright © 2007 Proyecto Alba
+   Copyright © 2007 Proyecto Alba .
 
    Licencia del documento
-
-   Buenos Aires, Argentina
 
    'Manual del Usuario de ALBA' es: Licencia Creative Commons
    Atribución - CompartirDerivadasIgual 2.5 Argentina
