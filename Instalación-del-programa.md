@@ -16,7 +16,7 @@
 
 ***
 
-1.1. Instalación en GNU/Linux
+## 1.1. Instalación en GNU/Linux
 
 1.1.1. Requerimientos de hardware:
 
@@ -736,7 +736,7 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
      __________________________________________________________
 
-1.2. Instalación en Windows 
+## 1.2. Instalación en Windows 
 
 Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación haciendo clic aquí.](http://www.youtube.com/watch?v=zFUT2boFCNE&feature=share&list=UUbQw3N7lOQqb_SwgXMK9vqQ )
 
@@ -893,7 +893,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    desee.
      __________________________________________________________
 
-1.3. Ingreso al sistema
+## 1.3. Ingreso al sistema
 
    Una vez instalado, el sistema mostrará la siguiente pantalla de
    ingreso:
@@ -928,7 +928,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    [[/img/figura3.png]]
      __________________________________________________________
 
-1.4. Salida del sistema
+## 1.4. Salida del sistema
 
    Para salir de ALBA es posible utilizar el acceso de la barra
    superior orizontal.
