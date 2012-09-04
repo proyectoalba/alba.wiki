@@ -18,7 +18,7 @@
 
 ## 1.1. Instalación en GNU/Linux
 
-1.1.1. Requerimientos de hardware:
+### 1.1.1. Requerimientos de hardware:
 
    Los requerimientos del servidor son:
 
@@ -35,7 +35,7 @@
      * Resolución : 800 x 600 mínima (recomendado 1024 x 768)
      __________________________________________________________
 
-1.1.2. Requerimientos de software
+### 1.1.2. Requerimientos de software
 
    Los requerimientos de software del servidor son:
 
@@ -56,12 +56,14 @@
      * Navegador Web
           + Mozilla Firefox (recomendado sobre cualquier sistema
             operativo)
+
      __________________________________________________________
 
-1.1.3. Instalación
+### 1.1.3. Instalación
 
 
 La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.Puede encontrar un [videotutorial de instalación (YouTube) haciendo clic aquí](http://www.youtube.com/watch?v=sORPfhv382M&feature=g-upl)
+
      __________________________________________________________
 
      Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
@@ -741,9 +743,10 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación haciendo clic aquí.](http://www.youtube.com/watch?v=zFUT2boFCNE&feature=share&list=UUbQw3N7lOQqb_SwgXMK9vqQ )
 
      Nota: Recordamos que el sistema ha sido probado en la versión XP y Windows 7.
+
      __________________________________________________________
 
-1.2.1. Requerimientos de hardware:
+### 1.2.1. Requerimientos de hardware:
 
    Los requerimientos del servidor son:
 
@@ -758,9 +761,10 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
      * Procesador Pentium II en adelante
      * Ram 128 en adelante (recomendado)
      * Resolución 800 x 600 mínima (recomendado 1024 x 768)
+
      __________________________________________________________
 
-1.2.2. Requerimientos de software.
+### 1.2.2. Requerimientos de software.
 
    Los requerimientos del servidor son:
 
@@ -782,9 +786,10 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    que ya no se encuentra instalado). Para facilitarla se propone
    al usuario la instalación de XAMPP, aplicación que contiene a
    las últimas tres.
+
      __________________________________________________________
 
-1.2.3. La instalación del XAMPP
+### 1.2.3. La instalación del XAMPP
 
    Bajar el XAMPP del sitio:
    http://sourceforge.net/projects/xampp/
@@ -801,7 +806,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    opciones predeterminadas esta aplicación se instalará en
    c:\Archivos de Programa\
 
-   Nota: En el momento de iniciar la instalación, recuerde estar
+   > Nota: En el momento de iniciar la instalación, recuerde estar
    en un perfil de usuario de Windows con permiso de
    administrador.
 
@@ -833,12 +838,13 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    Puede hacerlo a través de su panel de control, presionando el
    botón "Stop" y luego, "Start" correspondiente a ese servicio.
 
-   Nota: El panel de Control del XAMPP, puede ubicarlo desplegando
+   > Nota: El panel de Control del XAMPP, puede ubicarlo desplegando
    la barra de inicio o desde un acceso directo creado en su
    escritorio.
+
      __________________________________________________________
 
-1.2.4. La instalación de ALBA
+### 1.2.4. La instalación de ALBA
 
    Una vez instalado el XAMPP, tendrá todo el software necesario
    para poder comenzar la instalación de ALBA.
@@ -926,6 +932,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    Figura 1-3. Recuadro superior
 
    [[/img/figura3.png]]
+
      __________________________________________________________
 
 ## 1.4. Salida del sistema
@@ -941,5 +948,6 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    Recuerde que aunque no se encuentre trabajando dentro del
    sistema, el navegador puede permanecer abierto y que, por el
    contrario, al cerrar el navegador ALBA se cerrará también.
+
      __________________________________________________________
 
