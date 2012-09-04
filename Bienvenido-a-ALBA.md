@@ -6,7 +6,7 @@
 
    Copyright © 2007 Proyecto Alba .
 
-   Licencia del documento
+###    Licencia del documento
 
    'Manual del Usuario de ALBA' es: Licencia Creative Commons
    Atribución - CompartirDerivadasIgual 2.5 Argentina
@@ -27,11 +27,8 @@
 
    http://www.proyectoalba.com.ar
 
-   
-***
 
-
-Presentación
+## Presentación
 
    Estimado usuario:
 
@@ -68,10 +65,8 @@ Presentación
    Equipo de trabajo del Proyecto ALBA.
 
 
-***
 
-
-Recomendaciones iniciales
+## Recomendaciones iniciales
 
    En este apartado se presentan algunas recomendaciones que
    pueden facilitar la lectura de este manual y la comprensión de
