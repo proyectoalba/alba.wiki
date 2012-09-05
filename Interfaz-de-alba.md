@@ -20,7 +20,7 @@
 
 __________________________________________________________
 
-2.1. La pantalla principal de ALBA.
+## 2.1. La pantalla principal de ALBA.
 
    La siguiente pantalla detalla, a modo de ejemplo, los elementos
    más usuales que la conforman.
@@ -43,9 +43,9 @@ __________________________________________________________
 
      __________________________________________________________
 
-2.2. Los elementos más importantes de las pantallas.
+## 2.2. Los elementos más importantes de las pantallas.
 
-2.2.1. El menú desplegable.
+### 2.2.1. El menú desplegable.
 
    Durante el desarrollo completo del uso de la herramienta se
    mantiene visible una barra horizontal desde donde se accede a
@@ -63,7 +63,7 @@ __________________________________________________________
 
      __________________________________________________________
 
-2.2.2. Los botones de la barra inferior.
+### 2.2.2. Los botones de la barra inferior.
 
    Al pie de los diferentes listados se pueden encontrar una serie
    de botones especialmente creados para manejar la información de
@@ -81,7 +81,7 @@ __________________________________________________________
 
      __________________________________________________________
 
-2.2.3. Las barras de acciones.
+### 2.2.3. Las barras de acciones.
 
    Son barras de botones, que funcionan como accesos a
    determinadas acciones a realizar sobre un elemento. El
@@ -118,7 +118,7 @@ __________________________________________________________
 
      __________________________________________________________
 
-2.2.4. Ventanas de filtros.
+### 2.2.4. Ventanas de filtros.
 
    Las ventanas de filtro, permiten hacer una búsqueda por uno o
    más criterios determinados. en un listado. El ejemplo muestra
@@ -135,7 +135,7 @@ __________________________________________________________
 
      __________________________________________________________
 
-2.2.5. Los listados de los datos.
+### 2.2.5. Los listados de los datos.
 
    Los listados generados por los datos ingresados cuentan con los
    botones típicos de una barra inferior y con una barra de
@@ -157,7 +157,7 @@ __________________________________________________________
 
      __________________________________________________________
 
-2.2.6. Los mensajes al grabar.
+### 2.2.6. Los mensajes al grabar.
 
    Siempre que se realice una acción sobre los listados (como
    edición, borrado o ingreso de un registro nuevo); en la parte
@@ -171,7 +171,7 @@ __________________________________________________________
 
      __________________________________________________________
 
-2.2.7. Las vistas de calendarios
+### 2.2.7. Las vistas de calendarios
 
    En el caso de módulos relacionados con los calendarios y
    horarios, el sistema ofrece diferentes vistas de calendarios a
