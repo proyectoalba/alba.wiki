@@ -1,3 +1,25 @@
+
+        5.1. General.
+
+              5.1.1. Definir Organización
+              5.1.2. Definir Establecimiento
+
+        5.2. Configuraciones Previas
+
+              5.2.1. Generales.
+              5.2.2. Alumnos.
+              5.2.3. Docentes.
+              5.2.4. Calendarios y Horarios.
+              5.2.5. Locaciones y Espacios.
+
+        5.3. Seguridad.
+
+              5.3.1. Usuario.
+              5.3.2. Rol.
+              5.3.3. Permiso.
+              5.3.4. Módulo.
+
+
    La sección Administración del menú desplegable, ofrece las
    primeras herramientas para configurar ALBA a la medida de las
    necesidades de su institución. Como se dijo, muchos de los
