@@ -1,4 +1,3 @@
-
    La sección Administración del menú desplegable, ofrece las
    primeras herramientas para configurar ALBA a la medida de las
    necesidades de su institución. Como se dijo, muchos de los
@@ -21,7 +20,7 @@
 
    > Importante: recuerde que ALBA posibilita la gestión de varios
    establecimientos de una misma organización. (Puede revisar las
-   definiciones de ambos conceptos en el Capítulo 3 ante cualquier
+   definiciones de ambos conceptos en el Capítulo 3 <-> ante cualquier
    duda).
    
 
