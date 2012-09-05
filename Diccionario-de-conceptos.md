@@ -25,7 +25,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
 ## 3.1. Los conceptos
 
-3.1.1. Cuentas
+### 3.1.1. Cuentas
 
    La cuenta es utilizada en ALBA como un elemento para organizar
    información de varios alumnos con un responsable común. Una
@@ -38,7 +38,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.2. Espacios
+### 3.1.2. Espacios
 
    Un espacio es un lugar que pertenece a una locación de un
    establecimiento en particular. Ejemplo de un espacio es un
@@ -46,7 +46,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.3. Establecimiento
+### 3.1.3. Establecimiento
 
    Unidad donde se organiza la oferta educativa y que cuenta con
    una autoridad máxima como responsable pedagógico
@@ -55,7 +55,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.4. Eventos
+### 3.1.4. Eventos
 
    Unidad de tiempo y espacio. En el marco del proyecto ALBA los
    eventos son utilizados para compartir información sobre estas
@@ -69,7 +69,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.5. Grados/Años
+### 3.1.5. Grados/Años
 
    Según el nivel escolar los grados (primaria) o años
    (secundaria) se definen como un grupo de alumnos que se agrupan
@@ -80,7 +80,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.6. Locación
+### 3.1.6. Locación
 
    La locación de un establecimiento, es el espacio físico donde
    se desarrolla la tarea educativa. Una locación puede
@@ -89,7 +89,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.7. Módulo
+### 3.1.7. Módulo
 
    Un módulo agrupa diferentes acciones sobre un determinado
    elemento. Por ejemplo el módulo de alumnos tiene toda la
@@ -99,7 +99,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.8. Organización
+### 3.1.8. Organización
 
    Una organización refiere a una persona jurídica que administra
    uno o más establecimientos. En ALBA, el módulo organización
@@ -110,7 +110,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.9. Permiso
+### 3.1.9. Permiso
 
    Un permiso ofrece el acceso a determinada funcionalidad de los
    módulos del sistema. ALBA cuenta con un sistema de permisos
@@ -120,7 +120,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.10. Responsables
+### 3.1.10. Responsables
 
    Un responsable de cuenta, es aquel adulto que siendo o no
    familiar de los alumnos relacionados con la misma, lleva
@@ -136,7 +136,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.11. Rol
+### 3.1.11. Rol
 
    Un rol es un grupo de permisos que se le da a una determinada
    persona según el papel y las responsabilidades que tome en el
@@ -147,7 +147,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.12. Sección/División
+### 3.1.12. Sección/División
 
    Una sección es un grupo escolar formado por alumnos que cursan
    o no el mismo grado o año, en el mismo espacio y con el mismo
@@ -160,7 +160,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
      __________________________________________________________
 
-3.1.13. Usuarios
+### 3.1.13. Usuarios
 
    Se denomina usuario a la identidad que con nombre y clave
    propia, cuenta con diferentes permisos (o roles si ya tiene uno
