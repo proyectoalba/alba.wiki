@@ -1,4 +1,3 @@
-
         4.1. Información precargada
         4.2. Información cargada como Ejemplo (Demo)
         4.3. Sugerencia para la carga inicial
@@ -55,7 +54,8 @@
 
                   Ítems conceptuales a evaluar.
 
-  
+  .
+
         Docentes :
 
                   Tipos de docentes.
@@ -65,21 +65,33 @@
                   Asignación de materias a docentes.
 
                   Horarios tentativos de docentes.
-   Horarios
+
+.
+
+        Horarios :
 
                   Turnos posibles.
 
                   Tipos de intervalos de horario.
 
                   Feriados del año (actual).
-   Locaciones
+
+.
+
+      Locaciones :
 
                   Tipos de locación.
 
                   Tipos de espacios.
-   Cuentas        Listado de cuentas con sus responsables y alumnos
-                  asociados.
-   Gesión escolar
+
+.
+
+         Cuentas : 
+                   Listado de cuentas con sus responsables y alumnos asociados.
+
+.
+
+    Gestión escolar:
 
                   Grados/Años.
 
