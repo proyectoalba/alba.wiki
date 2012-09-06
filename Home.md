@@ -21,3 +21,4 @@ Estamos actualizando y trasladándola ... ayudanos a migrarla a GitHub! :-)
 ### 6. [[Cuentas]]
 ### 7. [[Alumnos]]
 ### 8. [[Docentes]]
+### 9. [[Gestión escolar]]
