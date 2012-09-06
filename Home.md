@@ -24,3 +24,4 @@ Estamos actualizando y trasladándola ... ayudanos a migrarla a GitHub! :-)
 ### 9. [[Gestión escolar]]
 ### 10. [[Calendarios y Horarios]]
 ### 11. [[Locaciones y Espacios]]
+### 12. [[Informes y Consultas]]
