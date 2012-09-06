@@ -22,3 +22,4 @@ Estamos actualizando y trasladándola ... ayudanos a migrarla a GitHub! :-)
 ### 7. [[Alumnos]]
 ### 8. [[Docentes]]
 ### 9. [[Gestión escolar]]
+### 10. [[Calendarios y Horarios]]
