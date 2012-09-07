@@ -21,7 +21,6 @@ La siguiente lista presenta las definiciones de los conceptos
    para establecer funcionalidades para otra clase de unidades
    educativas.
 
-     __________________________________________________________
 
 ## 3.1. Los conceptos
 
@@ -36,7 +35,6 @@ La siguiente lista presenta las definiciones de los conceptos
    información contable de los pagos de las cuotas en el caso de
    escuelas o unidades educacionales privadas.
 
-     __________________________________________________________
 
 ### 3.1.2. Espacios
 
@@ -44,7 +42,6 @@ La siguiente lista presenta las definiciones de los conceptos
    establecimiento en particular. Ejemplo de un espacio es un
    aula, un laboratorio, un gimnasio, etc.
 
-     __________________________________________________________
 
 ### 3.1.3. Establecimiento
 
@@ -53,7 +50,6 @@ La siguiente lista presenta las definiciones de los conceptos
    administrativo. El establecimiento puede tener diferentes
    locaciones.
 
-     __________________________________________________________
 
 ### 3.1.4. Eventos
 
@@ -67,7 +63,6 @@ La siguiente lista presenta las definiciones de los conceptos
    modo de calendario gráfico y también exportarla a distintas
    agendas a través de un standard llamado ICal.
 
-     __________________________________________________________
 
 ### 3.1.5. Grados/Años
 
@@ -78,7 +73,6 @@ La siguiente lista presenta las definiciones de los conceptos
    primaria sería Primero. En el caso de secundarios: Primer año
    bachiller, ya que define el plan de estudios.)
 
-     __________________________________________________________
 
 ### 3.1.6. Locación
 
@@ -87,7 +81,6 @@ La siguiente lista presenta las definiciones de los conceptos
    categorizarse en sedes o anexos. (ALBA permite otras
    clasificaciones de locaciones en caso de ser necesario).
 
-     __________________________________________________________
 
 ### 3.1.7. Módulo
 
@@ -97,7 +90,6 @@ La siguiente lista presenta las definiciones de los conceptos
    como software modular, prevé que cada módulo pueda funcionar
    separadamente de otros.
 
-     __________________________________________________________
 
 ### 3.1.8. Organización
 
@@ -108,7 +100,6 @@ La siguiente lista presenta las definiciones de los conceptos
    de un futuro módulo contable en caso de tratarse de
    establecimientos educativos privados.
 
-     __________________________________________________________
 
 ### 3.1.9. Permiso
 
@@ -118,7 +109,6 @@ La siguiente lista presenta las definiciones de los conceptos
    asignados permisos para unos módulos y otros no (según lo
    gestione el administrador del sistema).
 
-     __________________________________________________________
 
 ### 3.1.10. Responsables
 
@@ -134,7 +124,6 @@ La siguiente lista presenta las definiciones de los conceptos
    cuentan con el permiso del retiro del menor del
    establecimiento.
 
-     __________________________________________________________
 
 ### 3.1.11. Rol
 
@@ -145,7 +134,6 @@ La siguiente lista presenta las definiciones de los conceptos
    edición de información alumnos, emisión de consultas y listados
    etc.
 
-     __________________________________________________________
 
 ### 3.1.12. Sección/División
 
@@ -158,7 +146,6 @@ La siguiente lista presenta las definiciones de los conceptos
    comparten el docente, el espacio y el grado/año, pongamos por
    caso: Primer Grado A.
 
-     __________________________________________________________
 
 ### 3.1.13. Usuarios
 
@@ -168,4 +155,3 @@ La siguiente lista presenta las definiciones de los conceptos
    administrador del sistema crea nuevos usuarios y define los
    diferentes accesos según sean las responsabilidades del mismo.
 
-     __________________________________________________________
