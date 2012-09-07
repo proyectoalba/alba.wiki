@@ -33,7 +33,6 @@
      * Procesador : Pentium II en adelante.
      * Memoria RAM : 128 en adelante (recomendado)
      * Resolución : 800 x 600 mínima (recomendado 1024 x 768)
-     __________________________________________________________
 
 ### 1.1.2. Requerimientos de software
 
@@ -57,18 +56,17 @@
           + Mozilla Firefox (recomendado sobre cualquier sistema
             operativo)
 
-     __________________________________________________________
 
 ### 1.1.3. Instalación
 
 
 La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.Puede encontrar un [videotutorial de instalación (YouTube) haciendo clic aquí](http://www.youtube.com/watch?v=sORPfhv382M&feature=g-upl)
 
-     __________________________________________________________
 
-     Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
 
-__________________________________________________________
+    > Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
+
+
 
 En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql? sobre una distribución de GNU/Linux Debian o Ubuntu. La idea es tener una versión desde el repositorio GitHub?, para poder instalarlo de forma local en su computadora.
 
@@ -736,7 +734,6 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
 [[/img/figura1.png]]
 
-     __________________________________________________________
 
 ## 1.2. Instalación en Windows 
 
@@ -744,7 +741,6 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
 
      Nota: Recordamos que el sistema ha sido probado en la versión XP y Windows 7.
 
-     __________________________________________________________
 
 ### 1.2.1. Requerimientos de hardware:
 
@@ -762,7 +758,6 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
      * Ram 128 en adelante (recomendado)
      * Resolución 800 x 600 mínima (recomendado 1024 x 768)
 
-     __________________________________________________________
 
 ### 1.2.2. Requerimientos de software.
 
@@ -787,7 +782,6 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    al usuario la instalación de XAMPP, aplicación que contiene a
    las últimas tres.
 
-     __________________________________________________________
 
 ### 1.2.3. La instalación del XAMPP
 
@@ -842,7 +836,6 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    la barra de inicio o desde un acceso directo creado en su
    escritorio.
 
-     __________________________________________________________
 
 ### 1.2.4. La instalación de ALBA
 
@@ -897,7 +890,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    8) Complete la información: servidor: localhost; usuario: root,
    contraseña: (ninguna) y nombre de la base de datos: la que
    desee.
-     __________________________________________________________
+ 
 
 ## 1.3. Ingreso al sistema
 
@@ -933,7 +926,6 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
 
    [[/img/figura3.png]]
 
-     __________________________________________________________
 
 ## 1.4. Salida del sistema
 
@@ -948,6 +940,3 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    Recuerde que aunque no se encuentre trabajando dentro del
    sistema, el navegador puede permanecer abierto y que, por el
    contrario, al cerrar el navegador ALBA se cerrará también.
-
-     __________________________________________________________
-
