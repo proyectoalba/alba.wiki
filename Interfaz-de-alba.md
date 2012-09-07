@@ -18,7 +18,6 @@
    de este último que conviven con las de esta aplicación
    específica.
 
-__________________________________________________________
 
 ## 2.1. La pantalla principal de ALBA.
 
@@ -41,7 +40,6 @@ __________________________________________________________
 
    6- Barra de botones inferiores. (Pueden variar según el módulo mostrado).
 
-     __________________________________________________________
 
 ## 2.2. Los elementos más importantes de las pantallas.
 
@@ -61,7 +59,6 @@ __________________________________________________________
 
    [[/img/figura5.png]]
 
-     __________________________________________________________
 
 ### 2.2.2. Los botones de la barra inferior.
 
@@ -79,7 +76,6 @@ __________________________________________________________
 
    [[/img/figura6.png]]
 
-     __________________________________________________________
 
 ### 2.2.3. Las barras de acciones.
 
@@ -116,7 +112,6 @@ __________________________________________________________
 
    8.Botón "Locación": acceso directo  al listado de las locaciones de un establecimiento.
 
-     __________________________________________________________
 
 ### 2.2.4. Ventanas de filtros.
 
@@ -133,7 +128,6 @@ __________________________________________________________
 
    [[/img/figura8.png]]
 
-     __________________________________________________________
 
 ### 2.2.5. Los listados de los datos.
 
@@ -155,7 +149,6 @@ __________________________________________________________
    Los listados pueden contar con más de una página, y por ello
    cuentan con flechas para repaginar.
 
-     __________________________________________________________
 
 ### 2.2.6. Los mensajes al grabar.
 
@@ -169,7 +162,6 @@ __________________________________________________________
    aparecer, casi siempre son relativos a la falta de información
    obligatoria para la carga del registro.
 
-     __________________________________________________________
 
 ### 2.2.7. Las vistas de calendarios
 
@@ -182,6 +174,4 @@ __________________________________________________________
    Figura 2-6. Vistas de calendarios.
 
    [[/img/figura8bis.png]]
-
-     __________________________________________________________
 
