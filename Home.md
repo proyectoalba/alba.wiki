@@ -1,11 +1,9 @@
-
 [[alba.jpg|width=150px]]
 
 
 
-## * [[Errores-conocidos]]
-# * Manual
-
+##  [[Errores-conocidos]]
+#  Manual :
 ### 0. [[Bienvenido a ALBA]]
 ### 1. [[Instalación del programa]]
 ### 2. [[Interfaz de ALBA]]
