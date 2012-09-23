@@ -1,4 +1,5 @@
 # Errores conocidos #
+
 ## 1) Parse error: syntax error, unexpected ',', expecting ##
 
 Si visualiza este error (por ejemplo ejecutar desde la línea de comandos el symfony):
