@@ -21,7 +21,7 @@ ejemplo:
 
 De ésta forma tendrá un mejor detalle del error ocurrido similar a ésta captura:.
 
-[[Image(excepcion1.png)]]
+[[/img/errores/excepcion1.png]]
 
 ## Acceso denegado ##
 
