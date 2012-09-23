@@ -1,5 +1,5 @@
-= Errores conocidos =
-== 1) Parse error: syntax error, unexpected ',', expecting ==
+# Errores conocidos #
+## 1) Parse error: syntax error, unexpected ',', expecting ##
 
 Si visualiza este error (por ejemplo ejecutar desde la línea de comandos el symfony):
 
@@ -8,7 +8,7 @@ Si visualiza este error (por ejemplo ejecutar desde la línea de comandos el sym
 Se debe a que no tiene instalado el cliente para línea de comando de php5. (ej: paquete en debian php5-cli)
 También puede deberse a que esté usando php4.
 
-== 2) Warning: require_once(PEAR.php) ==
+## 2) Warning: require_once(PEAR.php) ##
 
     Warning: require_once(PEAR.php): failed to open stream: No such file or directory in /var/www/alba/dist/phing.sandbox/lib/Zip.php on line 21
     
@@ -16,7 +16,7 @@ También puede deberse a que esté usando php4.
 
 Se debe a que no tiene instalado Pear (ej: paquete de debian php-pear)
 
-== 3) Internal Server Error ==
+## 3) Internal Server Error ##
 
 Si al entrar al sitio visualiza este error:
 
@@ -49,7 +49,7 @@ Otro posible error es que no tenga configurado en el Apache la opción:
 
 '''Nota:''' recuerde que estas acciones se deben realizar como usuario '''root''' en el sistema.
 
-== 4) Error de php.ini: ==
+## 4) Error de php.ini: ##
 
     Configuration file "/home/vlad/alba/alba/data/symfony/config/php.yml" 
     specifies that php.ini "magic_quotes_gpc" key must be set to "". 
@@ -58,7 +58,7 @@ Otro posible error es que no tenga configurado en el Apache la opción:
 A partir de la versión de symfony 0.6.3 es necesario cambiar la configuración del php.ini.
 (si no tiene acceso sobre ese archivo, debe hacerlo desde un .htaccess)
 
-== 5) Errores 404 (Not Found): ==
+## 5) Errores 404 (Not Found): ##
 
 Si bien debe tener instalado el mod_rewrite del Apache, compruebe que en la configuración 
 
@@ -66,7 +66,7 @@ del virtual host, en el directorio, tenga la opción ''!AllowOverride All'' para
 
 directivas del archivo .htaccess.
 
-== 6) Error 500 ==
+## 6) Error 500 ##
 
 Por favor compruebe si en el log del apache encuentra el siguiente texto:
 
@@ -77,7 +77,7 @@ Si lo encontró, la solución es que use el siguiente en el vhost:
     Options Indexes ExecCGI Includes SymLinksIfOwnerMatch
     AllowOverride Indexes AuthConfig FileInfo Limit
 
-== 7) PHP con safe_mode = on ==
+## 7) PHP con safe_mode = on ##
 
 Si esta corriendo php con la opción ''safe_mode = on'' 
 
@@ -85,7 +85,7 @@ y obtiene mensajes de warning acerca de no poder usar ''chmod'' o ''mkdir''
 
 deberá cambiar los permisos de los archivos segun #218
 
-== 8) Limite de memoria de php ==
+## 8) Limite de memoria de php ##
 
 Algunos de los paquetes de instalación del tipo LAMP o XAMP como diferentes versiones de php contiene por defecto un límite 
 
@@ -120,7 +120,7 @@ El archivo php.ini puede buscarlo en:
  - Lamp en Linux: /opt/lampp/etc
 
 
-== 9) Hosting no tiene habilitado algunas funciones como ini_set ==
+## 9) Hosting no tiene habilitado algunas funciones como ini_set ##
 
 El error que muestra en pantalla es:
 
@@ -132,19 +132,19 @@ El error que muestra en pantalla es:
 Hasta el momento la única solución que existe es cambiar de hosting o pedir que habiliten esas funciones.
 El problema este es que Symfony necesita estas funciones para poder actuar correctamente.
 
-== 10) Deprecated: Function eregi() is deprecated ==
+## 10) Deprecated: Function eregi() is deprecated ##
  
 Leer [http://devthought.com/tumble/2009/06/fix-ereg-is-deprecated-errors-in-php-53/]
 
 Gracias Héctor González por enviar la solución
 
-== 11) Pantalla en blanco al ingresar ==
+## 11) Pantalla en blanco al ingresar ##
 
 Una de las posibles causas de éste error es que no se tenga acceso para escribir en los directorios '''cache''' y '''log''' que se encuentran en la raíz del proyecto.
 Verificar que tenga los permisos suficientes para crear archivos en esos dos directorios para el usuario que se ejecuta el servidor web (''www-data'' en debian/ubuntu, ''httpd'' en fedora/redhat).
 
 Siempre intente ejecutar el sistema el modo depuración cuando ocurre éste problema como se indica en ReporteDeErrores
 
-== 12) No veo imágenes ni estilos correctamente ==
+## 12) No veo imágenes ni estilos correctamente ##
 
 Recuerde ejecutar la tarea ''symfony plugin:publish-assets''
