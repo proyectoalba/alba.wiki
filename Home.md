@@ -16,4 +16,8 @@
 
 ***
 
-##  [[Errores-conocidos]]
+[[Errores conocidos]]
+
+[[Reporte de errores]]
+
+***
