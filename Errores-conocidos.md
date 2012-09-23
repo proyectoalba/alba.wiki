@@ -12,7 +12,6 @@ También puede deberse a que esté usando php4.
 ## 2) Warning: require_once(PEAR.php) ##
 
     Warning: require_once(PEAR.php): failed to open stream: No such file or directory in /var/www/alba/dist/phing.sandbox/lib/Zip.php on line 21
-
     Fatal error: require_once(): Failed opening required 'PEAR.php' (include_path='/var/www/alba/alba/lib:/var/www/alba/alba/apps//lib::/var/www/alba/dist/symfony-0.6.2/lib/vendor:/var/www/alba/alba/bin/../lib:bin/lib:.:/usr/share/php:/usr/share/pear') in /var/www/alba/dist/phing.sandbox/lib/Zip.php on line 21
 
 Se debe a que no tiene instalado Pear (ej: paquete de debian php-pear)
@@ -25,16 +24,14 @@ Si al entrar al sitio visualiza este error:
 
 Para poder resolver mejor este error debe correr el sistema en modo **debug**
 recuerde verificar el log de error del apache.
-
 Para usar el sistema en modo **debug** tiene que usar como URL http://servidor/principal_dev.php
 
-
-**Nota: **Puede ser que no tenga permisos desde el APACHE para usar.
-Para verificarlo encontrando **.htaccess: Options not allowed here** en el log de error:
+**Nota:** Puede ser que no tenga permisos desde el APACHE para usar *.htaccess*.
+Puede verificarlo encontrando: Options not allowed here** en el log de error:
 
     ntbkragnarok:~# cat /var/log/apache2/error.log
 
-**Nota: **Es posible que no tenga instalado el mod_rewrite en el servidor apache.
+**Nota:** Es posible que no tenga instalado el mod_rewrite en el servidor apache.
 (en Apache 2 generalmente viene instalado, sólo que no está habilitado por defecto)
 para activar el modulo:
 
@@ -43,7 +40,6 @@ para activar el modulo:
     ntbkragnarok:~#
 
 Luego debe reiniciar el Apache para que el módulo se active.
-
 Otro posible error es que no tenga configurado en el Apache la opción:
 
     AllowOverride All
@@ -61,11 +57,7 @@ A partir de la versión de symfony 0.6.3 es necesario cambiar la configuración 
 
 ## 5) Errores 404 (Not Found): ##
 
-Si bien debe tener instalado el mod_rewrite del Apache, compruebe que en la configuración
-
-del virtual host, en el directorio, tenga la opción *!AllowOverride All* para que sean procesadas las
-
-directivas del archivo .htaccess.
+Si bien debe tener instalado el mod_rewrite del Apache, compruebe que en la configuración del virtual host, en el directorio, tenga la opción *AllowOverride All* para que sean procesadas las directivas del archivo .htaccess.
 
 ## 6) Error 500 ##
 
@@ -80,18 +72,11 @@ Si lo encontró, la solución es que use el siguiente en el vhost:
 
 ## 7) PHP con safe_mode = on ##
 
-Si esta corriendo php con la opción *safe_mode = on*
-
-y obtiene mensajes de warning acerca de no poder usar *chmod* o *mkdir*
-
-deberá cambiar los permisos de los archivos segun #218
+Si esta corriendo php con la opción *safe_mode = on* y obtiene mensajes de warning acerca de no poder usar *chmod* o *mkdir*; deberá evaluar el poder cambiar esa opción, debido a que en ciertos lugares del sistema se utilizan crear directorios (Eje Biblioteca de archivos).
 
 ## 8) Limite de memoria de php ##
 
-Algunos de los paquetes de instalación del tipo LAMP o XAMP como diferentes versiones de php contiene por defecto un límite
-
-de memoria de ejecución de los scripts muy bajo para correr el sistema de Gestión Educativa Alba.
-
+Algunos de los paquetes de instalación del tipo LAMP o XAMP como diferentes versiones de php contiene por defecto un límite de memoria de ejecución de los scripts muy bajo para correr el sistema de Gestión Educativa Alba.
 Si ud. visualiza el siguiente error, por ejemplo al ejecutar la instalación automática con el alba_loader:
 
     Fatal error: Allowed memory size of 8388608 bytes exhausted (tried to
@@ -115,11 +100,8 @@ Con 32mb como valor debería alcanzar, si aún no alcanza, puedes pasar a 64M qu
 El archivo php.ini puede buscarlo en:
 
  - Debian o derivados:  /etc/php5/
-
  - Windows: c:\windows\php.ini
-
  - Lamp en Linux: /opt/lampp/etc
-
 
 ## 9) Hosting no tiene habilitado algunas funciones como ini_set ##
 
@@ -144,7 +126,10 @@ Gracias Héctor González por enviar la solución
 Una de las posibles causas de éste error es que no se tenga acceso para escribir en los directorios **cache** y **log** que se encuentran en la raíz del proyecto.
 Verificar que tenga los permisos suficientes para crear archivos en esos dos directorios para el usuario que se ejecuta el servidor web (*www-data* en debian/ubuntu, *httpd* en fedora/redhat).
 
+Pruebe ejecutar la tarea *symfony project:permissions*
+
 Siempre intente ejecutar el sistema el modo depuración cuando ocurre éste problema como se indica en ReporteDeErrores
+
 
 ## 12) No veo imágenes ni estilos correctamente ##
 
