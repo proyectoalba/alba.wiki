@@ -12,7 +12,7 @@ También puede deberse a que esté usando php4.
 ## 2) Warning: require_once(PEAR.php) ##
 
     Warning: require_once(PEAR.php): failed to open stream: No such file or directory in /var/www/alba/dist/phing.sandbox/lib/Zip.php on line 21
-    
+
     Fatal error: require_once(): Failed opening required 'PEAR.php' (include_path='/var/www/alba/alba/lib:/var/www/alba/alba/apps//lib::/var/www/alba/dist/symfony-0.6.2/lib/vendor:/var/www/alba/alba/bin/../lib:bin/lib:.:/usr/share/php:/usr/share/pear') in /var/www/alba/dist/phing.sandbox/lib/Zip.php on line 21
 
 Se debe a que no tiene instalado Pear (ej: paquete de debian php-pear)
@@ -23,19 +23,19 @@ Si al entrar al sitio visualiza este error:
 
     Internal Server Error
 
-Para poder resolver mejor este error debe correr el sistema en modo '''debug'''
+Para poder resolver mejor este error debe correr el sistema en modo **debug**
 recuerde verificar el log de error del apache.
 
-Para usar el sistema en modo '''debug''' tiene que usar como URL http://servidor/principal_dev.php
+Para usar el sistema en modo **debug** tiene que usar como URL http://servidor/principal_dev.php
 
 
-'''Nota: '''Puede ser que no tenga permisos desde el APACHE para usar. 
-Para verificarlo encontrando '''.htaccess: Options not allowed here''' en el log de error:
+**Nota: **Puede ser que no tenga permisos desde el APACHE para usar.
+Para verificarlo encontrando **.htaccess: Options not allowed here** en el log de error:
 
     ntbkragnarok:~# cat /var/log/apache2/error.log
 
-'''Nota: '''Es posible que no tenga instalado el mod_rewrite en el servidor apache. 
-(en Apache 2 generalmente viene instalado, sólo que no está habilitado por defecto) 
+**Nota: **Es posible que no tenga instalado el mod_rewrite en el servidor apache.
+(en Apache 2 generalmente viene instalado, sólo que no está habilitado por defecto)
 para activar el modulo:
 
     ntbkragnarok:~# a2enmod rewrite
@@ -44,16 +44,16 @@ para activar el modulo:
 
 Luego debe reiniciar el Apache para que el módulo se active.
 
-Otro posible error es que no tenga configurado en el Apache la opción: 
+Otro posible error es que no tenga configurado en el Apache la opción:
 
     AllowOverride All
 
-'''Nota:''' recuerde que estas acciones se deben realizar como usuario '''root''' en el sistema.
+**Nota:** recuerde que estas acciones se deben realizar como usuario **root** en el sistema.
 
 ## 4) Error de php.ini: ##
 
-    Configuration file "/home/vlad/alba/alba/data/symfony/config/php.yml" 
-    specifies that php.ini "magic_quotes_gpc" key must be set to "". 
+    Configuration file "/home/vlad/alba/alba/data/symfony/config/php.yml"
+    specifies that php.ini "magic_quotes_gpc" key must be set to "".
     The current value is "1" (php.ini location: "/etc/php5/apache2/php.ini"). [err0001]
 
 A partir de la versión de symfony 0.6.3 es necesario cambiar la configuración del php.ini.
@@ -61,9 +61,9 @@ A partir de la versión de symfony 0.6.3 es necesario cambiar la configuración 
 
 ## 5) Errores 404 (Not Found): ##
 
-Si bien debe tener instalado el mod_rewrite del Apache, compruebe que en la configuración 
+Si bien debe tener instalado el mod_rewrite del Apache, compruebe que en la configuración
 
-del virtual host, en el directorio, tenga la opción ''!AllowOverride All'' para que sean procesadas las
+del virtual host, en el directorio, tenga la opción *!AllowOverride All* para que sean procesadas las
 
 directivas del archivo .htaccess.
 
@@ -80,15 +80,15 @@ Si lo encontró, la solución es que use el siguiente en el vhost:
 
 ## 7) PHP con safe_mode = on ##
 
-Si esta corriendo php con la opción ''safe_mode = on'' 
+Si esta corriendo php con la opción *safe_mode = on*
 
-y obtiene mensajes de warning acerca de no poder usar ''chmod'' o ''mkdir''
+y obtiene mensajes de warning acerca de no poder usar *chmod* o *mkdir*
 
 deberá cambiar los permisos de los archivos segun #218
 
 ## 8) Limite de memoria de php ##
 
-Algunos de los paquetes de instalación del tipo LAMP o XAMP como diferentes versiones de php contiene por defecto un límite 
+Algunos de los paquetes de instalación del tipo LAMP o XAMP como diferentes versiones de php contiene por defecto un límite
 
 de memoria de ejecución de los scripts muy bajo para correr el sistema de Gestión Educativa Alba.
 
@@ -106,12 +106,12 @@ donde dice:
 
 por :
 
-    memory_limit = '''64M'''  ; Opcion modificada! 
+    memory_limit = **64M**  ; Opcion modificada!
 
 Con 32mb como valor debería alcanzar, si aún no alcanza, puedes pasar a 64M que es más que suficiente.
 
-'''Nota:'''
- 
+**Nota:**
+
 El archivo php.ini puede buscarlo en:
 
  - Debian o derivados:  /etc/php5/
@@ -127,25 +127,25 @@ El error que muestra en pantalla es:
 
     Warning: ini_set() has been disabled for security reasons in lib/symfony/util/sfCore.class.php on line 188
     Warning: ini_set() has been disabled for security reasons in cache/principal/prod/config/config_bootstrap_compile.yml.php on line 138
- 
+
     Fatal error: Call to undefined function class_implements() in cache/principal/prod/config/modules_default_config_filters.yml.php on line 14
 
 Hasta el momento la única solución que existe es cambiar de hosting o pedir que habiliten esas funciones.
 El problema este es que Symfony necesita estas funciones para poder actuar correctamente.
 
 ## 10) Deprecated: Function eregi() is deprecated ##
- 
-Leer [http://devthought.com/tumble/2009/06/fix-ereg-is-deprecated-errors-in-php-53/]
+
+[Leer mas](http://devthought.com/tumble/2009/06/fix-ereg-is-deprecated-errors-in-php-53/)
 
 Gracias Héctor González por enviar la solución
 
 ## 11) Pantalla en blanco al ingresar ##
 
-Una de las posibles causas de éste error es que no se tenga acceso para escribir en los directorios '''cache''' y '''log''' que se encuentran en la raíz del proyecto.
-Verificar que tenga los permisos suficientes para crear archivos en esos dos directorios para el usuario que se ejecuta el servidor web (''www-data'' en debian/ubuntu, ''httpd'' en fedora/redhat).
+Una de las posibles causas de éste error es que no se tenga acceso para escribir en los directorios **cache** y **log** que se encuentran en la raíz del proyecto.
+Verificar que tenga los permisos suficientes para crear archivos en esos dos directorios para el usuario que se ejecuta el servidor web (*www-data* en debian/ubuntu, *httpd* en fedora/redhat).
 
 Siempre intente ejecutar el sistema el modo depuración cuando ocurre éste problema como se indica en ReporteDeErrores
 
 ## 12) No veo imágenes ni estilos correctamente ##
 
-Recuerde ejecutar la tarea ''symfony plugin:publish-assets''
+Recuerde ejecutar la tarea *symfony plugin:publish-assets*
