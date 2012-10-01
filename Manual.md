@@ -1,6 +1,6 @@
 ###    [[Bienvenido-a-ALBA]]
 
-
+@@
 
    Tabla de contenidos
    1. Instalación del programa
