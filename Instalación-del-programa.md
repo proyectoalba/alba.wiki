@@ -4,6 +4,7 @@
     * Requerimientos de software
     * Instalación
 
+
 * Instalación en Windows
 
     * Requerimientos de hardware:
@@ -18,9 +19,9 @@
 
 ***
 
-## 1.1. Instalación en GNU/Linux
+## Instalación en GNU/Linux
 
-### 1.1.1. Requerimientos de hardware:
+### Requerimientos de hardware:
 
    Los requerimientos del servidor son:
 
@@ -36,7 +37,7 @@
      * Memoria RAM : 128 en adelante (recomendado)
      * Resolución : 800 x 600 mínima (recomendado 1024 x 768)
 
-### 1.1.2. Requerimientos de software
+### Requerimientos de software
 
    Los requerimientos de software del servidor son:
 
@@ -59,7 +60,7 @@
             operativo)
 
 
-### 1.1.3. Instalación
+### Instalación
 
 
 La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.Puede encontrar un [videotutorial de instalación (YouTube) haciendo clic aquí](http://www.youtube.com/watch?v=sORPfhv382M&feature=g-upl)
