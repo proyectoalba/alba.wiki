@@ -3,12 +3,17 @@
     * Los elementos más importantes de las pantallas.
 
         * El menú desplegable.
+
         * Los botones de la barra inferior.
+
         * Las barras de acciones.
+
         * Ventanas de filtros.
+
         * Los listados de los datos.
 
             - Los mensajes al grabar.
+
             - Las vistas de calendarios
 
 
