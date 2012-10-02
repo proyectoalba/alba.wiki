@@ -4,6 +4,8 @@
 
 [[Instalación del programa]]
 
+[[Actualización del programa]]
+
 [[Interfaz de ALBA]]
 
 [[Diccionario de conceptos]]
