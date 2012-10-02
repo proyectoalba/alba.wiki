@@ -26,12 +26,12 @@
    específica.
 
 
-## 2.1. La pantalla principal de ALBA.
+## La pantalla principal de ALBA.
 
    La siguiente pantalla detalla, a modo de ejemplo, los elementos
    más usuales que la conforman.
 
-   Figura 2-1. Elementos de la pantalla principal.
+   Figura 1. Elementos de la pantalla principal.
 
    [[/img/figura4.png]]
 
@@ -48,9 +48,9 @@
    6- Barra de botones inferiores. (Pueden variar según el módulo mostrado).
 
 
-## 2.2. Los elementos más importantes de las pantallas.
+## Los elementos más importantes de las pantallas.
 
-### 2.2.1. El menú desplegable.
+### El menú desplegable.
 
    Durante el desarrollo completo del uso de la herramienta se
    mantiene visible una barra horizontal desde donde se accede a
