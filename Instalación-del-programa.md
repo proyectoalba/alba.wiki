@@ -1,10 +1,11 @@
 * Instalación en GNU/Linux
+
     * Requerimientos de hardware:     
     * Requerimientos de software
     * Instalación
 
-
 * Instalación en Windows
+
     * Requerimientos de hardware:
     * Requerimientos de software.
     * La instalación del XAMPP
@@ -12,6 +13,7 @@
 
 
 * Ingreso al sistema
+
 * Salida del sistema
 
 ***
