@@ -1,6 +1,6 @@
-* La pantalla principal de ALBA.
+* ## La pantalla principal de ALBA.
 
-    * Los elementos más importantes de las pantallas.
+    * # Los elementos más importantes de las pantallas.
 
         * El menú desplegable.
 
