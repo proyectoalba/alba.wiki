@@ -8,8 +8,8 @@
         * Ventanas de filtros.
         * Los listados de los datos.
 
-            * Los mensajes al grabar.
-            * Las vistas de calendarios
+            - Los mensajes al grabar.
+            - Las vistas de calendarios
 
 
    La interfaz de ALBA está compuesta por diversos elementos
