@@ -1,18 +1,15 @@
 * Instalación en GNU/Linux
-
-    * Requerimientos de hardware:
-             
+    * Requerimientos de hardware:     
     * Requerimientos de software
-              
     * Instalación
 
 
 * Instalación en Windows
-
     * Requerimientos de hardware:
-         * Requerimientos de software.
-         * La instalación del XAMPP
-         * La instalación de ALBA
+    * Requerimientos de software.
+    * La instalación del XAMPP
+    * La instalación de ALBA
+
 
 * Ingreso al sistema
 * Salida del sistema
