@@ -738,14 +738,14 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 [[/img/figura1.png]]
 
 
-## 1.2. Instalación en Windows 
+## Instalación en Windows 
 
 Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación haciendo clic aquí.](http://www.youtube.com/watch?v=zFUT2boFCNE&feature=share&list=UUbQw3N7lOQqb_SwgXMK9vqQ )
 
      Nota: Recordamos que el sistema ha sido probado en la versión XP y Windows 7.
 
 
-### 1.2.1. Requerimientos de hardware:
+### Requerimientos de hardware:
 
    Los requerimientos del servidor son:
 
@@ -762,7 +762,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
      * Resolución 800 x 600 mínima (recomendado 1024 x 768)
 
 
-### 1.2.2. Requerimientos de software.
+### Requerimientos de software.
 
    Los requerimientos del servidor son:
 
@@ -786,7 +786,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    las últimas tres.
 
 
-### 1.2.3. La instalación del XAMPP
+### La instalación del XAMPP
 
    Bajar el XAMPP del sitio:
    http://sourceforge.net/projects/xampp/
@@ -840,7 +840,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    escritorio.
 
 
-### 1.2.4. La instalación de ALBA
+### La instalación de ALBA
 
    Una vez instalado el XAMPP, tendrá todo el software necesario
    para poder comenzar la instalación de ALBA.
@@ -895,12 +895,12 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    desee.
  
 
-## 1.3. Ingreso al sistema
+## Ingreso al sistema
 
    Una vez instalado, el sistema mostrará la siguiente pantalla de
    ingreso:
 
-   Figura 1-1. ingreso al sistema
+   Figura 1. ingreso al sistema
 
    [[/img/figura1.png]]
 
@@ -916,7 +916,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    así como la el detalle de las libertades que definen al
    Software Libre y posibilidades de contacto.
 
-   Figura 1-2. Bienvenida al sistema
+   Figura 2. Bienvenida al sistema
 
    [[/img/figura2.png]]
 
@@ -925,12 +925,12 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    ciclo lectivo, si es que ya se encuentran ingresados y el
    sistema se utilizó con anterioridad).
 
-   Figura 1-3. Recuadro superior
+   Figura 3. Recuadro superior
 
    [[/img/figura3.png]]
 
 
-## 1.4. Salida del sistema
+## Salida del sistema
 
    Para salir de ALBA es posible utilizar el acceso de la barra
    superior orizontal.
