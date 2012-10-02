@@ -1,4 +1,4 @@
-## Version 1.1 --> 1.2
+**Version 1.1 --> 1.2**
 
 Es necesario tener en cuenta los siguientes pasos:
 
@@ -14,14 +14,16 @@ Es necesario tener en cuenta los siguientes pasos:
 
 `# mysql -u su_usuario -p su_base_actual_alba < data/sql/db-1.1-1.2.sql`
 
-    Realice una instalacion limpia, no solo alcanza con sobreescribir todos los archivos porque hay archivos que ya no existen y no deberian quedar en su aplicación.
-    Vuelva a configurar sus archivos de conexion a la base config/databases.yml y config/propel.ini
-    Compruebe los permisos:
+* Realice una instalacion limpia, no solo alcanza con sobreescribir todos los archivos porque hay archivos que ya no existen y no deberian quedar en su aplicación.
+  
+* Vuelva a configurar sus archivos de conexion a la base config/databases.yml y config/propel.ini
+ 
+* Compruebe los permisos:
 
-    # ./symfony fix-perms
+`# ./symfony fix-perms`
 
-    Borre el cache actual
+* Borre el cache actual
 
-    # ./symfony clear-cache
+`# ./symfony clear-cache`
 
-    Ingrese a la aplicación desde su navegador. 
+* Ingrese a la aplicación desde su navegador. 
