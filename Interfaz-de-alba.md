@@ -1,6 +1,6 @@
 * ## La pantalla principal de ALBA.
 
-    * # Los elementos más importantes de las pantallas.
+    * ### Los elementos más importantes de las pantallas.
 
         * El menú desplegable.
 
@@ -16,6 +16,7 @@
 
             - Las vistas de calendarios
 
+***
 
    La interfaz de ALBA está compuesta por diversos elementos
    gráficos con características que se detallan a continuación. Es
