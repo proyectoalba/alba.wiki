@@ -11,7 +11,7 @@
    La siguiente pantalla detalla, a modo de ejemplo, los elementos
    más usuales que la conforman.
 
-   Figura 4. Elementos de la pantalla principal.
+   __Figura 4. Elementos de la pantalla principal.__
 
    [[/img/figura4.png]]
 
