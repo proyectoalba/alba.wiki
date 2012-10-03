@@ -1,6 +1,6 @@
 [[alba.jpg|width=100px]]
 
-[[Bienvenido a ALBA]]
+[[Bienvenido a ALBA ]]
 
 [[Instalación del programa]]
 
