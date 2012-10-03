@@ -1,4 +1,3 @@
-
    La interfaz de ALBA está compuesta por diversos elementos
    gráficos con características que se detallan a continuación. Es
    importante recordar que, como se trata de una aplicación cuyo
@@ -157,7 +156,7 @@
    horarios, el sistema ofrece diferentes vistas de calendarios a
    modo de agenda. En esos casos es posible visualizar "eventos"
    diaria, semanal, mensual y anualmente. Para más información
-   sobre el concepto de "evento" puede consultar [esta otra sección del manual](.wiki/Diccionario-de-conceptos).
+   sobre el concepto de "evento" puede consultar [esta otra sección del manual](https://github.com/proyectoalba/alba/wiki/Diccionario-de-conceptos).
 
    Figura 2-6. Vistas de calendarios.
 
