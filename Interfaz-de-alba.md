@@ -1,22 +1,3 @@
-* # La pantalla principal de ALBA.
-
-    * ### Los elementos más importantes de las pantallas.
-
-        * El menú desplegable.
-
-        * Los botones de la barra inferior.
-
-        * Las barras de acciones.
-
-        * Ventanas de filtros.
-
-        * Los listados de los datos.
-
-            - Los mensajes al grabar.
-
-            - Las vistas de calendarios
-
-***
 
    La interfaz de ALBA está compuesta por diversos elementos
    gráficos con características que se detallan a continuación. Es
@@ -26,12 +7,12 @@
    específica.
 
 
-## 2.1. La pantalla principal de ALBA.
+## La pantalla principal de ALBA.
 
    La siguiente pantalla detalla, a modo de ejemplo, los elementos
    más usuales que la conforman.
 
-   Figura 2-1. Elementos de la pantalla principal.
+   Figura 4. Elementos de la pantalla principal.
 
    [[/img/figura4.png]]
 
@@ -48,9 +29,9 @@
    6- Barra de botones inferiores. (Pueden variar según el módulo mostrado).
 
 
-## 2.2. Los elementos más importantes de las pantallas.
+## Los elementos más importantes de las pantallas.
 
-### 2.2.1. El menú desplegable.
+### El menú desplegable.
 
    Durante el desarrollo completo del uso de la herramienta se
    mantiene visible una barra horizontal desde donde se accede a
@@ -62,12 +43,12 @@
    contenga un submenú dentro, que está señalizado por un
    triángulo negro y pequeño, a modo de flecha hacia la derecha.
 
-   Figura 2-2. El menú desplegable.
+   Figura 5. El menú desplegable.
 
    [[/img/figura5.png]]
 
 
-### 2.2.2. Los botones de la barra inferior.
+### Los botones de la barra inferior.
 
    Al pie de los diferentes listados se pueden encontrar una serie
    de botones especialmente creados para manejar la información de
@@ -79,12 +60,12 @@
    acceso directo por ejemplo al módulo "Cuentas" (si se trata del
    listado de alumnos), entre otras funciones.
 
-   Figura 2-3. Botones de la barra inferior.
+   Figura 6. Botones de la barra inferior.
 
    [[/img/figura6.png]]
 
 
-### 2.2.3. Las barras de acciones.
+### Las barras de acciones.
 
    Son barras de botones, que funcionan como accesos a
    determinadas acciones a realizar sobre un elemento. El
@@ -94,7 +75,7 @@
    al pasar con el mouse sobre el ícono, se informa el nombre de
    la acción.
 
-   Figura 2-4. Barras de acciones.
+   Figura 7. Barras de acciones.
 
    [[/img/figura7.png]]
 
@@ -120,7 +101,7 @@
    8.Botón "Locación": acceso directo  al listado de las locaciones de un establecimiento.
 
 
-### 2.2.4. Ventanas de filtros.
+### Ventanas de filtros.
 
    Las ventanas de filtro, permiten hacer una búsqueda por uno o
    más criterios determinados. en un listado. El ejemplo muestra
@@ -131,12 +112,12 @@
    Diferentes módulos del ALBA utilizan este sistema para mejorar
    las búsquedas.
 
-   Figura 2-5. Ventanas de filtros.
+   Figura 8. Ventanas de filtros.
 
    [[/img/figura8.png]]
 
 
-### 2.2.5. Los listados de los datos.
+### Los listados de los datos.
 
    Los listados generados por los datos ingresados cuentan con los
    botones típicos de una barra inferior y con una barra de
@@ -157,7 +138,7 @@
    cuentan con flechas para repaginar.
 
 
-### 2.2.6. Los mensajes al grabar.
+### Los mensajes al grabar.
 
    Siempre que se realice una acción sobre los listados (como
    edición, borrado o ingreso de un registro nuevo); en la parte
@@ -170,13 +151,13 @@
    obligatoria para la carga del registro.
 
 
-### 2.2.7. Las vistas de calendarios
+### Las vistas de calendarios
 
    En el caso de módulos relacionados con los calendarios y
    horarios, el sistema ofrece diferentes vistas de calendarios a
    modo de agenda. En esos casos es posible visualizar "eventos"
    diaria, semanal, mensual y anualmente. Para más información
-   sobre el concepto de "evento" puede consultar el Capítulo 3.
+   sobre el concepto de "evento" puede consultar [esta otra sección del manual](.wiki/Diccionario-de-conceptos).
 
    Figura 2-6. Vistas de calendarios.
 
