@@ -1,5 +1,5 @@
 La siguiente lista presenta las definiciones de los conceptos
-   utilizados para la elaboración de este sistema de gestión.
+   utilizados para la elaboración de este sistema de gestión [[alba.jpg|width=50px]].
 
 * Cuentas
 * Espacios
@@ -23,9 +23,9 @@ La siguiente lista presenta las definiciones de los conceptos
    educativas.
 
 
-## 3.1. Los conceptos
+## Los conceptos
 
-### 3.1.1. Cuentas
+### Cuentas
 
    La cuenta es utilizada en ALBA como un elemento para organizar
    información de varios alumnos con un responsable común. Una
@@ -37,14 +37,14 @@ La siguiente lista presenta las definiciones de los conceptos
    escuelas o unidades educacionales privadas.
 
 
-### 3.1.2. Espacios
+### Espacios
 
    Un espacio es un lugar que pertenece a una locación de un
    establecimiento en particular. Ejemplo de un espacio es un
    aula, un laboratorio, un gimnasio, etc.
 
 
-### 3.1.3. Establecimiento
+### Establecimiento
 
    Unidad donde se organiza la oferta educativa y que cuenta con
    una autoridad máxima como responsable pedagógico
@@ -52,9 +52,9 @@ La siguiente lista presenta las definiciones de los conceptos
    locaciones.
 
 
-### 3.1.4. Eventos
+### Eventos
 
-   Unidad de tiempo y espacio. En el marco del proyecto ALBA los
+   Unidad de tiempo y espacio. En el marco del proyecto [[alba.jpg|width=50px]] los
    eventos son utilizados para compartir información sobre estas
    unidades a lo largo de toda la aplicación. Así, por ejemplo,
    las horas de clase son consideradas "eventos" y la
@@ -65,7 +65,7 @@ La siguiente lista presenta las definiciones de los conceptos
    agendas a través de un standard llamado ICal.
 
 
-### 3.1.5. Grados/Años
+### Grados/Años
 
    Según el nivel escolar los grados (primaria) o años
    (secundaria) se definen como un grupo de alumnos que se agrupan
@@ -75,15 +75,15 @@ La siguiente lista presenta las definiciones de los conceptos
    bachiller, ya que define el plan de estudios.)
 
 
-### 3.1.6. Locación
+### Locación
 
    La locación de un establecimiento, es el espacio físico donde
    se desarrolla la tarea educativa. Una locación puede
-   categorizarse en sedes o anexos. (ALBA permite otras
+   categorizarse en sedes o anexos. ([[alba.jpg|width=50px]] permite otras
    clasificaciones de locaciones en caso de ser necesario).
 
 
-### 3.1.7. Módulo
+### Módulo
 
    Un módulo agrupa diferentes acciones sobre un determinado
    elemento. Por ejemplo el módulo de alumnos tiene toda la
@@ -92,7 +92,7 @@ La siguiente lista presenta las definiciones de los conceptos
    separadamente de otros.
 
 
-### 3.1.8. Organización
+### Organización
 
    Una organización refiere a una persona jurídica que administra
    uno o más establecimientos. En ALBA, el módulo organización
@@ -102,16 +102,16 @@ La siguiente lista presenta las definiciones de los conceptos
    establecimientos educativos privados.
 
 
-### 3.1.9. Permiso
+### Permiso
 
    Un permiso ofrece el acceso a determinada funcionalidad de los
-   módulos del sistema. ALBA cuenta con un sistema de permisos
+   módulos del sistema. [[alba.jpg|width=50px]] cuenta con un sistema de permisos
    para administrar la seguridad, donde un usuario puede tener
    asignados permisos para unos módulos y otros no (según lo
    gestione el administrador del sistema).
 
 
-### 3.1.10. Responsables
+### Responsables
 
    Un responsable de cuenta, es aquel adulto que siendo o no
    familiar de los alumnos relacionados con la misma, lleva
@@ -120,13 +120,13 @@ La siguiente lista presenta las definiciones de los conceptos
    responder ante las consultas administrativas de la
    organización, etc.
 
-   ALBA permite establecer la relación (parental o no) entre el
+   [[alba.jpg|width=50px]] permite establecer la relación (parental o no) entre el
    responsable y los alumnos de la cuenta, así como establecer si
    cuentan con el permiso del retiro del menor del
    establecimiento.
 
 
-### 3.1.11. Rol
+### Rol
 
    Un rol es un grupo de permisos que se le da a una determinada
    persona según el papel y las responsabilidades que tome en el
@@ -136,23 +136,23 @@ La siguiente lista presenta las definiciones de los conceptos
    etc.
 
 
-### 3.1.12. Sección/División
+### Sección/División
 
    Una sección es un grupo escolar formado por alumnos que cursan
    o no el mismo grado o año, en el mismo espacio y con el mismo
    equipo de docentes. Por ejemplo, en una escuela primaria pueden
-   existir las secciones A y B. En ALBA (como en la forma de
+   existir las secciones A y B. En [[alba.jpg|width=50px]] (como en la forma de
    expresión coloquial) se toma a la división como un grado/año +
    sección/división, siendo entonces un grupo de alumnos que
    comparten el docente, el espacio y el grado/año, pongamos por
    caso: Primer Grado A.
 
 
-### 3.1.13. Usuarios
+### Usuarios
 
    Se denomina usuario a la identidad que con nombre y clave
    propia, cuenta con diferentes permisos (o roles si ya tiene uno
-   definido) para realizar acciones en el sistema ALBA. En ALBA el
+   definido) para realizar acciones en el sistema. En [[alba.jpg|width=50px]] el
    administrador del sistema crea nuevos usuarios y define los
    diferentes accesos según sean las responsabilidades del mismo.
 
