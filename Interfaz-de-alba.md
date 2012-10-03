@@ -1,4 +1,3 @@
-
    La interfaz de [[alba.jpg|width=50px]] está compuesta por diversos elementos 
    gráficos con características que se detallan a continuación. Es
    importante recordar que, como se trata de una aplicación cuyo
@@ -7,7 +6,7 @@
    específica.
 
 
-## La pantalla principal de ALBA.
+## La pantalla principal de [[alba.jpg|width=70px]].
 
    La siguiente pantalla detalla, a modo de ejemplo, los elementos
    más usuales que la conforman.
