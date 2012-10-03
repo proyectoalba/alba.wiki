@@ -1,4 +1,5 @@
-   La interfaz de ALBA está compuesta por diversos elementos
+
+   La interfaz de [[alba.jpg|width=50px]] está compuesta por diversos elementos 
    gráficos con características que se detallan a continuación. Es
    importante recordar que, como se trata de una aplicación cuyo
    uso se desenvuelve sobre un navegador, existen muchas funciones
