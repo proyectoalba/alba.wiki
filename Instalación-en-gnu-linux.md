@@ -5,7 +5,7 @@
      * Procesador: Pentium III
      * Memoria RAM: 256
 
-   Nota: Los requerimientos de hardware del servidor, son
+   > Nota: Los requerimientos de hardware del servidor, son
    relativos a la cantidad de terminales.
 
    Los requerimientos para la terminal son:
