@@ -49,5 +49,5 @@ En modo de desarrollo el sistema genera un archivo de registro en el directorio 
 
 El contenido del archivo puede ser útil para detectar el origen del error.
 
-  **IMPORTANTE:** El tamaño del archivo puede ser considerablemente grande si suele usar el sistema en éste entorno. Por lo tanto si va enviar o adjuntar el archivo asegúrese de cortar las partes irrelevantes y/o usar alguna herramienta de compresión (gzip, tar, bzip, etc).
+  > **IMPORTANTE:** El tamaño del archivo puede ser considerablemente grande si suele usar el sistema en éste entorno. Por lo tanto si va enviar o adjuntar el archivo asegúrese de cortar las partes irrelevantes y/o usar alguna herramienta de compresión (gzip, tar, bzip, etc).
 
