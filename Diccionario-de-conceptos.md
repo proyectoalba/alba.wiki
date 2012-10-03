@@ -1,21 +1,22 @@
-              3.1.1. Cuentas
-              3.1.2. Espacios
-              3.1.3. Establecimiento
-              3.1.4. Eventos
-              3.1.5. Grados/Años
-              3.1.6. Locación
-              3.1.7. Módulo
-              3.1.8. Organización
-              3.1.9. Permiso
-              3.1.10. Responsables
-              3.1.11. Rol
-              3.1.12. Sección/División
-              3.1.13. Usuarios
-
-
-
 La siguiente lista presenta las definiciones de los conceptos
    utilizados para la elaboración de este sistema de gestión.
+
+* Cuentas
+* Espacios
+* Establecimiento
+* Eventos
+* Grados/Años
+* Locación
+* Módulo
+* Organización
+* Permiso
+* Responsables
+* Rol
+* Sección/División
+* Usuarios
+
+
+
    Algunos de ellos reflejan elementos utilizados en la vida
    cotidiana de las escuelas; otros, por el contrario, son útiles
    para establecer funcionalidades para otra clase de unidades
