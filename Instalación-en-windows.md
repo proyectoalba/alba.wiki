@@ -1,6 +1,6 @@
 Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación haciendo clic aquí.](http://www.youtube.com/watch?v=zFUT2boFCNE&feature=share&list=UUbQw3N7lOQqb_SwgXMK9vqQ )
 
-     Nota: Recordamos que el sistema ha sido probado en la versión XP y Windows 7.
+     > Nota: Recordamos que el sistema ha sido probado en la versión XP y Windows 7.
 
 
 ### Requerimientos de hardware:
@@ -10,7 +10,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
      * Procesador Pentium III
      * Ram 256
 
-   Nota: Los requerimientos de hardware del servidor, son
+   >Nota: Los requerimientos de hardware del servidor, son
    relativos a la cantidad de terminales.
 
    Los requerimientos para la terminal son:
@@ -191,7 +191,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
 ## Salida del sistema
 
    Para salir de ALBA es posible utilizar el acceso de la barra
-   superior orizontal.
+   superior horizontal.
 
    Es importante haber grabado la información actual antes de
    optar por salir por medio del menú. Al salir, el sistema
