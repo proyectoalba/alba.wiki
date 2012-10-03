@@ -1,11 +1,4 @@
-        4.1. Información precargada
-        4.2. Información cargada como Ejemplo (Demo)
-        4.3. Sugerencia para la carga inicial
-        4.4. Otras configuraciones de ALBA
-
-
-
-   Al instalar ALBA por primera vez el sistema ya cuenta con
+   Al instalar [[alba.jpg|width=50px]] por primera vez el sistema ya cuenta con
    información precargada para facilitar su uso inicial. Si bien
    la precarga contempla especialmente escuelas de la Ciudad de
    Buenos Aires, todas las precargas pueden ser modificadas según
@@ -14,11 +7,11 @@
 
    En las siguientes secciones se presenta el tipo de información
    precargada así como una sugerencia para la carga inicial, la
-   primera vez que se utiliza ALBA.
+   primera vez que se utiliza [[alba.jpg|width=50px]].
 
 
 
-## 4.1. Información precargada
+## Información precargada
 
    Existe información que se encuentra precargada en el sistema
    para permitir su funcionamiento inicial: por un lado un
@@ -32,12 +25,12 @@
    establecimiento.
 
 
-## 4.2. Información cargada como Ejemplo (Demo)
+## Información cargada como Ejemplo (Demo)
 
-   Si optó por la opción de instalar ALBA integrando los datos del
+   Si optó por la opción de instalar [[alba.jpg|width=50px]] integrando los datos del
    Ejemplo, también contará como precargados los siguientes datos.
 
-   Tabla 4-1. Información cargada como Ejemplo.
+   Tabla 1. Información cargada como Ejemplo.
     Respecto de           Información cargada como ejemplo.
    Generales      Listado de distritos escolares de CABA.
  
@@ -103,7 +96,7 @@
 
 ## 4.3. Sugerencia para la carga inicial
 
-   Una vez instalado ALBA será necesario seguir un orden lógico
+   Una vez instalado [[alba.jpg|width=50px]] será necesario seguir un orden lógico
    para la carga inicial de los datos:
 
    1) cargar la Organización y el Establecimiento. Accediendo por
@@ -134,7 +127,8 @@
    correspondiente inicio y fin. A su vez, será necesario marcar
    con un tilde cuál será el ciclo predeterminado como actual. El
    seleccionado, se mostrará por defecto en el ángulo superior
-   derecho mientras se trabaja con el ALBA.
+   derecho mientras se trabaja con [[alba.jpg|width=50px]].
+.
 
    >Importante: es posible acceder a otros ciclos lectivos cambiándolo
    directamente del cuadro de estado del vértice superior derecho,
@@ -186,9 +180,7 @@
    alumnos, que relacionados con una cuenta, luego se insertarán
    en un grado/año y una división/sección determinada.
 
-   Importante
-
-   recuerde que es posible agregar los responsables y alumnos de
+   > Importante : recuerde que es posible agregar los responsables y alumnos de
    la cuenta (incluso duplicando los datos de dirección y
    teléfono) a partir del botón "Agregar alumnos y responsables"
    accesible ingresando a una cuenta, desde el listado de cuentas.
@@ -205,7 +197,7 @@
    se pueden realizar las relaciones sin mayores dificultades.
 
 
-## 4.4. Otras configuraciones de ALBA
+## Otras configuraciones de [[alba.jpg|width=70px]]
 
    Otra de las configuraciones iniciales importantes pueden ser
    previas a la carga de la información sugerida, es la carga de
@@ -214,4 +206,4 @@
 
    La jerarquía y accesos posibles de los Usuarios al sistema,
    está dada según los Roles que le sean asignados, y los Permisos
-   con los que cuente. (Ver 5.4 Seguridad). <->
+   con los que cuente. (Ver el tercer apartado,_Seguridad_, en la sección de [[Administración]] del Manual).
