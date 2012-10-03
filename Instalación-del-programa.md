@@ -1,11 +1,11 @@
-* Instalación en GNU/Linux
+* [[ Instalación en GNU/Linux ]]
 
     * Requerimientos de hardware:     
     * Requerimientos de software
     * Instalación
 
 
-* Instalación en Windows
+* [[ Instalación en Windows ]]
 
     * Requerimientos de hardware:
     * Requerimientos de software.
