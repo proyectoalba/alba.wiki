@@ -32,7 +32,7 @@
 
    Tabla 1. Información cargada como Ejemplo.
     Respecto de           Información cargada como ejemplo.
-   Generales      Listado de distritos escolares de la Ciudad Autónoma de Buenoa Aires.
+   Generales      Listado de distritos escolares de la Ciudad Autónoma de Buenos Aires.
  
 
           Alumnos:
