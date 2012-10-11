@@ -2,7 +2,6 @@
 
 # _Página en construcción !_
 
-@@
 
 ### Requerimientos de software
 
@@ -15,10 +14,9 @@
           + PHP-GD (recomendado)
      * Servidor de base de datos
           + Mysql 4.1.x o superior (para soporte utf8)
-     * Aplicativo que incluye los anteriores
-          + XAMPP (sugerido en los detalles de instalación)
+
      * Sistema Operativo
-          + GNU/Linux
+          + CentOS / RedHat  (GNU/Linux)
 
    Los requerimientos de software de la terminal son:
 
@@ -34,7 +32,7 @@
 
 
 
-En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql? sobre una distribución de GNU/Linux Debian o Ubuntu. La idea es tener una versión desde el repositorio GitHub?, para poder instalarlo de forma local en su computadora.
+En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql sobre una distribución de GNU/Linux CentOS o RedHay. La idea es tener una versión desde el repositorio GitHub, para poder instalarlo de forma local en su computadora.
 
 Básicamente el proceso de la instalación desde cero consta de 3 pasos:
 
