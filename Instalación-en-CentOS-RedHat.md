@@ -42,11 +42,68 @@ Básicamente el proceso de la instalación desde cero consta de 3 pasos:
 
 **Paquetes necesarios**
 
-Se deben instalar los siguientes paquetes para poder ejecutar la aplicación en nuestro equipo:
+### Instalación de Apache
+
+ Desde la terminal, tecleamos
+
+    $ yum update
+
+Una vez que nuestro sistema este actualizado, procederemos a instalar el servidor APACHE que es nuestro motor web.
+
+    $ yum install httpd httpd-devel
+
+Una vez nuestro servidor APACHE ( httpd ) lo tenemos cargado debemos iniciar el servicio:
+
+    $ service httpd start
+
+Para que se inicie el sistema cada vez que se reinicie debemos incluir este comando
+
+    $ /etc/init.d/httpd start
+
+    $ chkconfig --level 345 httpd on
+
+### Instalación de MySQL
+
+Tras haber instalado nuestro motor web, vamos a proceder a instalar nuestro motor de Base de Datos.
+
+    $ yum install mysql mysql-server mysql-devel
+
+Como hicimos anteriormente una vez instalado MySQL debemos iniciar el servicio con el siguiente comando:
+
+    $ service mysqld start
+
+Una vez reiniciado el servicio debemos configurar la contraseña de unsuario Root, ya que esta viene en blanco y si la dejamos así, cualquier persona puede ingresar a su base de datos. Para eelo procederemos de la siguiente forma.
+
+En la consola escribiremos: mysql y una vez dentro del sistema introduciremos la contraseña con el siguiente comando:
+
+    $ mysql
+
+    SET password=PASSWORD('mipassword');
+
+A partir de este momento para poder ingresar en su MySQL deberá utilizar el siguiente comando:
+
+    $ mysql -u root -p
+
+y a continuación debemos introducir el password que hayamos definido.
+
+### Instalar PHP5
+
+Ya sólo nos queda instalar PHP5 y sus modulos para que enlacen correctamente con APACHE y MySQL con la siguiente transacción:
+
+    $ yum install php php-mysql php-common php-gd php-mbstring php-mcrypt php-devel php-xml
 
 
-     sudo aptitude install apache2 mysql-server libapache2-mod-php5 php5-cli php5-gd php5-mysql php5-xsl git
+Completada la instalación de PHP5 debemos de reiniciar el servicio de MySQL para que quede correctamente enlazado, para esto teclearemos:
 
+    $ service mysqld restart
+
+Una vez que nuestro servicio de MySQL ha sido reiniciado ya tendremos nuestro servidor de LAMP listo para usar.
+
+La carpeta raíz donde podremos alojar nuestras páginas web, blog etc... estará en:
+
+    $ cd /var/www/html
+
+>>
 
 Suponiendo que la instalación se realizará en /var/www, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
 
