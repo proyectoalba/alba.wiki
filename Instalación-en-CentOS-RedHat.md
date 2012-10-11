@@ -1,4 +1,4 @@
-[Fuente :](http://www.jorfam.es/index.php?option=com_k2&view=item&id=4:intalaci%C3%B3n-de-servidor-lamp-en-centos&Itemid=11)
+[Fuente : http://www.jorfam.es](http://www.jorfam.es/index.php?option=com_k2&view=item&id=4:intalaci%C3%B3n-de-servidor-lamp-en-centos&Itemid=11)
 
 # _Página en construcción !_
 
@@ -24,15 +24,11 @@
           + Mozilla Firefox (recomendado sobre cualquier sistema
             operativo)
 
-
-### Instalación
-
-
     > Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
 
 
 
-En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql sobre una distribución de GNU/Linux CentOS o RedHay. La idea es tener una versión desde el repositorio GitHub, para poder instalarlo de forma local en su computadora.
+En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql sobre una distribución de GNU/Linux CentOS o RedHat. La idea es tener una versión desde el repositorio GitHub, para poder instalarlo de forma local en su computadora.
 
 Básicamente el proceso de la instalación desde cero consta de 3 pasos:
 
@@ -40,7 +36,7 @@ Básicamente el proceso de la instalación desde cero consta de 3 pasos:
     2.Crear los archivos de configuración
     3.Cargar una base de datos inicial 
 
-**Paquetes necesarios**
+ Previamente deberemos tener instalada la popular [arquitectura de servicio Web LAMP](http://es.wikipedia.org/wiki/LAMP) 
 
 ### Instalación de Apache
 
