@@ -48,7 +48,7 @@ La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHu
 
 
 
-En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql? sobre una distribución de GNU/Linux Debian o Ubuntu. La idea es tener una versión desde el repositorio GitHub?, para poder instalarlo de forma local en su computadora.
+En este tutorial vamos a instalar Alba en un entorno con Apache, PHP y MySql sobre una distribución de GNU/Linux Debian o Ubuntu. La idea es tener una versión desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en su computadora.
 
 Básicamente el proceso de la instalación desde cero consta de 3 pasos:
 
