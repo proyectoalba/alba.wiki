@@ -1,5 +1,7 @@
 [Fuente :](http://www.jorfam.es/index.php?option=com_k2&view=item&id=4:intalaci%C3%B3n-de-servidor-lamp-en-centos&Itemid=11)
 
+# _Página en construcción !_
+
 @@
 
 ### Requerimientos de software
