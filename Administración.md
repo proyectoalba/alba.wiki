@@ -1,3 +1,4 @@
+BORRAR<
 
         5.1. General.
 
@@ -18,7 +19,7 @@
               5.3.2. Rol.
               5.3.3. Permiso.
               5.3.4. Módulo.
-
+/>
 
    La sección Administración del menú desplegable, ofrece las
    primeras herramientas para configurar ALBA a la medida de las
@@ -26,29 +27,29 @@
    datos se encuentran precargados para posibilitar un uso
    inicial. En esos casos será necesario editar esa información.
    
-## 5.1. General.
+## General.
 
-### 5.1.1. Definir Organización
+### Definir Organización
 
-   ALBA provee como ejemplo datos cargados del nombre y la
+   [[alba.jpg|width=50px]]provee como ejemplo datos cargados del nombre y la
    descripción de la organización, que deberán ser removidos y
    completados.
     
 
-### 5.1.2. Definir Establecimiento
+### Definir Establecimiento
 
    De la misma forma, será necesario editar los datos del o los
    establecimientos con los que cuente la organización.
 
    > Importante: recuerde que ALBA posibilita la gestión de varios
    establecimientos de una misma organización. (Puede revisar las
-   definiciones de ambos conceptos en el Capítulo 3 <-> ante cualquier
+   definiciones de ambos conceptos en [esta otra sección del manual](https://github.com/proyectoalba/alba/wiki/Diccionario-de-conceptos), ante cualquier
    duda).
    
 
-## 5.2. Configuraciones Previas
+## Configuraciones Previas
 
-### 5.2.1. Generales.
+### Generales.
 
    En este tipo de configuración se incluyen los países,
    provincias, distritos escolares, categorías de IVA, Tipos de
@@ -57,7 +58,7 @@
    establecimiento.
      
 
-### 5.2.2. Alumnos.
+### Alumnos.
 
    Integra las configuraciones de:
 
@@ -123,7 +124,7 @@
    [[/img/figura13.png]]
      
 
-### 5.2.3. Docentes.
+### Docentes.
 
    Integra las configuraciones de:
 
@@ -131,7 +132,7 @@
    categorías de docentes según el cargo, proporcionando una breve
    descripción. Posibilita acciones de edición.
 
-   Figura 5-6. Tipos de docente.
+   Figura 6. Tipos de docente.
 
    [[/img/figura14.png]]
 
@@ -141,12 +142,12 @@
    cargo y una breve descripción explicativa. Se permiten acciones
    de edición.
 
-   Figura 5-7. Motivos de baja.
+   Figura 7. Motivos de baja.
 
    [[/img/figura15.png]]
      
 
-### 5.2.4. Calendarios y Horarios.
+### Calendarios y Horarios.
 
    Integra las configuraciones de:
 
@@ -155,7 +156,7 @@
    lectivos deberá ser señalizado como el actual y actuará como
    predeterminado en las futuras cargas de datos.
 
-   Figura 5-8. Ciclos lectivos.
+   Figura 8. Ciclos lectivos.
 
    [[/img/figura16.png]]
 
@@ -164,7 +165,7 @@
    períodos para la incorporación de calificaciones futuras de los
    alumnos y otras visualizaciones de la información.
 
-   Figura 5-9. Períodos.
+   Figura 9. Períodos.
 
    [[/img/figura17.png]]
 
@@ -181,7 +182,7 @@
    Horario Escolar --> Definir horario de clases. Permite acciones
    de edición.
 
-   Figura 5-10. Tipos de intervalo de horario escolar.
+   Figura 10. Tipos de intervalo de horario escolar.
 
    [[/img/figura18.png]]
 
@@ -205,12 +206,12 @@
    permiten de todas formas su edición y actualización de ser
    necesario.
 
-   Figura 5-11. Calendario de vacunas:
+   Figura 11. Calendario de vacunas:
 
    [[/img/figura19.png]]
      
 
-### 5.2.5. Locaciones y Espacios.
+### Locaciones y Espacios.
 
    Integra las configuraciones de:
 
@@ -220,7 +221,7 @@
    la carga, pero pueden existir más tipos según el
    establecimiento gestionado. Admite acciones de edición.
 
-   Figura 5-12. Tipos de locaciones.
+   Figura 12. Tipos de locaciones.
 
    [[/img/figura20.png]]
 
@@ -229,22 +230,22 @@
    ALBA provee los datos del Ejemplo para facilitar la carga
    inicial, pero la herramienta admite acciones de edición.
 
-   Figura 5-13. Tipos de espacios.
+   Figura 13. Tipos de espacios.
 
    [[/img/figura21.png]]
    
 
-## 5.3. Seguridad.
+## Seguridad.
 
    Integra las configuraciones de:
     
-### 5.3.1. Usuario.
+### Usuario.
 
    Esta herramienta permite administrar los usuarios del sistema
-   ALBA. Una vez ingresado al sistema como usuario admin (que es
+   [[alba.jpg|width=50px]]. Una vez ingresado al sistema como usuario admin (que es
    creado por defecto durante la instalación), es posible crear
    nuevos usuarios que también podrán administrar todos o algunos
-   de los módulos de ALBA. El listado de usuarios, posee un filtro
+   de los módulos de [[alba.jpg|width=50px]]. El listado de usuarios, posee un filtro
    para la búsqueda según usuario y establecimiento, así como
    botones de barra inferior para agregar nuevos.
 
@@ -254,7 +255,7 @@
    creado, desde el listado de usuarios puede accederse a través
    del botón de acción "Permisos" -identificado con el ícono de un
    candado- a la herramienta que gestionará los accesos a las
-   diferentes partes del ALBA.
+   diferentes partes del [[alba.jpg|width=50px]].
 
    Por ejemplo, así como el admin tiene acceso a todos los
    módulos, un usuario "X" puede tener acceso únicamente al legajo
