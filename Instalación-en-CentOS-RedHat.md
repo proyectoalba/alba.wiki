@@ -36,7 +36,7 @@ Básicamente el proceso de la instalación desde cero consta de 3 pasos:
 
  Previamente deberemos tener instalada la popular [arquitectura de servicio Web LAMP](http://es.wikipedia.org/wiki/LAMP) 
 
-### Instalación de Apache
+**Instalación de Apache**
 
  Desde la terminal, tecleamos
 
@@ -56,7 +56,7 @@ Para que se inicie la arquitectura de servicio web LAMP cada vez que se reinicie
 
     $ chkconfig --level 345 httpd on
 
-### Instalación de MySQL
+**Instalación de MySQL**
 
 Tras haber instalado nuestro motor web, vamos a proceder a instalar nuestro motor de Base de Datos.
 
@@ -80,7 +80,7 @@ A partir de este momento para poder ingresar en su MySQL deberá utilizar el sig
 
 y a continuación debemos introducir el password que hayamos definido.
 
-### Instalar PHP5
+**Instalar PHP5**
 
 Ya sólo nos queda instalar PHP5 y sus modulos para que enlacen correctamente con APACHE y MySQL con la siguiente transacción:
 
