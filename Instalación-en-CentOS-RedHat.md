@@ -1,5 +1,3 @@
-[Fuente : http://www.jorfam.es](http://www.jorfam.es/index.php?option=com_k2&view=item&id=4:intalaci%C3%B3n-de-servidor-lamp-en-centos&Itemid=11)
-
 # _Página en construcción !_
 
 
@@ -44,7 +42,7 @@ Básicamente el proceso de la instalación desde cero consta de 3 pasos:
 
     $ yum update
 
-Una vez que nuestro sistema este actualizado, procederemos a instalar el servidor APACHE que es nuestro motor web.
+Una vez que nuestro sistema esté actualizado, procederemos a instalar el servidor APACHE que es nuestro motor web.
 
     $ yum install httpd httpd-devel
 
@@ -52,7 +50,7 @@ Una vez nuestro servidor APACHE ( httpd ) lo tenemos cargado debemos iniciar el 
 
     $ service httpd start
 
-Para que se inicie el sistema cada vez que se reinicie debemos incluir este comando
+Para que se inicie la arquitectura de servicio web LAMP cada vez que se reinicie el sistema debemos incluir estos comandos
 
     $ /etc/init.d/httpd start
 
@@ -68,7 +66,7 @@ Como hicimos anteriormente una vez instalado MySQL debemos iniciar el servicio c
 
     $ service mysqld start
 
-Una vez reiniciado el servicio debemos configurar la contraseña de unsuario Root, ya que esta viene en blanco y si la dejamos así, cualquier persona puede ingresar a su base de datos. Para eelo procederemos de la siguiente forma.
+Una vez reiniciado el servicio debemos configurar la contraseña de usuario Root, ya que esta viene en blanco y si la dejamos así, cualquier persona puede ingresar a su base de datos. Para ello procederemos de la siguiente forma.
 
 En la consola escribiremos: mysql y una vez dentro del sistema introduciremos la contraseña con el siguiente comando:
 
@@ -101,7 +99,7 @@ La carpeta raíz donde podremos alojar nuestras páginas web, blog etc... estar�
 
 >>
 
-Suponiendo que la instalación se realizará en /var/www, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
+Suponiendo que la instalación se realizará en /var/www/html, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
 
 
 **Descargar el código fuente** Desde el repositorio de _GitHub_
