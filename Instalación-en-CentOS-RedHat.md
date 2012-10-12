@@ -97,7 +97,7 @@ Completada la instalación de PHP5 debemos de reiniciar el servicio de MySQL par
 
 Una vez que nuestro servicio de MySQL ha sido reiniciado ya tendremos nuestro servidor de LAMP listo para usar.
 
-La carpeta raíz donde podremos alojar nuestras páginas web, blog etc... estará en:
+La carpeta raíz donde podremos alojar nuestro Proyecto ALBA, blog etc... estará en:
 
     $ cd /var/www/html
 
@@ -251,15 +251,16 @@ Ahora,
 
 Creamos los archivos de configuración _config/databases.yml_ y _config/propel.ini_ a partir de los ejemplos (.dist) que se encuentran en el directorio config:
 
-    ftoledo@ntbkragnarok:/var/www/alba$ sudo cp config/databases.yml.dist config/databases.yml 
-    ftoledo@ntbkragnarok:/var/www/alba$ sudo cp config/propel.ini.dist config/propel.ini 
+    ftoledo@ntbkragnarok:/var/www/html/alba$ cp config/databases.yml.dist config/databases.yml 
+    ftoledo@ntbkragnarok:/var/www/html/alba$ cp config/propel.ini.dist config/propel.ini 
 
-> Tenga en cuenta que todos los comandos anteriores fueron ejecutados relativos al directorio del proyecto, en este caso _/var/www/alba_
+> Tenga en cuenta que todos los comandos anteriores fueron ejecutados relativos al directorio del proyecto, en este caso _/var/www/html/alba_
 
 Debemos modificar esos dos nuevos archivos con nuestro editor de texto preferido y cambiar las variables segun nuestra configuracion:
 
-    ftoledo@ntbkragnarok:/var/www/alba$ sudo nano config/databases.yml 
-    ftoledo@ntbkragnarok:/var/www/alba$ sudo nano config/propel.ini 
+    ftoledo@ntbkragnarok:/var/www/html/alba$  nano config/databases.yml 
+    ftoledo@ntbkragnarok:/var/www/html/alba$  nano config/propel.ini 
+---
 
 Las variables son las siguientes:
 
