@@ -80,6 +80,10 @@ A partir de este momento para poder ingresar en su MySQL deberá utilizar el sig
 
 y a continuación debemos introducir el password que hayamos definido.
 
+Para que el servicio MySQL se reinicie automáticamente con el sistema, teclear
+
+   $ 'comandos CentOS de arranque de MySQL con el sistema ¿? si los conoces, favor de compartirlos acá en la wiki del ProyectoALBA (cualquiera puede editarla) '
+
 **Instalar PHP5**
 
 Ya sólo nos queda instalar PHP5 y sus modulos para que enlacen correctamente con APACHE y MySQL con la siguiente transacción:
@@ -118,8 +122,8 @@ Descargar desde el siguiente enlace y descomprimir:
 
 Si ingresamos al directorio alba, tenemos que visualizar un listado similar al siguiente:
 
-     ftoledo@ntbkragnarok:/var/www$ cd alba
-     ftoledo@ntbkragnarok:/var/www/alba$ sudo ls -l
+     ftoledo@ntbkragnarok:/var/www/html$ cd alba
+     ftoledo@ntbkragnarok:/var/www/html/alba$ ls -l
      total 48
      drwxr-xr-x  4 ragnarok ragnarok 4096 may 13 19:55 apps
      drwxr-xr-x  3 ragnarok ragnarok 4096 may 13 19:55 batch
@@ -133,11 +137,11 @@ Si ingresamos al directorio alba, tenemos que visualizar un listado similar al s
      -rwxr-xr-x  1 ragnarok ragnarok  446 may 13 19:56 symfony
      drwxr-xr-x  6 ragnarok ragnarok 4096 jul 14 00:38 test
      drwxr-xr-x 11 ragnarok ragnarok 4096 may 13 19:56 web
-     ftoledo@ntbkragnarok:/var/www/alba$
+     ftoledo@ntbkragnarok:/var/www/html/alba$
 
 Si todo terminó correctamente, debemos poder ejecutar el comando ''symfony'' que es una herramienta de desarrollo para luego lanzar algunas tareas.
 
-    ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony
+    ftoledo@ntbkragnarok:/var/www/html/alba$ ./symfony
     Usage:
       symfony [options] task_name [arguments]
     Options:  
@@ -242,7 +246,7 @@ Ahora,
 
     mysql> exit
     Bye
-    ftoledo@ntbkragnarok:/var/www/alba$
+    ftoledo@ntbkragnarok:/var/www/html/alba$
 
 
 Creamos los archivos de configuración _config/databases.yml_ y _config/propel.ini_ a partir de los ejemplos (.dist) que se encuentran en el directorio config:
