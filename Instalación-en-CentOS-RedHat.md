@@ -50,7 +50,7 @@ Una vez nuestro servidor APACHE ( httpd ) lo tenemos cargado debemos iniciar el 
 
     $ service httpd start
 
-Para que se inicie la arquitectura de servicio web LAMP cada vez que se reinicie el sistema debemos incluir estos comandos
+Para que se inicie la arquitectura de servicio web Apache cada vez que se reinicie el sistema debemos incluir estos comandos
 
     $ /etc/init.d/httpd start
 
@@ -80,9 +80,9 @@ A partir de este momento para poder ingresar en su MySQL deberá utilizar el sig
 
 y a continuación debemos introducir el password que hayamos definido.
 
-Para que el servicio MySQL se reinicie automáticamente con el sistema, teclear
+Para que el servicio MySQL se reinicie automáticamente con el sistema, no olvidar comunicárselo a nuestro sistema tecleando
 
-   $ 'comandos CentOS de arranque de MySQL con el sistema ¿? si los conoces, favor de compartirlos acá en la wiki del ProyectoALBA (cualquiera puede editarla) '
+    $ chkconfig --level 345 httpd on
 
 **Instalar PHP5**
 
