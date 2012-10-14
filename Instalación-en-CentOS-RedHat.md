@@ -82,7 +82,7 @@ y a continuación debemos introducir el password que hayamos definido.
 
 Para que el servicio MySQL se reinicie automáticamente con el sistema, no olvidar comunicárselo a nuestro sistema tecleando
 
-    $ chkconfig --level 345 httpd on
+    $ chkconfig --level 345 mysqld on
 
 **Instalar PHP5**
 
