@@ -47,14 +47,17 @@ La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHu
     > Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
 
 
+En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) . El punto de partida es obtener la última versión del software desde el repositorio del Proyecto Alba en [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en su computadora.
 
-En este tutorial vamos a instalar Alba en un entorno con Apache, PHP y MySql sobre una distribución de GNU/Linux Debian o Ubuntu. La idea es tener una versión desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en su computadora.
+**Básicamente**, instalaremos sobre la popular arquitectura [LAMP](http://es.wikipedia.org/wiki/LAMP),  un servicio de páginas web. El proceso de la instalación desde cero consta de 4 pasos:
 
-Básicamente el proceso de la instalación desde cero consta de 3 pasos:
+0. Instalar los paquetes [Apache](http://es.wikipedia.org/wiki/Servidor_HTTP_Apache), [MySQL](http://es.wikipedia.org/wiki/MySQL) y [PHP](http://es.wikipedia.org/wiki/PHP) necesarios en el servidor web LAMP.
 
-    1.Obtener el código fuente
-    2.Crear los archivos de configuración
-    3.Cargar una base de datos inicial 
+1. Obtener el código fuente
+
+2. Crear los archivos de configuración
+
+3. Cargar una base de datos inicial 
 
 **Paquetes necesarios**
 
