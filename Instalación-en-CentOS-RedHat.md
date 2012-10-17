@@ -25,8 +25,7 @@
     > Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
 
 
-
-En este tutorial vamos a instalar _Alba_ sobre una distribución de GNU/Linux CentOS o RedHat. La idea es tener una versión desde el repositorio GitHub, para poder instalarlo de forma local en su computadora.
+En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) sobre una distribución de GNU/Linux [CentOS]((http://es.wikipedia.org/wiki/CentOS) o [RedHat](http://es.wikipedia.org/wiki/RedHat). El punto de partida es obtener la última versión del software desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en su computadora.
 
 **Básicamente**, instalaremos sobre la popular arquitectura [LAMP](http://es.wikipedia.org/wiki/LAMP),  un servicio de páginas web. El proceso de la instalación desde cero consta de 4 pasos:
 
