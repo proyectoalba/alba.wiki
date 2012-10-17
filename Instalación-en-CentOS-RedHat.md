@@ -26,15 +26,17 @@
 
 
 
-En este tutorial vamos a instalar Alba en un entorno con Apache, php y MySql sobre una distribución de GNU/Linux CentOS o RedHat. La idea es tener una versión desde el repositorio GitHub, para poder instalarlo de forma local en su computadora.
+En este tutorial vamos a instalar _Alba_ sobre una distribución de GNU/Linux CentOS o RedHat. La idea es tener una versión desde el repositorio GitHub, para poder instalarlo de forma local en su computadora.
 
-Básicamente el proceso de la instalación desde cero consta de 3 pasos:
+**Básicamente**, instalaremos sobre la popular arquitectura [LAMP](http://es.wikipedia.org/wiki/LAMP),  un servicio de páginas web. El proceso de la instalación desde cero consta de 4 pasos:
 
-    1.Obtener el código fuente
-    2.Crear los archivos de configuración
-    3.Cargar una base de datos inicial 
+0. Instalar los paquetes [Apache](http://es.wikipedia.org/wiki/Servidor_HTTP_Apache), [MySQL](http://es.wikipedia.org/wiki/MySQL) y [PHP](http://es.wikipedia.org/wiki/PHP) necesarios en el servidor web LAMP.
 
- Previamente deberemos tener instalada la popular [arquitectura de servicio Web LAMP](http://es.wikipedia.org/wiki/LAMP) 
+1. Obtener el código fuente
+
+2. Crear los archivos de configuración
+
+3. Cargar una base de datos inicial 
 
 **Instalación de Apache**
 
