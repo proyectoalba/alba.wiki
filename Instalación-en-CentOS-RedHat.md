@@ -713,14 +713,6 @@ Una vez que terminamos con todas las configuraciones, lanzamos la tarea para car
 
 Puede ser que la cantidad de memoria utilizada por Symfony en esta etapa sea mayor que el límite puesto para php en la configuración por defecto. Si aparecen mensajes de error relacionados con esto, debemos aumentar el valor de la directiva PHP de límite de memoria,  _memory_limit_ a 256 Mb.
 
-Editar el archivo _/etc/php5/apache/php.ini_ y dejar la directiva así:
-
-    memory_limit = 256M
-
-Editar el archivo /etc/php5/cli/php.ini y dejar la directiva así:
-
-    memory_limit = 256M
-
 Otro error puede ser un mensaje como este:
 
     ./symfony propel:build-all-load
@@ -741,9 +733,7 @@ Otro error puede ser un mensaje como este:
 
     Fatal error: Allowed memory size of 33554432 bytes exhausted (tried to allocate 19456 bytes) in /var/www/src/alba/lib/model/om/BaseActividad.php on line 675
 
-Se soluciona instalando el paquete php5-xsl de la siguiente manera:
-
-    apt-get install php5-xsl
+Se soluciona instalando el paquete php5-xsl.
 
 **Ingreso al sistema**
 
