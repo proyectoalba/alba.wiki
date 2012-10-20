@@ -1,5 +1,8 @@
-# Página en construcción : puede contener, y de hecho...contiene errores bloqueantes, estamos trabajando para resolverlos !
 
+***
+> Página en construcción : puede contener, y de hecho...contiene errores bloqueantes, estamos trabajando para resolverlos !
+
+***
 
 ### Requerimientos de software
 
