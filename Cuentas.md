@@ -1,11 +1,4 @@
 
-        6.1. Administrar
-
-              6.1.1. Crear una cuenta nueva
-              6.1.2. Editar una cuenta
-
-        6.2. Responsables
-
 
    La sección Cuentas del menú desplegable ofrece las herramientas
    necesarias para organizar la información de varios alumnos con
@@ -14,17 +7,17 @@
    sentido estricto.
   
 
-## 6.1. Administrar
+## Administrar
 
    Desde este menú es posible crear nuevas cuentas y gestionar las
    existentes.
 
-   Figura 6-1. Listado de cuentas.
+   Figura 24. Listado de cuentas.
 
    [[/img/figura24.png]]
    
 
-### 6.1.1. Crear una cuenta nueva
+### Crear una cuenta nueva
 
    Para crear una cuenta nueva se debe utilizar el acceso al pie
    que indica "Nuevo" y completar siguientes datos:
@@ -42,7 +35,7 @@
    Dirección, Ciudad, CP, Teléfono, son datos solicitados también.
     
 
-### 6.1.2. Editar una cuenta
+### Editar una cuenta
 
    El listado de Cuentas, posee barra de acción de edición. Por
    otro lado, tanto haciendo click sobre el nombre de la cuenta
@@ -50,7 +43,7 @@
    visualizar los responsables y los alumnos asociados, así como
    agregar nuevos.
 
-   Figura 6-2. Edición de cuenta.
+   Figura 25. Edición de cuenta.
 
    [[/img/figura25.png]]
 
@@ -67,7 +60,7 @@
    de Responsables posee acciones de edición.
    
 
-## 6.2. Responsables
+## Responsables
 
    Todos los responsables de las cuentas constituyen un listado
    completo que puede ser utilizado (si bien una cuenta puede
@@ -80,7 +73,7 @@
    búsquedas. También tienen opciones de edición y de acceso a la
    cuenta asociada.
 
-   Figura 6-3. Listado de responsables.
+   Figura 26. Listado de responsables.
 
    [[/img/figura26.png]]
 

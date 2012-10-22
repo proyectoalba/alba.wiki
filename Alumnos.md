@@ -1,27 +1,10 @@
-        7.1. Ingresar Nuevo
-        7.2. Listar Todos
-        7.3. Buscar Alumno para...
-
-              7.3.1. Editar
-              7.3.2. Ver el Legajo
-              7.3.3. Asistencia
-              7.3.4. Vacunas
-              7.3.5. Ver Boletín
-              7.3.6. Ir a cuentas.
-
-        7.4. Asistencia por Sección/División
-        7.5. Cargar Boletines
-
-              7.5.1. Concepto
-              7.5.2. Notas
-
 
  La sección Alumnos del menú desplegable ofrece la posibilidad
    de administrar el listado de alumnos según divisiones,
    generando nuevas altas, haciendo búsquedas para acciones
    futuras y gestionando la asistencia y los boletines.
 
-## 7.1. Ingresar Nuevo
+## Ingresar Nuevo
 
    Además de la posibilidad de ingresar un alumno a una cuenta
    existente (desde los botones de acción de la misma cuenta),
@@ -42,7 +25,7 @@
    esta misma pantalla, y luego asociarla (realizando la búsqueda
    nuevamente).
 
-   Figura 7-1. Buscar cuenta.
+   Figura 27. Buscar cuenta.
 
    [[/img/figura27.png]]
 
@@ -51,7 +34,7 @@
    de la cuenta (ver capítulo anterior)<->.
    
 
-## 7.2. Listar Todos
+## Listar Todos
 
    La opción de listar todos ofrece una vista de todos los
    registros ordenados en principio alfabéticamente. Como todo
@@ -74,13 +57,13 @@
    división en particular y del número de documento.
 
 
-## 7.3. Buscar Alumno para...
+## Buscar Alumno para...
 
    Esta opción del menú ofrece la posibilidad de búsqueda sobre
    toda el listado de alumnos según el nombre y apellido (o alguna
    de sus partes), según divisiones o de ambas a la vez.
 
-   Figura 7-2. Búsqueda de alumnos.
+   Figura 28. Búsqueda de alumnos.
 
    [[/img/figura28.png]]
 
@@ -89,14 +72,14 @@
    explicación según aparecen en la barra:
    
 
-### 7.3.1. Editar
+### Editar
 
    El botón editar, como en todos los casos, habilita el cambio de
    cualquier dato del registro del alumno. También permite borrar
    al alumno por completo.
     
 
-### 7.3.2. Ver el Legajo
+### Ver el Legajo
 
    El botón "Ver el legajo" permite visualizar los datos
    ingresados del legajo pedagógico del alumno, así como agregar
@@ -105,7 +88,7 @@
    de ese alumno, y por otro un filtro que permite visualizar esas
    entradas según los ítems creados por el administrador.
 
-   Figura 7-3. Legajo pedagógico.
+   Figura 29. Legajo pedagógico.
 
    [[/img/figura29.png]]
 
@@ -126,12 +109,12 @@
    herramienta también permite adjuntar un archivo separado
    asociado a alguna entrada en el legajo.
 
-   Figura 7-4. Entrada al legajo pedagógico.
+   Figura 30. Entrada al legajo pedagógico.
 
    [[/img/figura30.png]]
     
 
-### 7.3.3. Asistencia
+### Asistencia
 
    El botón Asistencia permite visualizar y/o cargar las
    asistencia del alumno elegido. Las asistencias pueden verse
@@ -152,7 +135,7 @@
    sección/división completa, existe el acceso a asistencias desde
    el menú principal: Alumnos --> Asistencia por Sección/División.
 
-   Figura 7-5. Asistencia por alumno.
+   Figura 31. Asistencia por alumno.
 
    [[/img/figura31.png]]
 
@@ -161,21 +144,21 @@
    el estado de la asistencia.
     
 
-### 7.3.4. Vacunas
+### Vacunas
 
    El acceso a Vacunas permite elegir un alumno (o una
    sección/división) para consultar o agregar los registros de
    vacunas aplicadas. Recuerde que una vez indicado el alumno o
    seleccionada la sección/división debe cliquear el botón Buscar.
 
-   Figura 7-6. Búsqueda por alumno.
+   Figura 32. Búsqueda por alumno.
 
    [[/img/figura32.png]]
 
    En el caso de ingresar por división ALBA listará los alumnos de
    la misma para acceder a alguno en particular.
 
-   Figura 7-7. Listado de alumnos para acciones.
+   Figura 33. Listado de alumnos para acciones.
 
    [[/img/figura33.png]]
 
@@ -186,7 +169,7 @@
    al listado completo de alumnos (opciones todas, expresadas en
    la barra de acciones).
 
-   Figura 7-8. Vacuna por alumno.
+   Figura 34. Vacuna por alumno.
 
    [[/img/figura34.png]]
 
@@ -196,7 +179,7 @@
    diferentes alumnos.
     
 
-### 7.3.5. Ver Boletín
+### Ver Boletín
 
    Esta opción permite visualizar gráficamente las entradas en el
    Boletín del alumno seleccionado. Esa vista se genera
@@ -204,7 +187,7 @@
    notas del boletín.
     
 
-### 7.3.6. Ir a cuentas.
+### Ir a cuentas
 
    El último botón de la barra de acciones presentada en el menú
    "Buscar alumnos para..." presenta la opción de ir a la cuenta a
@@ -212,7 +195,7 @@
    consultar responsables y otros alumnos de la cuenta.
     
 
-## 7.4. Asistencia por Sección/División
+## Asistencia por Sección/División
 
    Esta pantalla permite realizar operaciones de asistencia para
    todos los alumnos pertenecientes a una sección/división. A
@@ -231,14 +214,15 @@
    respecto.
    
 
-## 7.5. Cargar Boletines
+## Cargar Boletines
 
    La sección de boletines ofrece dos tipos diferentes de
    registros de evaluaciones sobre los alumnos. Por un lado las
    evaluaciones sobre los ítems configurados como Categorías del
    Boletín de Concepto a las cuales se accede desde
    Configuraciones Previas--> Alumnos --> Definir Categorías del
-   Boletín de Conceptos desarrollado en el Punto 5.2.2.
+   Boletín de Conceptos desarrollado en el apartado Configuraciones
+   Previas [de la sección Administración del manual](https://github.com/proyectoalba/alba/wiki/Administraci%C3%B3n).
 
    Por otro lado las evaluaciones sobre las Actividades/Materias
    curriculares según la Escala de notas que se configuraron con
@@ -246,7 +230,7 @@
    Alumnos --> Definir Escala de Notas.
    
 
-### 7.5.1. Concepto
+### Concepto
 
    El ingreso a Boletín de Concepto invita a elegir la División y
    el Concepto tanto sea a consultar como a editar o cargar nuevos
@@ -254,7 +238,7 @@
    opción de definir el período a visualizar y posteriormente el
    listado de alumnos correspondientes a esa Sección/División
 
-   Figura 7-9. Búsqueda de alumnos para nota de conceptos.
+   Figura 35. Búsqueda de alumnos para nota de conceptos.
 
    [[/img/figura35.png]]
 
@@ -264,7 +248,7 @@
    comportamiento o ítems en los que puede definirse se destaca o
    tiene dificultades.
 
-   Figura 7-10. Notas del concepto del boletín.
+   Figura 36. Notas del concepto del boletín.
 
    [[/img/figura36.png]]
 
@@ -273,14 +257,14 @@
    una determinada Sección/División.
     
 
-### 7.5.2. Notas
+### Notas
 
    De la misma forma, el ingreso a Boletín Notas permite colocar
    las calificaciones según las Actividades/ Materias con el rango
    de valores definidos con anterioridad y en los determinados
    períodos.
 
-   Figura 7-11. Notas del boletín.
+   Figura 37. Notas del boletín.
 
    [[/img/figura37.png]]
 

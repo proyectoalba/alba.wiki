@@ -1,28 +1,6 @@
-BORRAR<
-
-        5.1. General.
-
-              5.1.1. Definir Organización
-              5.1.2. Definir Establecimiento
-
-        5.2. Configuraciones Previas
-
-              5.2.1. Generales.
-              5.2.2. Alumnos.
-              5.2.3. Docentes.
-              5.2.4. Calendarios y Horarios.
-              5.2.5. Locaciones y Espacios.
-
-        5.3. Seguridad.
-
-              5.3.1. Usuario.
-              5.3.2. Rol.
-              5.3.3. Permiso.
-              5.3.4. Módulo.
-/>
 
    La sección Administración del menú desplegable, ofrece las
-   primeras herramientas para configurar ALBA a la medida de las
+   primeras herramientas para configurar [[alba.jpg|width=50px]] a la medida de las
    necesidades de su institución. Como se dijo, muchos de los
    datos se encuentran precargados para posibilitar un uso
    inicial. En esos casos será necesario editar esa información.
@@ -31,7 +9,7 @@ BORRAR<
 
 ### Definir Organización
 
-   [[alba.jpg|width=50px]]provee como ejemplo datos cargados del nombre y la
+   ALBAprovee como ejemplo datos cargados del nombre y la
    descripción de la organización, que deberán ser removidos y
    completados.
     
@@ -182,7 +160,7 @@ BORRAR<
    Horario Escolar --> Definir horario de clases. Permite acciones
    de edición.
 
-   Figura 10. Tipos de intervalo de horario escolar.
+   Figura 18. Tipos de intervalo de horario escolar.
 
    [[/img/figura18.png]]
 
@@ -206,7 +184,7 @@ BORRAR<
    permiten de todas formas su edición y actualización de ser
    necesario.
 
-   Figura 11. Calendario de vacunas:
+   Figura 19. Calendario de vacunas:
 
    [[/img/figura19.png]]
      
@@ -221,7 +199,7 @@ BORRAR<
    la carga, pero pueden existir más tipos según el
    establecimiento gestionado. Admite acciones de edición.
 
-   Figura 12. Tipos de locaciones.
+   Figura 20. Tipos de locaciones.
 
    [[/img/figura20.png]]
 
@@ -230,7 +208,7 @@ BORRAR<
    ALBA provee los datos del Ejemplo para facilitar la carga
    inicial, pero la herramienta admite acciones de edición.
 
-   Figura 13. Tipos de espacios.
+   Figura 21. Tipos de espacios.
 
    [[/img/figura21.png]]
    
@@ -242,10 +220,10 @@ BORRAR<
 ### Usuario.
 
    Esta herramienta permite administrar los usuarios del sistema
-   [[alba.jpg|width=50px]]. Una vez ingresado al sistema como usuario admin (que es
+   ALBA. Una vez ingresado al sistema como usuario admin (que es
    creado por defecto durante la instalación), es posible crear
    nuevos usuarios que también podrán administrar todos o algunos
-   de los módulos de [[alba.jpg|width=50px]]. El listado de usuarios, posee un filtro
+   de los módulos de ALBA. El listado de usuarios, posee un filtro
    para la búsqueda según usuario y establecimiento, así como
    botones de barra inferior para agregar nuevos.
 
@@ -255,7 +233,7 @@ BORRAR<
    creado, desde el listado de usuarios puede accederse a través
    del botón de acción "Permisos" -identificado con el ícono de un
    candado- a la herramienta que gestionará los accesos a las
-   diferentes partes del [[alba.jpg|width=50px]].
+   diferentes partes del ALBA.
 
    Por ejemplo, así como el admin tiene acceso a todos los
    módulos, un usuario "X" puede tener acceso únicamente al legajo
@@ -269,7 +247,7 @@ BORRAR<
    símbolo > indica el pase de un único módulo, y el >> de todos
    los disponibles.
 
-   Figura 5-14. Tipos de espacios.
+   Figura 22. Tipos de espacios.
 
    [[/img/figura22.png]]
 
@@ -282,7 +260,7 @@ BORRAR<
    > Importante :este capítulo puede sufrir modificaciones. Los cambios se
    encuentran en elaboración.
      
-### 5.3.2. Rol.
+### Rol.
 
    A través de esta herramienta es posible dar de alta diferentes
    perfiles para utilizar ALBA. Los role, se utilizan para asociar
@@ -294,18 +272,18 @@ BORRAR<
    (seleccionando permisos que tendrá el rol de una lista de
    posibles).
 
-   Figura 5-15. Tipos de espacios.
+   Figura 23. Tipos de espacios.
 
    [[/img/figura23.png]]
     
 
-### 5.3.3. Permiso.
+### Permiso.
 
    A través de esta herramienta se administran los permisos de
    seguridad para cada módulo que contiene ALBA. Usualmente, no es
    utilizado por el destinatario final de esta herramienta.
     
-### 5.3.4. Módulo.
+### Módulo.
 
    Desde aquí, se administran los módulos y las credenciales que
    contiene ALBA. Usualmente, no es utilizado por el destinatario
