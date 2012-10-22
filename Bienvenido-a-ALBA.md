@@ -4,7 +4,7 @@
 
    Equipo de Trabajo del Proyecto [[alba.jpg|width=50px]].  Buenos Aires, Argentina.
 
-   Copyright © 2007 Proyecto [[alba.jpg|width=50px]] .
+   Copyleft © 2007 Proyecto [[alba.jpg|width=50px]] .
 
 ###    Licencia del documento
 
