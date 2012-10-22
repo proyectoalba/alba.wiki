@@ -19,7 +19,7 @@
    el mismo usuario a través del botón "Crear" una vez completo el
    casillero "Crear una carpeta" con el nombre que ésta tendrá.
 
-   Figura 12-2. Biblioteca de contenidos.
+   Figura 63. Biblioteca de contenidos.
 
    [[/img/figura63.png]]
 
@@ -36,6 +36,6 @@
    Informe" que llevará a la visualización gráfica de las
    calificaciones según las materias ingresadas en cada división.
 
-   Figura 12-3. Visualización de boletines.
+   Figura 64. Visualización de boletines.
 
    [[/img/figura64.png]]
