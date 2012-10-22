@@ -7,7 +7,7 @@
 
    En las siguientes secciones se presenta el tipo de información
    precargada así como una sugerencia para la carga inicial, la
-   primera vez que se utiliza [[alba.jpg|width=50px]].
+   primera vez que se utiliza ALBA.
 
 
 
@@ -127,7 +127,7 @@
    correspondiente inicio y fin. A su vez, será necesario marcar
    con un tilde cuál será el ciclo predeterminado como actual. El
    seleccionado, se mostrará por defecto en el ángulo superior
-   derecho mientras se trabaja con [[alba.jpg|width=50px]].
+   derecho mientras se trabaja con ALBA.
 .
 
    >Importante: es posible acceder a otros ciclos lectivos cambiándolo

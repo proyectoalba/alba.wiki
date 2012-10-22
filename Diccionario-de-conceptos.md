@@ -1,5 +1,5 @@
 La siguiente lista presenta las definiciones de los conceptos
-   utilizados para la elaboración de este sistema de gestión [[alba.jpg|width=50px]].
+   utilizados para la elaboración del sistema libre de gestión educativa [[alba.jpg|width=50px]].
 
 * Cuentas
 * Espacios
@@ -54,7 +54,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
 ### Eventos
 
-   Unidad de tiempo y espacio. En el marco del proyecto [[alba.jpg|width=50px]] los
+   Unidad de tiempo y espacio. En el marco del proyecto ALBA los
    eventos son utilizados para compartir información sobre estas
    unidades a lo largo de toda la aplicación. Así, por ejemplo,
    las horas de clase son consideradas "eventos" y la
@@ -79,7 +79,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
    La locación de un establecimiento, es el espacio físico donde
    se desarrolla la tarea educativa. Una locación puede
-   categorizarse en sedes o anexos. ([[alba.jpg|width=50px]] permite otras
+   categorizarse en sedes o anexos. (ALBA permite otras
    clasificaciones de locaciones en caso de ser necesario).
 
 
@@ -105,7 +105,7 @@ La siguiente lista presenta las definiciones de los conceptos
 ### Permiso
 
    Un permiso ofrece el acceso a determinada funcionalidad de los
-   módulos del sistema. [[alba.jpg|width=50px]] cuenta con un sistema de permisos
+   módulos del sistema. ALBA cuenta con un sistema de permisos
    para administrar la seguridad, donde un usuario puede tener
    asignados permisos para unos módulos y otros no (según lo
    gestione el administrador del sistema).
@@ -120,7 +120,7 @@ La siguiente lista presenta las definiciones de los conceptos
    responder ante las consultas administrativas de la
    organización, etc.
 
-   [[alba.jpg|width=50px]] permite establecer la relación (parental o no) entre el
+   ALBA permite establecer la relación (parental o no) entre el
    responsable y los alumnos de la cuenta, así como establecer si
    cuentan con el permiso del retiro del menor del
    establecimiento.
@@ -141,7 +141,7 @@ La siguiente lista presenta las definiciones de los conceptos
    Una sección es un grupo escolar formado por alumnos que cursan
    o no el mismo grado o año, en el mismo espacio y con el mismo
    equipo de docentes. Por ejemplo, en una escuela primaria pueden
-   existir las secciones A y B. En [[alba.jpg|width=50px]] (como en la forma de
+   existir las secciones A y B. En ALBA (como en la forma de
    expresión coloquial) se toma a la división como un grado/año +
    sección/división, siendo entonces un grupo de alumnos que
    comparten el docente, el espacio y el grado/año, pongamos por
@@ -152,7 +152,7 @@ La siguiente lista presenta las definiciones de los conceptos
 
    Se denomina usuario a la identidad que con nombre y clave
    propia, cuenta con diferentes permisos (o roles si ya tiene uno
-   definido) para realizar acciones en el sistema. En [[alba.jpg|width=50px]] el
+   definido) para realizar acciones en el sistema. En ALBA el
    administrador del sistema crea nuevos usuarios y define los
    diferentes accesos según sean las responsabilidades del mismo.
 

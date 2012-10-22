@@ -2,15 +2,14 @@
 
 **_Sistema Libre de Gestión Educativa_**
 
-   Equipo de Trabajo del Proyecto [[alba.jpg|width=50px]].  Buenos Aires, Argentina.
+   Equipo de Trabajo del Proyecto ALBA.  Buenos Aires, Argentina.
 
-   Copyleft © 2007 Proyecto [[alba.jpg|width=50px]] .
+   Copyleft © 2007 Proyecto ALBA .
 
-@
 
 ###    Licencia del documento
 
-   'Manual del Usuario de [[alba.jpg|width=50px]]' es: Licencia Creative Commons
+   'Manual del Usuario de ALBA' es: Licencia Creative Commons
    Atribución - CompartirDerivadasIgual 2.5 Argentina
 
    La presente obra está liberada bajo una Licencia Creative
@@ -34,10 +33,10 @@
 
    Estimado usuario:
 
-   Agradecemos mucho que haya pensado en [[alba.jpg|width=50px]] para gestionar su
+   Agradecemos mucho que haya pensado en ALBA para gestionar su
    establecimiento.
 
-   [[alba.jpg|width=50px]] es un Sistema Informático Abierto de Gestión Unificada
+   ALBA es un Sistema Informático Abierto de Gestión Unificada
    para Unidades Educacionales que ofrece aplicaciones de Software
    Libre para el trabajo cotidiano. Por su tipo de licenciamiento,
    bajo la GNU/GPL, el sistema permite una reutilización y
@@ -48,7 +47,7 @@
    Este proyecto fue presentado en la convocatoria 2005 de los
    Proyectos Federales de Innovación Productiva por Open
    Computación S.A. y fue seleccionado en diciembre de 2005 como
-   uno de los proyectos aprobados. [[alba.jpg|width=50px]] está desarrollado para
+   uno de los proyectos aprobados. ALBA está desarrollado para
    nuestras propias instituciones educativas a partir de
    información relevada mediante entrevistas a responsables del
    sector.
@@ -64,7 +63,7 @@
 
    Muchas gracias.
 
-   Equipo de trabajo del Proyecto [[alba.jpg|width=50px]].
+   Equipo de trabajo del Proyecto ALBA.
 
 
 
@@ -72,7 +71,7 @@
 
    En este apartado se presentan algunas recomendaciones que
    pueden facilitar la lectura de este manual y la comprensión de
-   la oferta de [[alba.jpg|width=50px]]:
+   la oferta de ALBA:
 
    Antes de comenzar es importante acordar sobre las definiciones
    de algunos de los conceptos que se utilizan a lo largo del
@@ -88,7 +87,7 @@
    cinco, cada uno de los capítulos representa una sección del
    menú de la aplicación.
 
-   [[alba.jpg|width=50px]], está desarrollado para contemplar la posibilidad de la
+   ALBA, está desarrollado para contemplar la posibilidad de la
    gestión de varios establecimientos de una misma empresa (en el
    caso de tratarse de privados) que se denomina en esta
    aplicación "organización". De todas formas puede utilizarse en
