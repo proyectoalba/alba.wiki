@@ -6,6 +6,8 @@
 
    Copyright © 2007 Proyecto [[alba.jpg|width=50px]] .
 
+@
+
 ###    Licencia del documento
 
    'Manual del Usuario de [[alba.jpg|width=50px]]' es: Licencia Creative Commons
