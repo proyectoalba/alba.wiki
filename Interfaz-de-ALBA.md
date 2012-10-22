@@ -158,7 +158,11 @@
    diaria, semanal, mensual y anualmente. Para más información
    sobre el concepto de "evento" puede consultar [esta otra sección del manual](https://github.com/proyectoalba/alba/wiki/Diccionario-de-conceptos).
 
+<<<<<<< HEAD
    Figura 8bis. Vistas de calendarios.
+=======
+   Figura 6. Vistas de calendarios.
+>>>>>>> f2914fbc5e62d2d26e39932b968d8eb83d881385
 
    [[/img/figura8bis.png]]
 
