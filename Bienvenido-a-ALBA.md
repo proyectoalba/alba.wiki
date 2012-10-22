@@ -1,119 +1,119 @@
-[[alba.jpg|width=150px]]
+*ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*1*ALBA**ALBA**ALBA**ALBA*]]
 
-**_Sistema Libre de Gestión Educativa_**
+**_S*ALBA*s*ALBA*em*ALBA* L*ALBA**ALBA*re *ALBA*e Ges*ALBA**ALBA*ón E*ALBA*uc*ALBA**ALBA**ALBA*v*ALBA*_**
 
-   Equipo de Trabajo del Proyecto [[alba.jpg|width=50px]].  Buenos Aires, Argentina.
+   Equ*ALBA**ALBA*o *ALBA*e Tr*ALBA**ALBA**ALBA**ALBA*o *ALBA*e*ALBA* Proyec*ALBA*o *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]]*ALBA*  Buenos A*ALBA*res, Ar*ALBA*en*ALBA**ALBA*n*ALBA**ALBA*
 
-   Copyleft © 2007 Proyecto [[alba.jpg|width=50px]] .
-
-@
-
-###    Licencia del documento
-
-   'Manual del Usuario de [[alba.jpg|width=50px]]' es: Licencia Creative Commons
-   Atribución - CompartirDerivadasIgual 2.5 Argentina
-
-   La presente obra está liberada bajo una Licencia Creative
-   Commons Atribución-CompartirDerivadasIgual 2.5 Argentina, que
-   permite copiar, distribuir, exhibir y ejecutar la obra, hacer
-   obras derivadas y hacer usos comerciales de la misma, bajo las
-   condiciones de atribuir el crédito correspondiente al autor
-   original y compartir las obras derivadas resultantes bajo la
-   misma licencia.
-
-   Más información sobre esta licencia en:
-
-   http://creativecommons.org/licenses/by-sa/2.5/ar/
-
-   Más información sobre el autor en:
-
-   http://www.proyectoalba.com.ar
+   Co*ALBA*yr*ALBA**ALBA**ALBA**ALBA* © 2*ALBA**ALBA*7 Proyec*ALBA*o *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]] *ALBA*
 
 
-## Presentación
 
-   Estimado usuario:
+###    L*ALBA*cenc*ALBA**ALBA* *ALBA*e*ALBA* *ALBA*ocumen*ALBA*o
 
-   Agradecemos mucho que haya pensado en [[alba.jpg|width=50px]] para gestionar su
-   establecimiento.
+   'M*ALBA*nu*ALBA**ALBA* *ALBA*e*ALBA* Usu*ALBA*r*ALBA*o *ALBA*e *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]]' es: L*ALBA*cenc*ALBA**ALBA* Cre*ALBA**ALBA**ALBA*ve Commons
+   A*ALBA*r*ALBA**ALBA*uc*ALBA*ón - Com*ALBA**ALBA*r*ALBA**ALBA*rDer*ALBA*v*ALBA**ALBA**ALBA*sI*ALBA*u*ALBA**ALBA* 2*ALBA**ALBA* Ar*ALBA*en*ALBA**ALBA*n*ALBA*
 
-   [[alba.jpg|width=50px]] es un Sistema Informático Abierto de Gestión Unificada
-   para Unidades Educacionales que ofrece aplicaciones de Software
-   Libre para el trabajo cotidiano. Por su tipo de licenciamiento,
-   bajo la GNU/GPL, el sistema permite una reutilización y
-   actualización constante, como así también el aprovechamiento de
-   módulos ya realizados por otros emprendedores (siempre que sean
-   compatibles con esta licencia).
+   L*ALBA* *ALBA*resen*ALBA*e o*ALBA*r*ALBA* es*ALBA*á *ALBA**ALBA**ALBA*er*ALBA**ALBA**ALBA* *ALBA**ALBA**ALBA*o un*ALBA* L*ALBA*cenc*ALBA**ALBA* Cre*ALBA**ALBA**ALBA*ve
+   Commons A*ALBA*r*ALBA**ALBA*uc*ALBA*ón-Com*ALBA**ALBA*r*ALBA**ALBA*rDer*ALBA*v*ALBA**ALBA**ALBA*sI*ALBA*u*ALBA**ALBA* 2*ALBA**ALBA* Ar*ALBA*en*ALBA**ALBA*n*ALBA*, que
+   *ALBA*erm*ALBA**ALBA*e co*ALBA**ALBA**ALBA*r, *ALBA**ALBA*s*ALBA*r*ALBA**ALBA*u*ALBA*r, e*ALBA**ALBA**ALBA**ALBA**ALBA*r y e*ALBA*ecu*ALBA**ALBA*r *ALBA**ALBA* o*ALBA*r*ALBA*, *ALBA**ALBA*cer
+   o*ALBA*r*ALBA*s *ALBA*er*ALBA*v*ALBA**ALBA**ALBA*s y *ALBA**ALBA*cer usos comerc*ALBA**ALBA**ALBA*es *ALBA*e *ALBA**ALBA* m*ALBA*sm*ALBA*, *ALBA**ALBA**ALBA*o *ALBA**ALBA*s
+   con*ALBA**ALBA*c*ALBA*ones *ALBA*e *ALBA**ALBA*r*ALBA**ALBA*u*ALBA*r e*ALBA* cré*ALBA**ALBA**ALBA*o corres*ALBA*on*ALBA**ALBA*en*ALBA*e *ALBA**ALBA* *ALBA*u*ALBA*or
+   or*ALBA**ALBA**ALBA*n*ALBA**ALBA* y com*ALBA**ALBA*r*ALBA**ALBA*r *ALBA**ALBA*s o*ALBA*r*ALBA*s *ALBA*er*ALBA*v*ALBA**ALBA**ALBA*s resu*ALBA**ALBA**ALBA*n*ALBA*es *ALBA**ALBA**ALBA*o *ALBA**ALBA*
+   m*ALBA*sm*ALBA* *ALBA**ALBA*cenc*ALBA**ALBA**ALBA*
 
-   Este proyecto fue presentado en la convocatoria 2005 de los
-   Proyectos Federales de Innovación Productiva por Open
-   Computación S.A. y fue seleccionado en diciembre de 2005 como
-   uno de los proyectos aprobados. [[alba.jpg|width=50px]] está desarrollado para
-   nuestras propias instituciones educativas a partir de
-   información relevada mediante entrevistas a responsables del
-   sector.
+   Más *ALBA*nform*ALBA*c*ALBA*ón so*ALBA*re es*ALBA**ALBA* *ALBA**ALBA*cenc*ALBA**ALBA* en:
 
-   Como se trata de un proyecto de Software Libre, nuevos
-   colaboradores ya se sumaron al trabajo luego del impulso
-   inicial de Open Computación S.A. ¡Esperamos que cada vez seamos
+   *ALBA**ALBA**ALBA**ALBA*://cre*ALBA**ALBA**ALBA*vecommons*ALBA*or*ALBA*/*ALBA**ALBA*censes/*ALBA*y-s*ALBA*/2*ALBA**ALBA*/*ALBA*r/
+
+   Más *ALBA*nform*ALBA*c*ALBA*ón so*ALBA*re e*ALBA* *ALBA*u*ALBA*or en:
+
+   *ALBA**ALBA**ALBA**ALBA*://*ALBA**ALBA**ALBA**ALBA**ALBA*royec*ALBA*o*ALBA**ALBA**ALBA**ALBA**ALBA*com*ALBA**ALBA*r
+
+
+## Presen*ALBA**ALBA*c*ALBA*ón
+
+   Es*ALBA**ALBA*m*ALBA**ALBA*o usu*ALBA*r*ALBA*o:
+
+   A*ALBA*r*ALBA**ALBA*ecemos muc*ALBA*o que *ALBA**ALBA*y*ALBA* *ALBA*ens*ALBA**ALBA*o en *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]] *ALBA**ALBA*r*ALBA* *ALBA*es*ALBA**ALBA*on*ALBA*r su
+   es*ALBA**ALBA**ALBA**ALBA*ec*ALBA*m*ALBA*en*ALBA*o*ALBA*
+
+   *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]] es un S*ALBA*s*ALBA*em*ALBA* Informá*ALBA**ALBA*co A*ALBA**ALBA*er*ALBA*o *ALBA*e Ges*ALBA**ALBA*ón Un*ALBA*f*ALBA*c*ALBA**ALBA**ALBA*
+   *ALBA**ALBA*r*ALBA* Un*ALBA**ALBA**ALBA**ALBA*es E*ALBA*uc*ALBA*c*ALBA*on*ALBA**ALBA*es que ofrece *ALBA**ALBA**ALBA**ALBA*c*ALBA*c*ALBA*ones *ALBA*e Sof*ALBA**ALBA**ALBA*re
+   L*ALBA**ALBA*re *ALBA**ALBA*r*ALBA* e*ALBA* *ALBA*r*ALBA**ALBA**ALBA**ALBA*o co*ALBA**ALBA**ALBA**ALBA**ALBA*no*ALBA* Por su *ALBA**ALBA**ALBA*o *ALBA*e *ALBA**ALBA*cenc*ALBA**ALBA*m*ALBA*en*ALBA*o,
+   *ALBA**ALBA**ALBA*o *ALBA**ALBA* GNU/GPL, e*ALBA* s*ALBA*s*ALBA*em*ALBA* *ALBA*erm*ALBA**ALBA*e un*ALBA* reu*ALBA**ALBA**ALBA**ALBA*z*ALBA*c*ALBA*ón y
+   *ALBA*c*ALBA*u*ALBA**ALBA**ALBA*z*ALBA*c*ALBA*ón cons*ALBA**ALBA*n*ALBA*e, como *ALBA*sí *ALBA**ALBA*m*ALBA**ALBA*én e*ALBA* *ALBA**ALBA*rovec*ALBA**ALBA*m*ALBA*en*ALBA*o *ALBA*e
+   mó*ALBA*u*ALBA*os y*ALBA* re*ALBA**ALBA**ALBA*z*ALBA**ALBA*os *ALBA*or o*ALBA*ros em*ALBA*ren*ALBA*e*ALBA*ores (s*ALBA*em*ALBA*re que se*ALBA*n
+   com*ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*es con es*ALBA**ALBA* *ALBA**ALBA*cenc*ALBA**ALBA*)*ALBA*
+
+   Es*ALBA*e *ALBA*royec*ALBA*o fue *ALBA*resen*ALBA**ALBA**ALBA*o en *ALBA**ALBA* convoc*ALBA**ALBA*or*ALBA**ALBA* 2*ALBA**ALBA**ALBA* *ALBA*e *ALBA*os
+   Proyec*ALBA*os Fe*ALBA*er*ALBA**ALBA*es *ALBA*e Innov*ALBA*c*ALBA*ón Pro*ALBA*uc*ALBA**ALBA*v*ALBA* *ALBA*or O*ALBA*en
+   Com*ALBA*u*ALBA**ALBA*c*ALBA*ón S*ALBA*A*ALBA* y fue se*ALBA*ecc*ALBA*on*ALBA**ALBA*o en *ALBA**ALBA*c*ALBA*em*ALBA*re *ALBA*e 2*ALBA**ALBA**ALBA* como
+   uno *ALBA*e *ALBA*os *ALBA*royec*ALBA*os *ALBA**ALBA*ro*ALBA**ALBA**ALBA*os*ALBA* *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]] es*ALBA*á *ALBA*es*ALBA*rro*ALBA**ALBA**ALBA**ALBA*o *ALBA**ALBA*r*ALBA*
+   nues*ALBA*r*ALBA*s *ALBA*ro*ALBA**ALBA**ALBA*s *ALBA*ns*ALBA**ALBA**ALBA*uc*ALBA*ones e*ALBA*uc*ALBA**ALBA**ALBA*v*ALBA*s *ALBA* *ALBA**ALBA*r*ALBA**ALBA*r *ALBA*e
+   *ALBA*nform*ALBA*c*ALBA*ón re*ALBA*ev*ALBA**ALBA**ALBA* me*ALBA**ALBA**ALBA*n*ALBA*e en*ALBA*rev*ALBA*s*ALBA**ALBA*s *ALBA* res*ALBA*ons*ALBA**ALBA**ALBA*es *ALBA*e*ALBA*
+   sec*ALBA*or*ALBA*
+
+   Como se *ALBA*r*ALBA**ALBA**ALBA* *ALBA*e un *ALBA*royec*ALBA*o *ALBA*e Sof*ALBA**ALBA**ALBA*re L*ALBA**ALBA*re, nuevos
+   co*ALBA**ALBA**ALBA*or*ALBA**ALBA*ores y*ALBA* se sum*ALBA*ron *ALBA**ALBA* *ALBA*r*ALBA**ALBA**ALBA**ALBA*o *ALBA*ue*ALBA*o *ALBA*e*ALBA* *ALBA*m*ALBA*u*ALBA*so
+   *ALBA*n*ALBA*c*ALBA**ALBA**ALBA* *ALBA*e O*ALBA*en Com*ALBA*u*ALBA**ALBA*c*ALBA*ón S*ALBA*A*ALBA* ¡Es*ALBA*er*ALBA*mos que c*ALBA**ALBA**ALBA* vez se*ALBA*mos
    más!
 
-   Le sugerimos que lea este manual antes de comenzar a utilizar
-   el sistema y que se familiarice especialmente con los conceptos
-   de esta aplicación y de este documento.
+   Le su*ALBA*er*ALBA*mos que *ALBA*e*ALBA* es*ALBA*e m*ALBA*nu*ALBA**ALBA* *ALBA*n*ALBA*es *ALBA*e comenz*ALBA*r *ALBA* u*ALBA**ALBA**ALBA**ALBA*z*ALBA*r
+   e*ALBA* s*ALBA*s*ALBA*em*ALBA* y que se f*ALBA*m*ALBA**ALBA**ALBA**ALBA*r*ALBA*ce es*ALBA*ec*ALBA**ALBA**ALBA*men*ALBA*e con *ALBA*os conce*ALBA**ALBA*os
+   *ALBA*e es*ALBA**ALBA* *ALBA**ALBA**ALBA**ALBA*c*ALBA*c*ALBA*ón y *ALBA*e es*ALBA*e *ALBA*ocumen*ALBA*o*ALBA*
 
-   Muchas gracias.
+   Muc*ALBA**ALBA*s *ALBA*r*ALBA*c*ALBA**ALBA*s*ALBA*
 
-   Equipo de trabajo del Proyecto [[alba.jpg|width=50px]].
+   Equ*ALBA**ALBA*o *ALBA*e *ALBA*r*ALBA**ALBA**ALBA**ALBA*o *ALBA*e*ALBA* Proyec*ALBA*o *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]]*ALBA*
 
 
 
-## Recomendaciones iniciales
+## Recomen*ALBA**ALBA*c*ALBA*ones *ALBA*n*ALBA*c*ALBA**ALBA**ALBA*es
 
-   En este apartado se presentan algunas recomendaciones que
-   pueden facilitar la lectura de este manual y la comprensión de
-   la oferta de [[alba.jpg|width=50px]]:
+   En es*ALBA*e *ALBA**ALBA**ALBA*r*ALBA**ALBA**ALBA*o se *ALBA*resen*ALBA**ALBA*n *ALBA**ALBA**ALBA*un*ALBA*s recomen*ALBA**ALBA*c*ALBA*ones que
+   *ALBA*ue*ALBA*en f*ALBA*c*ALBA**ALBA**ALBA**ALBA**ALBA*r *ALBA**ALBA* *ALBA*ec*ALBA*ur*ALBA* *ALBA*e es*ALBA*e m*ALBA*nu*ALBA**ALBA* y *ALBA**ALBA* com*ALBA*rens*ALBA*ón *ALBA*e
+   *ALBA**ALBA* ofer*ALBA**ALBA* *ALBA*e *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]]:
 
-   Antes de comenzar es importante acordar sobre las definiciones
-   de algunos de los conceptos que se utilizan a lo largo del
-   manual, y que pueden consultarse en el capítulo tres.
+   An*ALBA*es *ALBA*e comenz*ALBA*r es *ALBA*m*ALBA*or*ALBA**ALBA*n*ALBA*e *ALBA*cor*ALBA**ALBA*r so*ALBA*re *ALBA**ALBA*s *ALBA*ef*ALBA*n*ALBA*c*ALBA*ones
+   *ALBA*e *ALBA**ALBA**ALBA*unos *ALBA*e *ALBA*os conce*ALBA**ALBA*os que se u*ALBA**ALBA**ALBA**ALBA*z*ALBA*n *ALBA* *ALBA*o *ALBA**ALBA*r*ALBA*o *ALBA*e*ALBA*
+   m*ALBA*nu*ALBA**ALBA*, y que *ALBA*ue*ALBA*en consu*ALBA**ALBA**ALBA*rse en e*ALBA* c*ALBA**ALBA*í*ALBA*u*ALBA*o *ALBA*res*ALBA*
 
-   Además de este manual el propio sistema posee esta ayuda
-   disponible también desde el menú para facilitar su uso.
+   A*ALBA*emás *ALBA*e es*ALBA*e m*ALBA*nu*ALBA**ALBA* e*ALBA* *ALBA*ro*ALBA**ALBA*o s*ALBA*s*ALBA*em*ALBA* *ALBA*osee es*ALBA**ALBA* *ALBA*yu*ALBA**ALBA*
+   *ALBA**ALBA*s*ALBA*on*ALBA**ALBA**ALBA*e *ALBA**ALBA*m*ALBA**ALBA*én *ALBA*es*ALBA*e e*ALBA* menú *ALBA**ALBA*r*ALBA* f*ALBA*c*ALBA**ALBA**ALBA**ALBA**ALBA*r su uso*ALBA*
 
-   El manual cuenta con varios apartados que resumen y simplifican
-   la información completa, para facilitar su lectura o consultas
-   específicas. Es posibl,e antes de completar la revisión de este
-   documento, avanzar desde el capítulo cuarto. A partir del
-   cinco, cada uno de los capítulos representa una sección del
-   menú de la aplicación.
+   E*ALBA* m*ALBA*nu*ALBA**ALBA* cuen*ALBA**ALBA* con v*ALBA*r*ALBA*os *ALBA**ALBA**ALBA*r*ALBA**ALBA**ALBA*os que resumen y s*ALBA*m*ALBA**ALBA**ALBA*f*ALBA*c*ALBA*n
+   *ALBA**ALBA* *ALBA*nform*ALBA*c*ALBA*ón com*ALBA**ALBA*e*ALBA**ALBA*, *ALBA**ALBA*r*ALBA* f*ALBA*c*ALBA**ALBA**ALBA**ALBA**ALBA*r su *ALBA*ec*ALBA*ur*ALBA* o consu*ALBA**ALBA**ALBA*s
+   es*ALBA*ecíf*ALBA*c*ALBA*s*ALBA* Es *ALBA*os*ALBA**ALBA**ALBA*,e *ALBA*n*ALBA*es *ALBA*e com*ALBA**ALBA*e*ALBA**ALBA*r *ALBA**ALBA* rev*ALBA*s*ALBA*ón *ALBA*e es*ALBA*e
+   *ALBA*ocumen*ALBA*o, *ALBA*v*ALBA*nz*ALBA*r *ALBA*es*ALBA*e e*ALBA* c*ALBA**ALBA*í*ALBA*u*ALBA*o cu*ALBA*r*ALBA*o*ALBA* A *ALBA**ALBA*r*ALBA**ALBA*r *ALBA*e*ALBA*
+   c*ALBA*nco, c*ALBA**ALBA**ALBA* uno *ALBA*e *ALBA*os c*ALBA**ALBA*í*ALBA*u*ALBA*os re*ALBA*resen*ALBA**ALBA* un*ALBA* secc*ALBA*ón *ALBA*e*ALBA*
+   menú *ALBA*e *ALBA**ALBA* *ALBA**ALBA**ALBA**ALBA*c*ALBA*c*ALBA*ón*ALBA*
 
-   [[alba.jpg|width=50px]], está desarrollado para contemplar la posibilidad de la
-   gestión de varios establecimientos de una misma empresa (en el
-   caso de tratarse de privados) que se denomina en esta
-   aplicación "organización". De todas formas puede utilizarse en
-   escuelas públicas sin mayores dificultades.
+   *ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*]], es*ALBA*á *ALBA*es*ALBA*rro*ALBA**ALBA**ALBA**ALBA*o *ALBA**ALBA*r*ALBA* con*ALBA*em*ALBA**ALBA**ALBA*r *ALBA**ALBA* *ALBA*os*ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA**ALBA* *ALBA*e *ALBA**ALBA*
+   *ALBA*es*ALBA**ALBA*ón *ALBA*e v*ALBA*r*ALBA*os es*ALBA**ALBA**ALBA**ALBA*ec*ALBA*m*ALBA*en*ALBA*os *ALBA*e un*ALBA* m*ALBA*sm*ALBA* em*ALBA*res*ALBA* (en e*ALBA*
+   c*ALBA*so *ALBA*e *ALBA*r*ALBA**ALBA**ALBA*rse *ALBA*e *ALBA*r*ALBA*v*ALBA**ALBA*os) que se *ALBA*enom*ALBA*n*ALBA* en es*ALBA**ALBA*
+   *ALBA**ALBA**ALBA**ALBA*c*ALBA*c*ALBA*ón "or*ALBA**ALBA*n*ALBA*z*ALBA*c*ALBA*ón"*ALBA* De *ALBA*o*ALBA**ALBA*s form*ALBA*s *ALBA*ue*ALBA*e u*ALBA**ALBA**ALBA**ALBA*z*ALBA*rse en
+   escue*ALBA**ALBA*s *ALBA*ú*ALBA**ALBA**ALBA*c*ALBA*s s*ALBA*n m*ALBA*yores *ALBA**ALBA*f*ALBA*cu*ALBA**ALBA**ALBA**ALBA*es*ALBA*
 
-   Los primeros módulos desarrollados y que se explican en este
-   documento son parte de un proyecto más ambicioso que contemple
-   a medida que avanza, diferentes niveles de enseñanza. Si Ud.
-   tiene algún tipo de institución educativa no contemplada, es
-   posible contactarse para solicitar cambios a medida de las
-   necesidades.
+   Los *ALBA*r*ALBA*meros mó*ALBA*u*ALBA*os *ALBA*es*ALBA*rro*ALBA**ALBA**ALBA**ALBA*os y que se e*ALBA**ALBA**ALBA**ALBA*c*ALBA*n en es*ALBA*e
+   *ALBA*ocumen*ALBA*o son *ALBA**ALBA*r*ALBA*e *ALBA*e un *ALBA*royec*ALBA*o más *ALBA*m*ALBA**ALBA*c*ALBA*oso que con*ALBA*em*ALBA**ALBA*e
+   *ALBA* me*ALBA**ALBA**ALBA**ALBA* que *ALBA*v*ALBA*nz*ALBA*, *ALBA**ALBA*feren*ALBA*es n*ALBA*ve*ALBA*es *ALBA*e enseñ*ALBA*nz*ALBA**ALBA* S*ALBA* U*ALBA**ALBA*
+   *ALBA**ALBA*ene *ALBA**ALBA**ALBA*ún *ALBA**ALBA**ALBA*o *ALBA*e *ALBA*ns*ALBA**ALBA**ALBA*uc*ALBA*ón e*ALBA*uc*ALBA**ALBA**ALBA*v*ALBA* no con*ALBA*em*ALBA**ALBA**ALBA**ALBA**ALBA*, es
+   *ALBA*os*ALBA**ALBA**ALBA*e con*ALBA**ALBA*c*ALBA**ALBA*rse *ALBA**ALBA*r*ALBA* so*ALBA**ALBA*c*ALBA**ALBA**ALBA*r c*ALBA*m*ALBA**ALBA*os *ALBA* me*ALBA**ALBA**ALBA**ALBA* *ALBA*e *ALBA**ALBA*s
+   neces*ALBA**ALBA**ALBA**ALBA*es*ALBA*
 
-   Recuerde que al tratarse de Software Libre (licenciado con la
-   Licencia Pública General - GPL) el sistema se pone a
-   disposición junto a su código fuente (instrucciones codificadas
-   que son inteligibles para el hombre) lo que permite la
-   modificación del mismo por parte de cualquier profesional en el
-   lenguaje.
+   Recuer*ALBA*e que *ALBA**ALBA* *ALBA*r*ALBA**ALBA**ALBA*rse *ALBA*e Sof*ALBA**ALBA**ALBA*re L*ALBA**ALBA*re (*ALBA**ALBA*cenc*ALBA**ALBA**ALBA*o con *ALBA**ALBA*
+   L*ALBA*cenc*ALBA**ALBA* Pú*ALBA**ALBA**ALBA*c*ALBA* Gener*ALBA**ALBA* - GPL) e*ALBA* s*ALBA*s*ALBA*em*ALBA* se *ALBA*one *ALBA*
+   *ALBA**ALBA*s*ALBA*os*ALBA*c*ALBA*ón *ALBA*un*ALBA*o *ALBA* su có*ALBA**ALBA**ALBA*o fuen*ALBA*e (*ALBA*ns*ALBA*rucc*ALBA*ones co*ALBA**ALBA*f*ALBA*c*ALBA**ALBA**ALBA*s
+   que son *ALBA*n*ALBA*e*ALBA**ALBA**ALBA**ALBA**ALBA**ALBA*es *ALBA**ALBA*r*ALBA* e*ALBA* *ALBA*om*ALBA*re) *ALBA*o que *ALBA*erm*ALBA**ALBA*e *ALBA**ALBA*
+   mo*ALBA**ALBA*f*ALBA*c*ALBA*c*ALBA*ón *ALBA*e*ALBA* m*ALBA*smo *ALBA*or *ALBA**ALBA*r*ALBA*e *ALBA*e cu*ALBA**ALBA*qu*ALBA*er *ALBA*rofes*ALBA*on*ALBA**ALBA* en e*ALBA*
+   *ALBA*en*ALBA*u*ALBA**ALBA*e*ALBA*
 
-   El modelo del Software Libre propone una interacción directa
-   entre usuarios y desarrolladores, por lo que ante cualquier
-   error o sugerencia es posible comunicarse con el equipo de
-   desarrollo a contacto@proyectoalba.com.ar
+   E*ALBA* mo*ALBA*e*ALBA*o *ALBA*e*ALBA* Sof*ALBA**ALBA**ALBA*re L*ALBA**ALBA*re *ALBA*ro*ALBA*one un*ALBA* *ALBA*n*ALBA*er*ALBA*cc*ALBA*ón *ALBA**ALBA*rec*ALBA**ALBA*
+   en*ALBA*re usu*ALBA*r*ALBA*os y *ALBA*es*ALBA*rro*ALBA**ALBA**ALBA**ALBA*ores, *ALBA*or *ALBA*o que *ALBA*n*ALBA*e cu*ALBA**ALBA*qu*ALBA*er
+   error o su*ALBA*erenc*ALBA**ALBA* es *ALBA*os*ALBA**ALBA**ALBA*e comun*ALBA*c*ALBA*rse con e*ALBA* equ*ALBA**ALBA*o *ALBA*e
+   *ALBA*es*ALBA*rro*ALBA**ALBA*o *ALBA* con*ALBA**ALBA*c*ALBA*o@*ALBA*royec*ALBA*o*ALBA**ALBA**ALBA**ALBA**ALBA*com*ALBA**ALBA*r
 
-   ¡Disfrute de la lectura!
+   ¡D*ALBA*sfru*ALBA*e *ALBA*e *ALBA**ALBA* *ALBA*ec*ALBA*ur*ALBA*!
 
 ***
 ***
