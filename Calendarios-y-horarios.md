@@ -1,29 +1,12 @@
-        10.1. Ir a Ciclo Lectivo Actual
-
-              10.1.1. Ciclo lectivo
-              10.1.2. Turnos
-              10.1.3. Períodos
-
-        10.2. Horario Escolar
-
-              10.2.1. Definir horario de clases
-              10.2.2. Generar horario por Sección/División
-
-        10.3. Horario Según?
-
-              10.3.1. (Horario según) docentes
-              10.3.2. (Horario según) Sección/División
-
-
 
    Esta sección del menú organiza la información relativa a la
    gestión del tiempo, permitiendo una fácil visualización gráfica
    de los horarios.
 
 
-## 10.1. Ir a Ciclo Lectivo Actual
+## Ir a Ciclo Lectivo Actual
 
-### 10.1.1. Ciclo lectivo
+### Ciclo lectivo
 
    El ingreso a esta sección permite editar todos los componentes
    del ciclo lectivo pudiendo definir el día de comienzo y
@@ -35,12 +18,12 @@
    define con anterioridad, el sistema no permite la modificación
    más allá del comienzo y finalización.
 
-   Figura 10-1. Visualización del ciclo lectivo actual.
+   Figura 50. Visualización del ciclo lectivo actual.
 
    [[/img/figura50.png]]
 
 
-### 10.1.2. Turnos
+### Turnos
 
    En la misma pantalla, es posible definir los Turnos
    relacionados con el ciclo lectivo actual. Para definirlos
@@ -49,7 +32,7 @@
    permitirán la edición de las horas de inicio y fin así como el
    borrado completo del turno.
 
-   Figura 10-2. Visualización de los turnos relativos al ciclo
+   Figura 51. Visualización de los turnos relativos al ciclo
    ectivo actual.
 
    [[/img/figura51.png]]
@@ -60,7 +43,7 @@
    meridiano.
     
 
-### 10.1.3. Períodos
+### Períodos
 
    El alta de períodos (espacios temporales del año en que se
    divide el ciclo lectivo) permite, al igual que los turnos,
@@ -71,7 +54,7 @@
    Como en el caso de turnos, para el alta deberá completar el
    espacio en blanco inferior.
 
-   Figura 10-3. Visualización de períodos
+   Figura 52. Visualización de períodos
 
    [[/img/figura52.png]]
 
@@ -86,9 +69,9 @@
    inferior.
  
 
-## 10.2. Horario Escolar
+## Horario Escolar
 
-### 10.2.1. Definir horario de clases
+### Definir horario de clases
 
    Al ingresar a esta sección del menú se desplegará, en caso de
    ya haberse cargado, el listado de las horas que componen los
@@ -108,7 +91,7 @@
    permite acciones de edición y de visualización gráfica a través
    del botón "Ver Calendario" ubicado al pié del listado.
 
-   Figura 10-4. Listado de horario escolar.
+   Figura 53. Listado de horario escolar.
 
    [[/img/figura53.png]]
 
@@ -122,7 +105,7 @@
    únicamente la hora que sí indicará el comienzo y la
    finalización.
 
-   Figura 10-5. Modificación (y alta) de horario escolar.
+   Figura 54. Modificación (y alta) de horario escolar.
 
    [[/img/figura54.png]]
 
@@ -142,7 +125,7 @@
    finalización (si la tiene, como es el caso del ciclo lectivo) o
    una cantidad de repeticiones medidas en "veces".
 
-   Figura 10-6. Recurrencia y frecuencia.
+   Figura 55. Recurrencia y frecuencia.
 
    [[/img/figura55.png]]
 
@@ -155,7 +138,7 @@
    se encuentra al pié de la página.
     
 
-### 10.2.2. Generar horario por Sección/División
+### Generar horario por Sección/División
 
    La generación de horarios de manera manual implica la carga de
    cada una de las materias/actividades que realiza cada división
@@ -166,7 +149,7 @@
    forma, centralizar la información para la generación automática
    de los horarios.
 
-   Figura 10-7. Generación manual de horarios por división.
+   Figura 56. Generación manual de horarios por división.
 
    [[/img/figura56.png]]
 
@@ -174,13 +157,14 @@
    mostrarán los criterios de repetición detallados) y, a través
    de los botones de la barra inferior, exportar los eventos en un
    formato standar de intercambio de información de calendarios
-   denominado iCal y ver el calendario construido por la carga en
-   una interfaz gráfica amigable e intuitiva.
+   denominado [iCal](http://es.wikipedia.org/wiki/ICalendar) y ver 
+   el calendario construido por la carga en   una interfaz gráfica
+   amigable e intuitiva.
    
 
-## 10.3. Horario Según?
+## Horario Según?
 
-### 10.3.1. (Horario según) docentes
+### (Horario según) docentes
 
    Esta herramienta permite acceder al horario de cada uno de los
    docentes previa búsqueda y selección del mismo. Recuerde que en
@@ -196,12 +180,12 @@
    obtiene el horario del docente en su trabajo cotidiano en la
    escuela.
 
-   Figura 10-8. Horarios por docente.
+   Figura 57. Horarios por docente.
 
    [[/img/figura57.png]]
  
 
-### 10.3.2. (Horario según) Sección/División
+### (Horario según) Sección/División
 
    Esta opción permite visualizar los horarios de cada una de las
    divisiones del establecimiento. En el ingreso el sistema
@@ -209,6 +193,6 @@
    accion "Ver horario" que conduce a la vista según la misma
    interfaz de calendario.
 
-   Figura 10-9. Lista de divisiones y botón "Ver horario".
+   Figura 58. Lista de divisiones y botón "Ver horario".
 
    [[/img/figura58.png]]
