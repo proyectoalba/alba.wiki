@@ -1,119 +1,118 @@
-[[alba.jpg|width=150px]]
+_ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_1_ALBA__ALBA__ALBA__ALBA_]]
 
-**_Sistema Libre de Gestión Educativa_**
+**_S_ALBA_s_ALBA_em_ALBA_ L_ALBA__ALBA_re _ALBA_e Ges_ALBA__ALBA_ón E_ALBA_uc_ALBA__ALBA__ALBA_v_ALBA__**
 
-   Equipo de Trabajo del Proyecto [[alba.jpg|width=50px]].  Buenos Aires, Argentina.
+   Equ_ALBA__ALBA_o _ALBA_e Tr_ALBA__ALBA__ALBA__ALBA_o _ALBA_e_ALBA_ Proyec_ALBA_o _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]]_ALBA_  Buenos A_ALBA_res, Ar_ALBA_en_ALBA__ALBA_n_ALBA__ALBA_
 
-   Copyleft © 2007 Proyecto [[alba.jpg|width=50px]] .
-
-@
-
-###    Licencia del documento
-
-   'Manual del Usuario de [[alba.jpg|width=50px]]' es: Licencia Creative Commons
-   Atribución - CompartirDerivadasIgual 2.5 Argentina
-
-   La presente obra está liberada bajo una Licencia Creative
-   Commons Atribución-CompartirDerivadasIgual 2.5 Argentina, que
-   permite copiar, distribuir, exhibir y ejecutar la obra, hacer
-   obras derivadas y hacer usos comerciales de la misma, bajo las
-   condiciones de atribuir el crédito correspondiente al autor
-   original y compartir las obras derivadas resultantes bajo la
-   misma licencia.
-
-   Más información sobre esta licencia en:
-
-   http://creativecommons.org/licenses/by-sa/2.5/ar/
-
-   Más información sobre el autor en:
-
-   http://www.proyectoalba.com.ar
+   Co_ALBA_y_ALBA_ef_ALBA_ © 2_ALBA__ALBA_7 Proyec_ALBA_o _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]] _ALBA_
 
 
-## Presentación
+###    L_ALBA_cenc_ALBA__ALBA_ _ALBA_e_ALBA_ _ALBA_ocumen_ALBA_o
 
-   Estimado usuario:
+   'M_ALBA_nu_ALBA__ALBA_ _ALBA_e_ALBA_ Usu_ALBA_r_ALBA_o _ALBA_e _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]]' es: L_ALBA_cenc_ALBA__ALBA_ Cre_ALBA__ALBA__ALBA_ve Commons
+   A_ALBA_r_ALBA__ALBA_uc_ALBA_ón - Com_ALBA__ALBA_r_ALBA__ALBA_rDer_ALBA_v_ALBA__ALBA__ALBA_sI_ALBA_u_ALBA__ALBA_ 2_ALBA__ALBA_ Ar_ALBA_en_ALBA__ALBA_n_ALBA_
 
-   Agradecemos mucho que haya pensado en [[alba.jpg|width=50px]] para gestionar su
-   establecimiento.
+   L_ALBA_ _ALBA_resen_ALBA_e o_ALBA_r_ALBA_ es_ALBA_á _ALBA__ALBA__ALBA_er_ALBA__ALBA__ALBA_ _ALBA__ALBA__ALBA_o un_ALBA_ L_ALBA_cenc_ALBA__ALBA_ Cre_ALBA__ALBA__ALBA_ve
+   Commons A_ALBA_r_ALBA__ALBA_uc_ALBA_ón-Com_ALBA__ALBA_r_ALBA__ALBA_rDer_ALBA_v_ALBA__ALBA__ALBA_sI_ALBA_u_ALBA__ALBA_ 2_ALBA__ALBA_ Ar_ALBA_en_ALBA__ALBA_n_ALBA_, que
+   _ALBA_erm_ALBA__ALBA_e co_ALBA__ALBA__ALBA_r, _ALBA__ALBA_s_ALBA_r_ALBA__ALBA_u_ALBA_r, e_ALBA__ALBA__ALBA__ALBA__ALBA_r y e_ALBA_ecu_ALBA__ALBA_r _ALBA__ALBA_ o_ALBA_r_ALBA_, _ALBA__ALBA_cer
+   o_ALBA_r_ALBA_s _ALBA_er_ALBA_v_ALBA__ALBA__ALBA_s y _ALBA__ALBA_cer usos comerc_ALBA__ALBA__ALBA_es _ALBA_e _ALBA__ALBA_ m_ALBA_sm_ALBA_, _ALBA__ALBA__ALBA_o _ALBA__ALBA_s
+   con_ALBA__ALBA_c_ALBA_ones _ALBA_e _ALBA__ALBA_r_ALBA__ALBA_u_ALBA_r e_ALBA_ cré_ALBA__ALBA__ALBA_o corres_ALBA_on_ALBA__ALBA_en_ALBA_e _ALBA__ALBA_ _ALBA_u_ALBA_or
+   or_ALBA__ALBA__ALBA_n_ALBA__ALBA_ y com_ALBA__ALBA_r_ALBA__ALBA_r _ALBA__ALBA_s o_ALBA_r_ALBA_s _ALBA_er_ALBA_v_ALBA__ALBA__ALBA_s resu_ALBA__ALBA__ALBA_n_ALBA_es _ALBA__ALBA__ALBA_o _ALBA__ALBA_
+   m_ALBA_sm_ALBA_ _ALBA__ALBA_cenc_ALBA__ALBA__ALBA_
 
-   [[alba.jpg|width=50px]] es un Sistema Informático Abierto de Gestión Unificada
-   para Unidades Educacionales que ofrece aplicaciones de Software
-   Libre para el trabajo cotidiano. Por su tipo de licenciamiento,
-   bajo la GNU/GPL, el sistema permite una reutilización y
-   actualización constante, como así también el aprovechamiento de
-   módulos ya realizados por otros emprendedores (siempre que sean
-   compatibles con esta licencia).
+   Más _ALBA_nform_ALBA_c_ALBA_ón so_ALBA_re es_ALBA__ALBA_ _ALBA__ALBA_cenc_ALBA__ALBA_ en:
 
-   Este proyecto fue presentado en la convocatoria 2005 de los
-   Proyectos Federales de Innovación Productiva por Open
-   Computación S.A. y fue seleccionado en diciembre de 2005 como
-   uno de los proyectos aprobados. [[alba.jpg|width=50px]] está desarrollado para
-   nuestras propias instituciones educativas a partir de
-   información relevada mediante entrevistas a responsables del
-   sector.
+   _ALBA__ALBA__ALBA__ALBA_://cre_ALBA__ALBA__ALBA_vecommons_ALBA_or_ALBA_/_ALBA__ALBA_censes/_ALBA_y-s_ALBA_/2_ALBA__ALBA_/_ALBA_r/
 
-   Como se trata de un proyecto de Software Libre, nuevos
-   colaboradores ya se sumaron al trabajo luego del impulso
-   inicial de Open Computación S.A. ¡Esperamos que cada vez seamos
+   Más _ALBA_nform_ALBA_c_ALBA_ón so_ALBA_re e_ALBA_ _ALBA_u_ALBA_or en:
+
+   _ALBA__ALBA__ALBA__ALBA_://_ALBA__ALBA__ALBA__ALBA__ALBA_royec_ALBA_o_ALBA__ALBA__ALBA__ALBA__ALBA_com_ALBA__ALBA_r
+
+
+## Presen_ALBA__ALBA_c_ALBA_ón
+
+   Es_ALBA__ALBA_m_ALBA__ALBA_o usu_ALBA_r_ALBA_o:
+
+   A_ALBA_r_ALBA__ALBA_ecemos muc_ALBA_o que _ALBA__ALBA_y_ALBA_ _ALBA_ens_ALBA__ALBA_o en _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]] _ALBA__ALBA_r_ALBA_ _ALBA_es_ALBA__ALBA_on_ALBA_r su
+   es_ALBA__ALBA__ALBA__ALBA_ec_ALBA_m_ALBA_en_ALBA_o_ALBA_
+
+   _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]] es un S_ALBA_s_ALBA_em_ALBA_ Informá_ALBA__ALBA_co A_ALBA__ALBA_er_ALBA_o _ALBA_e Ges_ALBA__ALBA_ón Un_ALBA_f_ALBA_c_ALBA__ALBA__ALBA_
+   _ALBA__ALBA_r_ALBA_ Un_ALBA__ALBA__ALBA__ALBA_es E_ALBA_uc_ALBA_c_ALBA_on_ALBA__ALBA_es que ofrece _ALBA__ALBA__ALBA__ALBA_c_ALBA_c_ALBA_ones _ALBA_e Sof_ALBA__ALBA__ALBA_re
+   L_ALBA__ALBA_re _ALBA__ALBA_r_ALBA_ e_ALBA_ _ALBA_r_ALBA__ALBA__ALBA__ALBA_o co_ALBA__ALBA__ALBA__ALBA__ALBA_no_ALBA_ Por su _ALBA__ALBA__ALBA_o _ALBA_e _ALBA__ALBA_cenc_ALBA__ALBA_m_ALBA_en_ALBA_o,
+   _ALBA__ALBA__ALBA_o _ALBA__ALBA_ GNU/GPL, e_ALBA_ s_ALBA_s_ALBA_em_ALBA_ _ALBA_erm_ALBA__ALBA_e un_ALBA_ reu_ALBA__ALBA__ALBA__ALBA_z_ALBA_c_ALBA_ón y
+   _ALBA_c_ALBA_u_ALBA__ALBA__ALBA_z_ALBA_c_ALBA_ón cons_ALBA__ALBA_n_ALBA_e, como _ALBA_sí _ALBA__ALBA_m_ALBA__ALBA_én e_ALBA_ _ALBA__ALBA_rovec_ALBA__ALBA_m_ALBA_en_ALBA_o _ALBA_e
+   mó_ALBA_u_ALBA_os y_ALBA_ re_ALBA__ALBA__ALBA_z_ALBA__ALBA_os _ALBA_or o_ALBA_ros em_ALBA_ren_ALBA_e_ALBA_ores (s_ALBA_em_ALBA_re que se_ALBA_n
+   com_ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_es con es_ALBA__ALBA_ _ALBA__ALBA_cenc_ALBA__ALBA_)_ALBA_
+
+   Es_ALBA_e _ALBA_royec_ALBA_o fue _ALBA_resen_ALBA__ALBA__ALBA_o en _ALBA__ALBA_ convoc_ALBA__ALBA_or_ALBA__ALBA_ 2_ALBA__ALBA__ALBA_ _ALBA_e _ALBA_os
+   Proyec_ALBA_os Fe_ALBA_er_ALBA__ALBA_es _ALBA_e Innov_ALBA_c_ALBA_ón Pro_ALBA_uc_ALBA__ALBA_v_ALBA_ _ALBA_or O_ALBA_en
+   Com_ALBA_u_ALBA__ALBA_c_ALBA_ón S_ALBA_A_ALBA_ y fue se_ALBA_ecc_ALBA_on_ALBA__ALBA_o en _ALBA__ALBA_c_ALBA_em_ALBA_re _ALBA_e 2_ALBA__ALBA__ALBA_ como
+   uno _ALBA_e _ALBA_os _ALBA_royec_ALBA_os _ALBA__ALBA_ro_ALBA__ALBA__ALBA_os_ALBA_ _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]] es_ALBA_á _ALBA_es_ALBA_rro_ALBA__ALBA__ALBA__ALBA_o _ALBA__ALBA_r_ALBA_
+   nues_ALBA_r_ALBA_s _ALBA_ro_ALBA__ALBA__ALBA_s _ALBA_ns_ALBA__ALBA__ALBA_uc_ALBA_ones e_ALBA_uc_ALBA__ALBA__ALBA_v_ALBA_s _ALBA_ _ALBA__ALBA_r_ALBA__ALBA_r _ALBA_e
+   _ALBA_nform_ALBA_c_ALBA_ón re_ALBA_ev_ALBA__ALBA__ALBA_ me_ALBA__ALBA__ALBA_n_ALBA_e en_ALBA_rev_ALBA_s_ALBA__ALBA_s _ALBA_ res_ALBA_ons_ALBA__ALBA__ALBA_es _ALBA_e_ALBA_
+   sec_ALBA_or_ALBA_
+
+   Como se _ALBA_r_ALBA__ALBA__ALBA_ _ALBA_e un _ALBA_royec_ALBA_o _ALBA_e Sof_ALBA__ALBA__ALBA_re L_ALBA__ALBA_re, nuevos
+   co_ALBA__ALBA__ALBA_or_ALBA__ALBA_ores y_ALBA_ se sum_ALBA_ron _ALBA__ALBA_ _ALBA_r_ALBA__ALBA__ALBA__ALBA_o _ALBA_ue_ALBA_o _ALBA_e_ALBA_ _ALBA_m_ALBA_u_ALBA_so
+   _ALBA_n_ALBA_c_ALBA__ALBA__ALBA_ _ALBA_e O_ALBA_en Com_ALBA_u_ALBA__ALBA_c_ALBA_ón S_ALBA_A_ALBA_ ¡Es_ALBA_er_ALBA_mos que c_ALBA__ALBA__ALBA_ vez se_ALBA_mos
    más!
 
-   Le sugerimos que lea este manual antes de comenzar a utilizar
-   el sistema y que se familiarice especialmente con los conceptos
-   de esta aplicación y de este documento.
+   Le su_ALBA_er_ALBA_mos que _ALBA_e_ALBA_ es_ALBA_e m_ALBA_nu_ALBA__ALBA_ _ALBA_n_ALBA_es _ALBA_e comenz_ALBA_r _ALBA_ u_ALBA__ALBA__ALBA__ALBA_z_ALBA_r
+   e_ALBA_ s_ALBA_s_ALBA_em_ALBA_ y que se f_ALBA_m_ALBA__ALBA__ALBA__ALBA_r_ALBA_ce es_ALBA_ec_ALBA__ALBA__ALBA_men_ALBA_e con _ALBA_os conce_ALBA__ALBA_os
+   _ALBA_e es_ALBA__ALBA_ _ALBA__ALBA__ALBA__ALBA_c_ALBA_c_ALBA_ón y _ALBA_e es_ALBA_e _ALBA_ocumen_ALBA_o_ALBA_
 
-   Muchas gracias.
+   Muc_ALBA__ALBA_s _ALBA_r_ALBA_c_ALBA__ALBA_s_ALBA_
 
-   Equipo de trabajo del Proyecto [[alba.jpg|width=50px]].
+   Equ_ALBA__ALBA_o _ALBA_e _ALBA_r_ALBA__ALBA__ALBA__ALBA_o _ALBA_e_ALBA_ Proyec_ALBA_o _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]]_ALBA_
 
 
 
-## Recomendaciones iniciales
+## Recomen_ALBA__ALBA_c_ALBA_ones _ALBA_n_ALBA_c_ALBA__ALBA__ALBA_es
 
-   En este apartado se presentan algunas recomendaciones que
-   pueden facilitar la lectura de este manual y la comprensión de
-   la oferta de [[alba.jpg|width=50px]]:
+   En es_ALBA_e _ALBA__ALBA__ALBA_r_ALBA__ALBA__ALBA_o se _ALBA_resen_ALBA__ALBA_n _ALBA__ALBA__ALBA_un_ALBA_s recomen_ALBA__ALBA_c_ALBA_ones que
+   _ALBA_ue_ALBA_en f_ALBA_c_ALBA__ALBA__ALBA__ALBA__ALBA_r _ALBA__ALBA_ _ALBA_ec_ALBA_ur_ALBA_ _ALBA_e es_ALBA_e m_ALBA_nu_ALBA__ALBA_ y _ALBA__ALBA_ com_ALBA_rens_ALBA_ón _ALBA_e
+   _ALBA__ALBA_ ofer_ALBA__ALBA_ _ALBA_e _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]]:
 
-   Antes de comenzar es importante acordar sobre las definiciones
-   de algunos de los conceptos que se utilizan a lo largo del
-   manual, y que pueden consultarse en el capítulo tres.
+   An_ALBA_es _ALBA_e comenz_ALBA_r es _ALBA_m_ALBA_or_ALBA__ALBA_n_ALBA_e _ALBA_cor_ALBA__ALBA_r so_ALBA_re _ALBA__ALBA_s _ALBA_ef_ALBA_n_ALBA_c_ALBA_ones
+   _ALBA_e _ALBA__ALBA__ALBA_unos _ALBA_e _ALBA_os conce_ALBA__ALBA_os que se u_ALBA__ALBA__ALBA__ALBA_z_ALBA_n _ALBA_ _ALBA_o _ALBA__ALBA_r_ALBA_o _ALBA_e_ALBA_
+   m_ALBA_nu_ALBA__ALBA_, y que _ALBA_ue_ALBA_en consu_ALBA__ALBA__ALBA_rse en e_ALBA_ c_ALBA__ALBA_í_ALBA_u_ALBA_o _ALBA_res_ALBA_
 
-   Además de este manual el propio sistema posee esta ayuda
-   disponible también desde el menú para facilitar su uso.
+   A_ALBA_emás _ALBA_e es_ALBA_e m_ALBA_nu_ALBA__ALBA_ e_ALBA_ _ALBA_ro_ALBA__ALBA_o s_ALBA_s_ALBA_em_ALBA_ _ALBA_osee es_ALBA__ALBA_ _ALBA_yu_ALBA__ALBA_
+   _ALBA__ALBA_s_ALBA_on_ALBA__ALBA__ALBA_e _ALBA__ALBA_m_ALBA__ALBA_én _ALBA_es_ALBA_e e_ALBA_ menú _ALBA__ALBA_r_ALBA_ f_ALBA_c_ALBA__ALBA__ALBA__ALBA__ALBA_r su uso_ALBA_
 
-   El manual cuenta con varios apartados que resumen y simplifican
-   la información completa, para facilitar su lectura o consultas
-   específicas. Es posibl,e antes de completar la revisión de este
-   documento, avanzar desde el capítulo cuarto. A partir del
-   cinco, cada uno de los capítulos representa una sección del
-   menú de la aplicación.
+   E_ALBA_ m_ALBA_nu_ALBA__ALBA_ cuen_ALBA__ALBA_ con v_ALBA_r_ALBA_os _ALBA__ALBA__ALBA_r_ALBA__ALBA__ALBA_os que resumen y s_ALBA_m_ALBA__ALBA__ALBA_f_ALBA_c_ALBA_n
+   _ALBA__ALBA_ _ALBA_nform_ALBA_c_ALBA_ón com_ALBA__ALBA_e_ALBA__ALBA_, _ALBA__ALBA_r_ALBA_ f_ALBA_c_ALBA__ALBA__ALBA__ALBA__ALBA_r su _ALBA_ec_ALBA_ur_ALBA_ o consu_ALBA__ALBA__ALBA_s
+   es_ALBA_ecíf_ALBA_c_ALBA_s_ALBA_ Es _ALBA_os_ALBA__ALBA__ALBA_,e _ALBA_n_ALBA_es _ALBA_e com_ALBA__ALBA_e_ALBA__ALBA_r _ALBA__ALBA_ rev_ALBA_s_ALBA_ón _ALBA_e es_ALBA_e
+   _ALBA_ocumen_ALBA_o, _ALBA_v_ALBA_nz_ALBA_r _ALBA_es_ALBA_e e_ALBA_ c_ALBA__ALBA_í_ALBA_u_ALBA_o cu_ALBA_r_ALBA_o_ALBA_ A _ALBA__ALBA_r_ALBA__ALBA_r _ALBA_e_ALBA_
+   c_ALBA_nco, c_ALBA__ALBA__ALBA_ uno _ALBA_e _ALBA_os c_ALBA__ALBA_í_ALBA_u_ALBA_os re_ALBA_resen_ALBA__ALBA_ un_ALBA_ secc_ALBA_ón _ALBA_e_ALBA_
+   menú _ALBA_e _ALBA__ALBA_ _ALBA__ALBA__ALBA__ALBA_c_ALBA_c_ALBA_ón_ALBA_
 
-   [[alba.jpg|width=50px]], está desarrollado para contemplar la posibilidad de la
-   gestión de varios establecimientos de una misma empresa (en el
-   caso de tratarse de privados) que se denomina en esta
-   aplicación "organización". De todas formas puede utilizarse en
-   escuelas públicas sin mayores dificultades.
+   _ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_]], es_ALBA_á _ALBA_es_ALBA_rro_ALBA__ALBA__ALBA__ALBA_o _ALBA__ALBA_r_ALBA_ con_ALBA_em_ALBA__ALBA__ALBA_r _ALBA__ALBA_ _ALBA_os_ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_ _ALBA_e _ALBA__ALBA_
+   _ALBA_es_ALBA__ALBA_ón _ALBA_e v_ALBA_r_ALBA_os es_ALBA__ALBA__ALBA__ALBA_ec_ALBA_m_ALBA_en_ALBA_os _ALBA_e un_ALBA_ m_ALBA_sm_ALBA_ em_ALBA_res_ALBA_ (en e_ALBA_
+   c_ALBA_so _ALBA_e _ALBA_r_ALBA__ALBA__ALBA_rse _ALBA_e _ALBA_r_ALBA_v_ALBA__ALBA_os) que se _ALBA_enom_ALBA_n_ALBA_ en es_ALBA__ALBA_
+   _ALBA__ALBA__ALBA__ALBA_c_ALBA_c_ALBA_ón "or_ALBA__ALBA_n_ALBA_z_ALBA_c_ALBA_ón"_ALBA_ De _ALBA_o_ALBA__ALBA_s form_ALBA_s _ALBA_ue_ALBA_e u_ALBA__ALBA__ALBA__ALBA_z_ALBA_rse en
+   escue_ALBA__ALBA_s _ALBA_ú_ALBA__ALBA__ALBA_c_ALBA_s s_ALBA_n m_ALBA_yores _ALBA__ALBA_f_ALBA_cu_ALBA__ALBA__ALBA__ALBA_es_ALBA_
 
-   Los primeros módulos desarrollados y que se explican en este
-   documento son parte de un proyecto más ambicioso que contemple
-   a medida que avanza, diferentes niveles de enseñanza. Si Ud.
-   tiene algún tipo de institución educativa no contemplada, es
-   posible contactarse para solicitar cambios a medida de las
-   necesidades.
+   Los _ALBA_r_ALBA_meros mó_ALBA_u_ALBA_os _ALBA_es_ALBA_rro_ALBA__ALBA__ALBA__ALBA_os y que se e_ALBA__ALBA__ALBA__ALBA_c_ALBA_n en es_ALBA_e
+   _ALBA_ocumen_ALBA_o son _ALBA__ALBA_r_ALBA_e _ALBA_e un _ALBA_royec_ALBA_o más _ALBA_m_ALBA__ALBA_c_ALBA_oso que con_ALBA_em_ALBA__ALBA_e
+   _ALBA_ me_ALBA__ALBA__ALBA__ALBA_ que _ALBA_v_ALBA_nz_ALBA_, _ALBA__ALBA_feren_ALBA_es n_ALBA_ve_ALBA_es _ALBA_e enseñ_ALBA_nz_ALBA__ALBA_ S_ALBA_ U_ALBA__ALBA_
+   _ALBA__ALBA_ene _ALBA__ALBA__ALBA_ún _ALBA__ALBA__ALBA_o _ALBA_e _ALBA_ns_ALBA__ALBA__ALBA_uc_ALBA_ón e_ALBA_uc_ALBA__ALBA__ALBA_v_ALBA_ no con_ALBA_em_ALBA__ALBA__ALBA__ALBA__ALBA_, es
+   _ALBA_os_ALBA__ALBA__ALBA_e con_ALBA__ALBA_c_ALBA__ALBA_rse _ALBA__ALBA_r_ALBA_ so_ALBA__ALBA_c_ALBA__ALBA__ALBA_r c_ALBA_m_ALBA__ALBA_os _ALBA_ me_ALBA__ALBA__ALBA__ALBA_ _ALBA_e _ALBA__ALBA_s
+   neces_ALBA__ALBA__ALBA__ALBA_es_ALBA_
 
-   Recuerde que al tratarse de Software Libre (licenciado con la
-   Licencia Pública General - GPL) el sistema se pone a
-   disposición junto a su código fuente (instrucciones codificadas
-   que son inteligibles para el hombre) lo que permite la
-   modificación del mismo por parte de cualquier profesional en el
-   lenguaje.
+   Recuer_ALBA_e que _ALBA__ALBA_ _ALBA_r_ALBA__ALBA__ALBA_rse _ALBA_e Sof_ALBA__ALBA__ALBA_re L_ALBA__ALBA_re (_ALBA__ALBA_cenc_ALBA__ALBA__ALBA_o con _ALBA__ALBA_
+   L_ALBA_cenc_ALBA__ALBA_ Pú_ALBA__ALBA__ALBA_c_ALBA_ Gener_ALBA__ALBA_ - GPL) e_ALBA_ s_ALBA_s_ALBA_em_ALBA_ se _ALBA_one _ALBA_
+   _ALBA__ALBA_s_ALBA_os_ALBA_c_ALBA_ón _ALBA_un_ALBA_o _ALBA_ su có_ALBA__ALBA__ALBA_o fuen_ALBA_e (_ALBA_ns_ALBA_rucc_ALBA_ones co_ALBA__ALBA_f_ALBA_c_ALBA__ALBA__ALBA_s
+   que son _ALBA_n_ALBA_e_ALBA__ALBA__ALBA__ALBA__ALBA__ALBA_es _ALBA__ALBA_r_ALBA_ e_ALBA_ _ALBA_om_ALBA_re) _ALBA_o que _ALBA_erm_ALBA__ALBA_e _ALBA__ALBA_
+   mo_ALBA__ALBA_f_ALBA_c_ALBA_c_ALBA_ón _ALBA_e_ALBA_ m_ALBA_smo _ALBA_or _ALBA__ALBA_r_ALBA_e _ALBA_e cu_ALBA__ALBA_qu_ALBA_er _ALBA_rofes_ALBA_on_ALBA__ALBA_ en e_ALBA_
+   _ALBA_en_ALBA_u_ALBA__ALBA_e_ALBA_
 
-   El modelo del Software Libre propone una interacción directa
-   entre usuarios y desarrolladores, por lo que ante cualquier
-   error o sugerencia es posible comunicarse con el equipo de
-   desarrollo a contacto@proyectoalba.com.ar
+   E_ALBA_ mo_ALBA_e_ALBA_o _ALBA_e_ALBA_ Sof_ALBA__ALBA__ALBA_re L_ALBA__ALBA_re _ALBA_ro_ALBA_one un_ALBA_ _ALBA_n_ALBA_er_ALBA_cc_ALBA_ón _ALBA__ALBA_rec_ALBA__ALBA_
+   en_ALBA_re usu_ALBA_r_ALBA_os y _ALBA_es_ALBA_rro_ALBA__ALBA__ALBA__ALBA_ores, _ALBA_or _ALBA_o que _ALBA_n_ALBA_e cu_ALBA__ALBA_qu_ALBA_er
+   error o su_ALBA_erenc_ALBA__ALBA_ es _ALBA_os_ALBA__ALBA__ALBA_e comun_ALBA_c_ALBA_rse con e_ALBA_ equ_ALBA__ALBA_o _ALBA_e
+   _ALBA_es_ALBA_rro_ALBA__ALBA_o _ALBA_ con_ALBA__ALBA_c_ALBA_o@_ALBA_royec_ALBA_o_ALBA__ALBA__ALBA__ALBA__ALBA_com_ALBA__ALBA_r
 
-   ¡Disfrute de la lectura!
+   ¡D_ALBA_sfru_ALBA_e _ALBA_e _ALBA__ALBA_ _ALBA_ec_ALBA_ur_ALBA_!
 
 ***
 ***
