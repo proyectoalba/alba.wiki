@@ -1,9 +1,9 @@
-        9.1. Definir Grados/Años
-        9.2. Definir Orientaciones
-        9.3. Definir Secciones/Divisiones
-        9.4. Asignar Alumno a Sección/División
-        9.5. Ingresar Materias/Actividades
-        9.6. Actividades por Grado/Año
+        * Definir Grados/Años
+        * Definir Orientaciones
+        * Definir Secciones/Divisiones
+        * Asignar Alumno a Sección/División
+        * Ingresar Materias/Actividades
+        * Actividades por Grado/Año
 
 
  En esta sección del menú se agrupan las acciones orientadas
@@ -14,7 +14,7 @@
    con los diferentes niveles.
 
 
-## 9.1. Definir Grados/Años
+## Definir Grados/Años
 
    Esta sección posibilita la configuración de los diferentes
    conjuntos de alumnos agrupados según la edad y plan de
@@ -24,12 +24,12 @@
    nuevo Grado/Año que solicita, únicamente, la "Descripción" a
    modo de nombre. Cuenta con opciones de edición.
 
-   Figura 9-1. Creación de nuevo Grado/Año
+   Figura 43. Creación de nuevo Grado/Año
 
    [[/img/figura43.png]]
    
 
-## 9.2. Definir Orientaciones
+## Definir Orientaciones
 
    De igual forma que los Grados/Años las orientaciones deben ser
    definidas con anterioridad a la carga de los alumnos y se
@@ -37,12 +37,12 @@
    edición de las entradas del listado a través del botón Editar
    de la barra de acciones.
 
-   Figura 9-2. Listado de orientaciones.
+   Figura 44. Listado de orientaciones.
 
    [[/img/figura44.png]]
    
 
-## 9.3. Definir Secciones/Divisiones
+## Definir Secciones/Divisiones
 
    A través de este menú se definen las Secciones/Divisiones de
    los diferentes Grados/Años. Este listado también cuenta con la
@@ -56,12 +56,12 @@
    hará la visualización: mayor número de orden, más bajo en el
    listado (si es ascendente).
 
-   Figura 9-3. Alta de división.
+   Figura 45. Alta de división.
 
    [[/img/figura45.png]]
      
 
-## 9.4. Asignar Alumno a Sección/División
+## Asignar Alumno a Sección/División
 
    Esta opción permite relacionar un alumno a un año y división
    determinada. En el listado de alumnos se despliegan
@@ -72,7 +72,7 @@
    >Importante : se espera desarrollar mejoras en la forma de asignación en la
    próxima versión. <->
 
-   Figura 9-4. Asignar alumno a sección/división.
+   Figura 46. Asignar alumno a sección/división.
 
    [[/img/figura46.png]]
 
@@ -82,14 +82,14 @@
    alumno división.
     
 
-## 9.5. Ingresar Materias/Actividades
+## Ingresar Materias/Actividades
 
    Esta sección del menú permite ingresar (con todos las opciones
    de edición disponibles) las materias o actividades que realizan
    los alumnos del establecimiento. Inicialmente, al ingresar es
    posible ver el listado completo de actividades.
 
-   Figura 9-5. Listado de actividades/materias.
+   Figura 47. Listado de actividades/materias.
 
    [[/img/figura47.png]]
 
@@ -100,7 +100,7 @@
    actividades con una determinada división.
 
 
-## 9.6. Actividades por Grado/Año
+## Actividades por Grado/Año
 
    El ingreso inicial a esta sección mostrará la lista de las
    actividades según el año, la orientacion (si la hubiera) así
@@ -108,7 +108,7 @@
    currículas. También se visualizará un filtro para facilitar las
    búsquedas y, por supuesto, la barra de acciones de edición.
 
-   Figura 9-6. Listado de actividades por año.
+   Figura 48. Listado de actividades por año.
 
    [[/img/figura48.png]]
 
@@ -118,6 +118,6 @@
    relación puede establecerse también con determinada orientación
    específica (especialmente para casos de niveles secundarios).
 
-   Figura 9-7. Alta relación actividades del año.
+   Figura 49. Alta relación actividades del año.
 
    [[/img/figura49.png]]

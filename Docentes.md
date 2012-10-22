@@ -1,9 +1,4 @@
 
-        8.1. Administrar
-
-              8.1.1. Actividades por docentes
-              8.1.2. Horarios tentativos por docente
-
 
    Esta sección permitirá la gestión de todos los docentes del
    establecimiento en relación a sus datos personales, las
@@ -12,7 +7,7 @@
    del Ciclo Lectivo.
 
 
-## 8.1. Administrar
+## Administrar
 
    La herramienta "Administrar" permite el acceso a todo el
    listado de docentes que, como todo listado, ofrece a su derecha
@@ -23,17 +18,17 @@
    continuación y corresponden a los últimos dos íconos de la
    barra de acciones.
 
-   Figura 8-1. Listado de docentes.
+   Figura 38. Listado de docentes.
 
    [[/img/figura38.png]]
      __________________________________________________________
 
-### 8.1.1. Actividades por docentes
+### Actividades por docentes
 
    Esta herramienta permite visualizar la relación entre un
    docente y la materia/actividad que dicta.
 
-   Figura 8-2. Listado de Actividades/Materias por Docente
+   Figura 39. Listado de Actividades/Materias por Docente
 
    [[/img/figura39.png]]
 
@@ -45,18 +40,18 @@
    materias que dicta el Docente al listado de la derecha o de
    Activdades/Materias Asociadas al Docente.
 
-   Figura 8-3. Editar las actividades del docente.
+   Figura 40. Editar las actividades del docente.
 
    [[/img/figura40.png]]
      __________________________________________________________
 
-### 8.1.2. Horarios tentativos por docente
+### Horarios tentativos por docente
 
    Por medio del botón "Horarios tentativos por Docente" se
    visualiza en forma de Evento la disponibilidad del docente para
    elaborar los horarios definitivos.
 
-   Figura 8-4. Horarios tentativos del docente.
+   Figura 41. Horarios tentativos del docente.
 
    [[/img/figura41.png]]
 
@@ -66,7 +61,7 @@
    esta misma pantalla se ingresa para incorporar un evento nuevo
    en los horarios tentativos de un Docente.
 
-   Figura 8-5. Editar horarios tentativos por docente
+   Figura 42. Editar horarios tentativos por docente
 
    [[/img/figura42.png]]
 

@@ -9,7 +9,7 @@
 
 ### Definir Organización
 
-   ALBAprovee como ejemplo datos cargados del nombre y la
+   ALBA provee como ejemplo datos cargados del nombre y la
    descripción de la organización, que deberán ser removidos y
    completados.
     
