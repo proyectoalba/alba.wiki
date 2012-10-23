@@ -1,5 +1,5 @@
 La siguiente lista presenta las definiciones de los conceptos
-   utilizados para la elaboración del sistema libre de gestión educativa [[alba.jpg|width=50px]].
+   utilizados para la elaboración del sistema libre de gestión educativa ALBA.
 
 * Cuentas
 * Espacios
