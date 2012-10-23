@@ -1,4 +1,3 @@
-[[alba.jpg|width=75px]]http://proyectoalba.com.ar
-http://proyectoalba.com.ar
+[[/logo-alba+pizarra.jpg]]http://proyectoalba.com.ar
 
 
