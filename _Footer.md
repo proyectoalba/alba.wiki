@@ -1,4 +1,4 @@
-[Ir al índice del Manual](https://github.com/proyectoalba/alba/wiki/Home.md)
-[[/img/logo-alba+pizarra.jpg|width=400px]]
+[[alba.jpg|width=75px]][Ir al índice del Manual](https://github.com/proyectoalba/alba/wiki/Home.md)
+
 
 
