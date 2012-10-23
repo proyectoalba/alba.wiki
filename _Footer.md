@@ -1,2 +1,2 @@
-[[alba.jpg|width=75px]]
+[[alba.jpg|width=50px]]
 
