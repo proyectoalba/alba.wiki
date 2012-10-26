@@ -1,4 +1,4 @@
-**Version 1.1 --> 1.2**
+### Respaldo backup
 
 Es necesario tener en cuenta los siguientes pasos:
 
@@ -8,22 +8,12 @@ Es necesario tener en cuenta los siguientes pasos:
 
 * Guarde sus archivos de configuración actual config/databases.yml y config/propel.ini
 
-* Guarde el directorio web/uploads que puede contener archivos subidos por los usuarios
-  
-* Cargar el archivo .sql para actualizar la estructura de la base de datos: 
-
-`# mysql -u su_usuario -p su_base_actual_alba < data/sql/db-1.1-1.2.sql`
-
-* Realice una instalación limpia, [[usando el procedimiento habitual|Instalación del programa]] , no solo alcanza con sobreescribir todos los archivos porque hay archivos que ya no existen y no deberian quedar en su aplicación.
-  
-* Vuelva a configurar sus archivos de conexion a la base config/databases.yml y config/propel.ini
+> IMPORTANTE: Guarde el directorio web/uploads que puede contener archivos subidos por los usuarios
  
-* Compruebe los permisos:
+### Migración a otro servidor
 
-`# ./symfony fix-perms`
-
-* Borre el cache actual
-
-`# ./symfony clear-cache`
+* Realice una instalación en el nuevo servidor de ALBA , [[usando el procedimiento habitual|Instalación del programa]].
+  
+* Vuelva a configurar sus archivos de conexion a la base config/databases.yml y config/propel.ini , como se indica en [[el procedimiento habitual|Instalación del programa]].
 
 * Ingrese a la aplicación desde su navegador. 
