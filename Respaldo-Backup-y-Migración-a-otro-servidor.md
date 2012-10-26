@@ -23,7 +23,7 @@ para ello es necesario tener en cuenta los siguientes pasos:
 
 Si quiere realizar la migración de ALBA de un servidor a otro :
 
-* Deberá realizar previamente una copia de respaldo (backup) de ALBA, como se indica en el anterior apartado.
+* Deberá realizar previamente una **copia de respaldo (backup) de ALBA**, como se indica en el anterior apartado.
 
 * Realice una instalación en el nuevo servidor de ALBA , [[usando el procedimiento habitual|Instalación del programa]].
   
