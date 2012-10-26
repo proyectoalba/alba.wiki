@@ -11,13 +11,13 @@ Para llevar a cabo una copia de respaldo (backup) de ALBA, habrá que tener en c
 
 para ello es necesario tener en cuenta los siguientes pasos:
 
-0. Guarde una copia de seguridad de su base de datos actual :
+1.Guarde una copia de seguridad de su base de datos actual :
 
 `# mysqldump -u su_usuario -p su_base_actual_alba > backup_alba.sql`
 
-2. Guarde sus archivos de configuración actual _config/databases.yml_ y _config/propel.ini_
+2.Guarde sus archivos de configuración actual _config/databases.yml_ y _config/propel.ini_
 
-3. Guarde el directorio web/uploads que puede contener archivos subidos por los usuarios
+3.Guarde el directorio web/uploads que puede contener archivos subidos por los usuarios
  
 ### Migración a otro servidor
 
