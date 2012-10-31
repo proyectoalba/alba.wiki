@@ -19,7 +19,7 @@
           + Mozilla Firefox (recomendado sobre cualquier sistema
             operativo)
 
-    > Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
+> Si ud. ya tiene instalada la aplicacion, por favor revise la sección de este Manual relativa a la [[Actualización del programa]]
 
 
 En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) sobre una distribución de GNU/Linux [CentOS]((http://es.wikipedia.org/wiki/CentOS) o [RedHat](http://es.wikipedia.org/wiki/RedHat). El punto de partida es obtener la última versión del software desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en su computadora.
