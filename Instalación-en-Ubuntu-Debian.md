@@ -44,7 +44,7 @@ La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHu
 
 
 
-    > Si ud. ya tiene instalada la aplicacion, por favor revise la documentación para Actualizacion.(!!)
+> Si ud. ya tiene instalada la aplicacion, por favor revise la sección de este Manual relativa a la [[Actualización del programa]]
 
 
 En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) . El punto de partida es obtener la última versión del software desde el repositorio del Proyecto Alba en [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en su computadora.
