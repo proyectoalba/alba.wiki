@@ -19,20 +19,21 @@
           + Mozilla Firefox (recomendado sobre cualquier sistema
             operativo)
 
-> Si ud. ya tiene instalada la aplicacion, por favor revise la sección de este Manual relativa a la [[Actualización del programa]]
+> Si ud. ya tiene instalada la aplicación, por favor revise la sección de este Manual relativa a la [[Actualización del programa]]
 
 
-En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) sobre una distribución de GNU/Linux [CentOS]((http://es.wikipedia.org/wiki/CentOS) o [RedHat](http://es.wikipedia.org/wiki/RedHat). El punto de partida es obtener la última versión del software desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en su computadora.
+En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) sobre una distribución de GNU/Linux [CentOS]((http://es.wikipedia.org/wiki/CentOS) o [RedHat](http://es.wikipedia.org/wiki/RedHat). 
 
-**Básicamente**, instalaremos sobre la popular arquitectura [LAMP](http://es.wikipedia.org/wiki/LAMP),  un servicio de páginas web. El proceso de la instalación desde cero consta de 4 pasos:
+El proceso consta de dos etapas,
 
-0. Instalar los paquetes [Apache](http://es.wikipedia.org/wiki/Servidor_HTTP_Apache), [MySQL](http://es.wikipedia.org/wiki/MySQL) y [PHP](http://es.wikipedia.org/wiki/PHP) necesarios en el servidor web LAMP.
+1.-Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.
 
-1. Obtener el código fuente
+2.-Instalación del software del Proyecto ALBA.
 
-2. Crear los archivos de configuración
 
-3. Cargar una base de datos inicial 
+##Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.
+
+**Básicamente**, instalaremos sobre la popular arquitectura [LAMP](http://es.wikipedia.org/wiki/LAMP),  un servicio de páginas web. Para ello debemos descargar e instalar, en la computadora que alojará la aplicación web ALBA, los paquetes [Apache](http://es.wikipedia.org/wiki/Servidor_HTTP_Apache), [MySQL](http://es.wikipedia.org/wiki/MySQL) y [PHP](http://es.wikipedia.org/wiki/PHP) necesarios en el servidor web LAMP.
 
 **Instalación de Apache**
 
@@ -64,9 +65,9 @@ Como hicimos anteriormente una vez instalado MySQL debemos iniciar el servicio c
 
     $ service mysqld start
 
-Una vez reiniciado el servicio debemos configurar la contraseña de usuario Root, ya que esta viene en blanco y si la dejamos así, cualquier persona puede ingresar a su base de datos. Para ello procederemos de la siguiente forma.
+Una vez reiniciado el servicio debemos configurar la contraseña de usuario _root_, ya que esta viene en blanco y si la dejamos así, cualquier persona puede ingresar a su base de datos. Para ello procederemos de la siguiente forma.
 
-En la consola escribiremos: mysql y una vez dentro del sistema introduciremos la contraseña con el siguiente comando:
+En la consola escribiremos: _mysql_ y una vez dentro del sistema introduciremos la contraseña con el siguiente comando:
 
     $ mysql
 
@@ -99,26 +100,38 @@ La carpeta raíz donde podremos alojar nuestro Proyecto ALBA, blog etc... estar�
 
     $ cd /var/www/html
 
->>
+> Suponiendo que la instalación se realizará en /var/www/html, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando _sudo_ para obtener los permisos suficientes o hacer todo directamente con el usuario _root_ aunque ésto último no es lo recomendable. 
 
-Suponiendo que la instalación se realizará en /var/www/html, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
+##Instalación del software del Proyecto ALBA.
+
+El proceso de la instalación de ALBA  consta de 3 pasos:
+
+1. Obtener el código fuente
+
+2. Crear los archivos de configuración
+
+3. Cargar una base de datos inicial 
 
 
-**Descargar el código fuente** Desde el repositorio de _GitHub_
+El punto de partida es obtener la última versión del software desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en una computadora en la que previamente hemos dispuesto una plataforma de funcionamiento de aplicaciones web.
+
+
+**Descargar el código fuente** desde el repositorio de _GitHub_
 _(si tiene pensado participar del desarrollo)_
 
 La siguiente tarea a realizar es obtener el código fuente desde el repositorio de _GitHub_, estando parados en el directorio /var/www debemos escribir:
 
      ftoledo@ntbkragnarok:/var/www$ sudo git clone git://github.com/proyectoalba/alba.git alba
 
-**Desde el paquete comprimido en GitHub **
+
+**Descargar el código fuente** desde el paquete comprimido en _GitHub_
 _(si solo desea ejecutar la aplicación)_
 
 Descargar desde el siguiente enlace y descomprimir:
 
 [ https://github.com/proyectoalba/alba/zipball/master]( https://github.com/proyectoalba/alba/zipball/master)
 
-Si ingresamos al directorio alba, tenemos que visualizar un listado similar al siguiente:
+Independientemente del método escogido para la de descarga del software, si ingresamos al directorio alba,  visualizaremos un listado similar al siguiente:
 
      ftoledo@ntbkragnarok:/var/www/html$ cd alba
      ftoledo@ntbkragnarok:/var/www/html/alba$ ls -l
