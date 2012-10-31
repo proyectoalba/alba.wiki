@@ -37,27 +37,18 @@
             operativo)
 
 
-### Instalación
-
-
-La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.Puede encontrar un [videotutorial de instalación (YouTube) haciendo clic aquí](http://www.youtube.com/watch?v=sORPfhv382M&feature=g-upl)
-
-
-
 > Si ud. ya tiene instalada la aplicacion, por favor revise la sección de este Manual relativa a la [[Actualización del programa]]
 
+En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) en [Ubuntu](http://es.wikipedia.org/wiki/ubuntu) [Debian](http://es.wikipedia.org/wiki/debian). El proceso consta de dos etapas:
 
-En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) . El punto de partida es obtener la última versión del software desde el repositorio del Proyecto Alba en [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en su computadora.
+1.-Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.
 
-**Básicamente**, instalaremos sobre la popular arquitectura [LAMP](http://es.wikipedia.org/wiki/LAMP),  un servicio de páginas web. El proceso de la instalación desde cero consta de 4 pasos:
+2.-Instalación del software del Proyecto ALBA.
 
-0. Instalar los paquetes [Apache](http://es.wikipedia.org/wiki/Servidor_HTTP_Apache), [MySQL](http://es.wikipedia.org/wiki/MySQL) y [PHP](http://es.wikipedia.org/wiki/PHP) necesarios en el servidor web LAMP.
 
-1. Obtener el código fuente
+##Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.
 
-2. Crear los archivos de configuración
-
-3. Cargar una base de datos inicial 
+**Básicamente**, instalaremos sobre la popular arquitectura [LAMP](http://es.wikipedia.org/wiki/LAMP),  un servicio de páginas web. Para ello debemos descargar e instalar, en la computadora que alojará la aplicación web ALBA, los paquetes [Apache](http://es.wikipedia.org/wiki/Servidor_HTTP_Apache), [MySQL](http://es.wikipedia.org/wiki/MySQL) y [PHP](http://es.wikipedia.org/wiki/PHP) necesarios en el servidor web LAMP.
 
 **Paquetes necesarios**
 
@@ -69,22 +60,38 @@ Se deben instalar los siguientes paquetes para poder ejecutar la aplicación en 
 
 Suponiendo que la instalación se realizará en /var/www, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
 
+##Instalación del software del Proyecto ALBA.
 
-**Descargar el código fuente** Desde el repositorio de _GitHub_
+La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.Puede encontrar un [videotutorial de instalación (YouTube) haciendo clic aquí](http://www.youtube.com/watch?v=sORPfhv382M&feature=g-upl)
+
+El proceso de la instalación de ALBA  consta de 3 pasos:
+
+1. Obtener el código fuente
+
+2. Crear los archivos de configuración
+
+3. Cargar una base de datos inicial 
+
+
+El punto de partida es obtener la última versión del software desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en una computadora en la que previamente hemos dispuesto una plataforma de funcionamiento de aplicaciones web.
+
+
+**Descargar el código fuente** desde el repositorio de _GitHub_
 _(si tiene pensado participar del desarrollo)_
 
 La siguiente tarea a realizar es obtener el código fuente desde el repositorio de _GitHub_, estando parados en el directorio /var/www debemos escribir:
 
      ftoledo@ntbkragnarok:/var/www$ sudo git clone git://github.com/proyectoalba/alba.git alba
 
-**Desde el paquete comprimido en GitHub **
+
+**Descargar el código fuente** desde el paquete comprimido en _GitHub_
 _(si solo desea ejecutar la aplicación)_
 
 Descargar desde el siguiente enlace y descomprimir:
 
 [ https://github.com/proyectoalba/alba/zipball/master]( https://github.com/proyectoalba/alba/zipball/master)
 
-Si ingresamos al directorio alba, tenemos que visualizar un listado similar al siguiente:
+Independientemente del método escogido para la de descarga del software, si ingresamos al directorio alba,  visualizaremos un listado similar al siguiente:
 
      ftoledo@ntbkragnarok:/var/www$ cd alba
      ftoledo@ntbkragnarok:/var/www/alba$ sudo ls -l
