@@ -100,7 +100,6 @@ La carpeta raíz donde podremos alojar nuestro Proyecto ALBA, blog etc... estar�
 
     $ cd /var/www/html
 
-> Suponiendo que la instalación se realizará en /var/www/html, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando _sudo_ para obtener los permisos suficientes o hacer todo directamente con el usuario _root_ aunque ésto último no es lo recomendable. 
 
 ##Instalación del software del Proyecto ALBA.
 
