@@ -27,6 +27,8 @@
 
    6- Barra de botones inferiores. (Pueden variar según el módulo mostrado).
 
+> Si se desea, se puede [[personalizar fácilmente varios elementos de diseño|Personaliza el aspecto de Alba]] que componen la aplicación web (cabecera, icono de página, juego de iconos...)
+
 
 ## Los elementos más importantes de las pantallas.
 
