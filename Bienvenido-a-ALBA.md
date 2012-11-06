@@ -75,14 +75,14 @@
 
    Antes de comenzar es importante acordar sobre las definiciones
    de algunos de los conceptos que se utilizan a lo largo del
-   manual, y que pueden consultarse en el capítulo tres.
+   manual, y que pueden consultarse en [[esta sección del manual|Diccionario de conceptos]].
 
    Además de este manual el propio sistema posee esta ayuda
    disponible también desde el menú para facilitar su uso.
 
    El manual cuenta con varios apartados que resumen y simplifican
    la información completa, para facilitar su lectura o consultas
-   específicas. Es posibl,e antes de completar la revisión de este
+   específicas. Es posible antes de completar la revisión de este
    documento, avanzar desde el capítulo cuarto. A partir del
    cinco, cada uno de los capítulos representa una sección del
    menú de la aplicación.
