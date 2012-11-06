@@ -82,9 +82,8 @@
    El manual cuenta con varios apartados que resumen y simplifican
    la información completa, para facilitar su lectura o consultas
    específicas. Es posible antes de completar la revisión de este
-   documento, avanzar desde el capítulo cuarto. A partir del
-   cinco, cada uno de los capítulos representa una sección del
-   menú de la aplicación.
+   documento, avanzar desde la sección [[Usando ALBA por primera vez]]. A partir de la
+   sección [[Administración]], cada uno de los capítulos representa una sección del menú de la aplicación.
 
    ALBA, está desarrollado para contemplar la posibilidad de la
    gestión de varios establecimientos de una misma empresa (en el
