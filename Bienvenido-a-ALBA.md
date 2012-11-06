@@ -37,10 +37,9 @@
    establecimiento.
 
    ALBA es un Sistema Informático Abierto de Gestión Unificada
-   para Unidades Educacionales que ofrece aplicaciones de Software
-   Libre para el trabajo cotidiano. Por su tipo de licenciamiento,
-   bajo la GNU/GPL, el sistema permite una reutilización y
-   actualización constante, como así también el aprovechamiento de
+   para Unidades Educacionales que ofrece aplicaciones de [Software
+   Libre](http://es.wikipedia.org/wiki/Software_libre para el trabajo cotidiano. Por su tipo de  
+   licenciamiento, bajo la [GNU/GPL](http://es.wikipedia.org/wiki/GNU/GPL), el sistema permite una   reutilización y actualización constante, como así también el aprovechamiento de
    módulos ya realizados por otros emprendedores (siempre que sean
    compatibles con esta licencia).
 
