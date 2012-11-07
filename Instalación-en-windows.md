@@ -105,8 +105,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
 
    Recuerde reportar los problemas encontrados durante la
    instalación de ALBA a:
-   http://alba.pressenter.com.ar/cgi-bin/trac.cgi/wiki/ReporteDeEr
-   rores
+   http://alba.pressenter.com.ar/cgi-bin/trac.cgi/wiki/ReporteDeErrores
 
    1) Cree un directorio en la raíz web, en el cual se instalará
    el sistema. En este caso, sugerimos crear el directorio con
@@ -167,7 +166,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    Recuerde que al ingresar al sistema por primera vez estará
    habilitada únicamente la cuenta de administrador --> Usuario:
    admin y Clave: admin. A partir de allí podrá cambiar la clave y
-   crear los nuevos usuarios (ver Capítulo 5 apartado
+   crear los nuevos usuarios (ver sección [[Administración]],  apartado
    "Seguridad").
 
    Una pantalla de bienvenida le indicará información sobre ALBA,
@@ -201,3 +200,4 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    Recuerde que aunque no se encuentre trabajando dentro del
    sistema, el navegador puede permanecer abierto y que, por el
    contrario, al cerrar el navegador ALBA se cerrará también.
+
