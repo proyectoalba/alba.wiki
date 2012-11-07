@@ -107,7 +107,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
 
 https://github.com/proyectoalba/alba/issues/new
 
-> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
+> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores que a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
 
    1) Cree un directorio en la raíz web, en el cual se instalará
    el sistema. En este caso, sugerimos crear el directorio con
