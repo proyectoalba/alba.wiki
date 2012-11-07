@@ -105,7 +105,7 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
 
    Recuerde reportar los problemas encontrados durante la
    instalación de ALBA a:
-   http://alba.pressenter.com.ar/cgi-bin/trac.cgi/wiki/ReporteDeErrores
+   https://github.com/proyectoalba/alba/issues/new
 
    1) Cree un directorio en la raíz web, en el cual se instalará
    el sistema. En este caso, sugerimos crear el directorio con
