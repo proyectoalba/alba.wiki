@@ -103,9 +103,11 @@ Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación hac
    Una vez instalado el XAMPP, tendrá todo el software necesario
    para poder comenzar la instalación de ALBA.
 
-   Recuerde reportar los problemas encontrados durante la
-   instalación de ALBA a:
-   https://github.com/proyectoalba/alba/issues/new
+   En el hipotético caso de que encontrará algún problema durante el proceso,la comunidad del Proyecto Alba en     general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrando accediendo a :
+
+https://github.com/proyectoalba/alba/issues/new
+
+> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
 
    1) Cree un directorio en la raíz web, en el cual se instalará
    el sistema. En este caso, sugerimos crear el directorio con
