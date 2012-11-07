@@ -2,13 +2,11 @@
 
 Puede encontrar acá una lista de errores conocidos que se están tratando de corregir. Por favor, revise
 si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general
-y sus desarrolladores en particular agradecerán que se tome la molestia de informar del encontrando accediendo a :
+y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrando accediendo a :
 
 https://github.com/proyectoalba/alba/issues/new
 
-> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones Github, creado por los _padres_
-de Linux. Animamos a los usuarios y desarrollodores que contribuyan al crecimiento del Proyecto Alba participando
-desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
+> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
 
 ## 1) Parse error: syntax error, unexpected ',', expecting ##
 
