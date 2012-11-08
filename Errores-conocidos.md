@@ -2,7 +2,7 @@
 
 Puede encontrar acá una lista de errores conocidos que se están tratando de corregir. Por favor, revise
 si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general
-y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrando accediendo a :
+y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
 
 https://github.com/proyectoalba/alba/issues/new
 
