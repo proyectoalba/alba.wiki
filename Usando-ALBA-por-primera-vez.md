@@ -206,4 +206,4 @@
 
    La jerarquía y accesos posibles de los Usuarios al sistema,
    está dada según los Roles que le sean asignados, y los Permisos
-   con los que cuente. (Ver el tercer apartado,_Seguridad_, en la sección de [[Administración]] del Manual).
+   con los que cuente. (Ver el tercer apartado, _Seguridad_  , en la sección de [[Administración]] del Manual).
