@@ -94,7 +94,7 @@
 
 
 
-## 4.3. Sugerencia para la carga inicial
+## Sugerencia para la carga inicial
 
    Una vez instalado [[alba.jpg|width=50px]] será necesario seguir un orden lógico
    para la carga inicial de los datos:
@@ -201,7 +201,7 @@
 
    Otra de las configuraciones iniciales importantes pueden ser
    previas a la carga de la información sugerida, es la carga de
-   los Usuarios que utilizarón el sistema. Ingresando desde el
+   los Usuarios que utilizarán el sistema. Ingresando desde el
    menú desplegable Administración --> Seguridad --> Usuarios.
 
    La jerarquía y accesos posibles de los Usuarios al sistema,
