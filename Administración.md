@@ -1,4 +1,3 @@
-
    La sección Administración del menú desplegable, ofrece las
    primeras herramientas para configurar [[alba.jpg|width=50px]] a la medida de las
    necesidades de su institución. Como se dijo, muchos de los
@@ -220,7 +219,7 @@
 ### Usuario.
 
    Esta herramienta permite administrar los usuarios del sistema
-   ALBA. Una vez ingresado al sistema como usuario admin (que es
+   ALBA. Una vez ingresado al sistema como usuario _admin_ (que es
    creado por defecto durante la instalación), es posible crear
    nuevos usuarios que también podrán administrar todos o algunos
    de los módulos de ALBA. El listado de usuarios, posee un filtro
