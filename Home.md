@@ -6,7 +6,7 @@
 
 [[Actualización del programa]]
 
-[[Respaldo Backup y Migración a otro servidor]]
+[[Backup y Migración a otro servidor]]
 
 [[Interfaz de ALBA]]
 
