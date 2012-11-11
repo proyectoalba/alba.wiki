@@ -1,5 +1,5 @@
    La sección Administración del menú desplegable, ofrece las
-   primeras herramientas para configurar [[alba.jpg|width=50px]] a la medida de las
+   primeras herramientas para configurar ALBA a la medida de las
    necesidades de su institución. Como se dijo, muchos de los
    datos se encuentran precargados para posibilitar un uso
    inicial. En esos casos será necesario editar esa información.
