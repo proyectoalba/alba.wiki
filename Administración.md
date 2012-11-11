@@ -8,6 +8,7 @@
 
 ### Definir Organización
 
+   Como ya dijimos en el apartado sobre la [[información precargada|Usando ALBA por primera vez]]
    ALBA provee como ejemplo datos cargados del nombre y la
    descripción de la organización, que deberán ser removidos y
    completados.
