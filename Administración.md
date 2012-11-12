@@ -117,21 +117,21 @@
 
    Integra las configuraciones de:
 
-   1) tipos de docente: permite establecer los diferentes
+   1) _tipos de docente_ : permite establecer los diferentes
    categorías de docentes según el cargo, proporcionando una breve
    descripción. Posibilita acciones de edición.
 
-   Figura 6. Tipos de docente.
+   Figura 14. Tipos de docente.
 
    [[/img/figura14.png]]
 
-   2) motivos de baja: se establecen las posibles motivaciones de
+   2) _motivos de baja_ : se establecen las posibles motivaciones de
    las bajas de docentes, por ejemplo: renuncia, retiro, ascenso
    etc. En este listado se ingresa el nombre del tipo de baja del
    cargo y una breve descripción explicativa. Se permiten acciones
    de edición.
 
-   Figura 7. Motivos de baja.
+   Figura 15. Motivos de baja.
 
    [[/img/figura15.png]]
      
@@ -140,42 +140,42 @@
 
    Integra las configuraciones de:
 
-   1) Ciclos Lectivos: permite ingresar un nuevo ciclo lectivo
+   1) _Ciclos Lectivos_ : permite ingresar un nuevo ciclo lectivo
    indicando nombre, fecha de inicio y fin. Uno de los ciclos
    lectivos deberá ser señalizado como el actual y actuará como
    predeterminado en las futuras cargas de datos.
 
-   Figura 8. Ciclos lectivos.
+   Figura 16. Ciclos lectivos.
 
    [[/img/figura16.png]]
 
-   2) Períodos: los períodos organizan el ciclo lectivo en partes
+   2) _Períodos_ : los períodos organizan el ciclo lectivo en partes
    (como bimestres, trimestres, etc.) Es necesario indicar los
    períodos para la incorporación de calificaciones futuras de los
    alumnos y otras visualizaciones de la información.
 
-   Figura 9. Períodos.
+   Figura 17. Períodos.
 
    [[/img/figura17.png]]
 
-   3) turnos: permite definir los turnos del establecimiento. En
+   3) _turnos_ : permite definir los turnos del establecimiento. En
    la carga se solicita el nombre (descripción) del turno y el
    horario de inicio y fin. Contempla el uso de acciones de
    edición.
 
-   4) tipos de intervalo de horario escolar: definir este tipo de
+   4) _tipos de intervalo de horario escolar_ : definir este tipo de
    elemento, permite la construcción futura de los horarios de los
    docentes y las divisiones. Recuerde que se trata de "tipos" de
    intervalos y que la duración y ubicación de éstos se realizan
    en la sección del menú desplegable "Calendarios y Horarios -->
-   Horario Escolar --> Definir horario de clases. Permite acciones
+   Horario Escolar --> Definir horario de clases". Permite acciones
    de edición.
 
    Figura 18. Tipos de intervalo de horario escolar.
 
    [[/img/figura18.png]]
 
-   5) feriados del año: define los feriados celebrados duranten el
+   5) _feriados del año_ : define los feriados celebrados duranten el
    ciclo lectivo. Como existen feriados inamovibles y otros
    trasladables (así como días no laborables), la carga de los
    feriados del año permite diferenciar los que son: anuales (de
@@ -188,7 +188,12 @@
    oficial del país (Argentina) desde el botón: "Listado oficial".
    Permite acciones de edición.
 
-   6) calendario de vacunas: muestra el listado de vacunas
+   Figura 18bis. Listado de feriados y días no laborables.
+
+   [[/img/figura18bis.png]]
+   
+
+   6) _calendario de vacunas_ : muestra el listado de vacunas
    oficiales informadas por el Ministerio de Salud (Rep.
    Argentina), indicando nombre, descripción, período/edad en que
    se recibe y observaciones. Se tratan de datos precargados que
@@ -204,7 +209,7 @@
 
    Integra las configuraciones de:
 
-   1) tipos de locaciones: define los diferentes tipos de
+   1) _tipos de locaciones_ : define los diferentes tipos de
    locaciones dentro de un mismo establecimiento. Existen datos
    precargados que diferencian el tipo Sede y Anexo para facilitar
    la carga, pero pueden existir más tipos según el
@@ -214,7 +219,7 @@
 
    [[/img/figura20.png]]
 
-   2) tipos de espacios: define los espacios que pueden
+   2) _tipos de espacios_ : define los espacios que pueden
    gestionarse en cada locación según criterios de funcionalidad.
    ALBA provee los datos del Ejemplo para facilitar la carga
    inicial, pero la herramienta admite acciones de edición.
@@ -246,7 +251,7 @@
    candado- a la herramienta que gestionará los accesos a las
    diferentes partes del ALBA.
 
-   Por ejemplo, así como el admin tiene acceso a todos los
+   Por ejemplo, así como el usuario _admin_ tiene acceso a todos los
    módulos, un usuario "X" puede tener acceso únicamente al legajo
    de los alumnos o a las asistencias. Para ello, existe una
    pantalla que lista todos los posibles permisos y que ofrece la
@@ -258,7 +263,8 @@
    símbolo > indica el pase de un único módulo, y el >> de todos
    los disponibles.
 
-   Figura 22. Tipos de espacios.
+
+   Figura 22. Permisos por usuario.
 
    [[/img/figura22.png]]
 
@@ -274,7 +280,7 @@
 ### Rol.
 
    A través de esta herramienta es posible dar de alta diferentes
-   perfiles para utilizar ALBA. Los role, se utilizan para asociar
+   perfiles para utilizar ALBA. Los roles, se utilizan para asociar
    un grupo de diferentes permisos que proveen accesos definidos
    según las gestiones que realice la persona en el sistema ALBA.
    El listado de roles posibles permite acciones de edición, y su
@@ -283,20 +289,6 @@
    (seleccionando permisos que tendrá el rol de una lista de
    posibles).
 
-   Figura 23. Tipos de espacios.
+   Figura 23. Permisos por rol.
 
    [[/img/figura23.png]]
-    
-
-### Permiso.
-
-   A través de esta herramienta se administran los permisos de
-   seguridad para cada módulo que contiene ALBA. Usualmente, no es
-   utilizado por el destinatario final de esta herramienta.
-    
-### Módulo.
-
-   Desde aquí, se administran los módulos y las credenciales que
-   contiene ALBA. Usualmente, no es utilizado por el destinatario
-   final de esta herramienta.
-   
