@@ -9,7 +9,7 @@
 ### Definir Organización
 
    Como ya dijimos en el apartado sobre la [[información precargada|Usando ALBA por primera vez]]
-   ALBA provee como ejemplo datos cargados del nombre y la
+   , ALBA provee como ejemplo datos cargados del nombre y la
    descripción de la organización, que deberán ser removidos y
    completados.
     
@@ -21,7 +21,7 @@
 
    > Importante: recuerde que ALBA posibilita la gestión de varios
    establecimientos de una misma organización. (Puede revisar las
-   definiciones de ambos conceptos en [esta otra sección del manual](https://github.com/proyectoalba/alba/wiki/Diccionario-de-conceptos), ante cualquier
+   definiciones de estos y otros conceptos en [[esta otra sección del manual|Diccionario-de-conceptos]], ante cualquier
    duda).
    
 
