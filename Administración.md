@@ -40,17 +40,17 @@
 
    Integra las configuraciones de:
 
-   1) tipos de posibles bajas de alumnos: que establecen las
+   1) _tipos de posibles bajas de alumnos_ : que establecen las
    posibles motivaciones de las bajas de alumnos, por ejemplo:
    pase, enfermedad etc. En este listado se ingresa el nombre del
    tipo de baja y una breve descripción explicativa. Se permiten
    acciones de edición.
 
-   Figura 5-1. Listados de conceptos de baja.
+   Figura 9. Listados de conceptos de baja.
 
    [[/img/figura9.png]]
 
-   2) tipos de asistencia que utilice el establecimiento: donde se
+   2) _tipos de asistencia que utilice el establecimiento_ : donde se
    definen asistencia e inasistencia, un nombre corto usual y un
    valor. Este último, permite contabilizar las inasistencias que
    no son completas (el caso de media falta que se indicará como
@@ -61,21 +61,32 @@
    defecto (se sugiere sea el de asistencia). Se permiten acciones
    de edición.
 
-   Figura 5-2. Listados de tipo de Asistencia.
+   Figura 10. Listados de tipo de Asistencia.
 
    [[/img/figura10.png]]
 
-   3) escala de notas: permite definir, según el establecimiento,
+   3) _escala de notas_ : permite definir, según el establecimiento,
    valores para la evaluación (ya sea numérica o conceptual) y si
    éstos corresponden a la categoría de "aprobado" o no de las
    actividades/materias. El "orden" indicará la sucesión en que se
    visualizarán. Tiene habilitadas las acciones de edición.
 
-   Figura 5-3. Escala de notas.
+   Figura 11. Escala de notas.
 
    [[/img/figura11.png]]
 
-   4) tipos de entrada al legajo pedagógico: clasifica la
+   4) _tipos de estados de alumnos_ : permite definir, según el establecimiento,
+   estados de los alumnos. Por ejemplo, podemos definir "egresado",
+   "ex-alumno","libre" o "regular". Adicionalmente podríamos definir
+   otros estados como "matriculado" o "pre-matriculado", ya que tiene
+   habilitadas las acciones de edición.
+
+   Figura 11bis. Estados de los alumnos.
+
+   [[/img/figura11bis.png]]
+
+
+   5) _tipos de entrada al legajo pedagógico_ : clasifica la
    información textual que se ingresará en los legajos pedagógicos
    de los alumnos. Por ejemplo, puede crearse la categoría de
    "Seguimiento Docente" (ingresos de textos al legajo referidos
@@ -86,18 +97,18 @@
    jardín de infantes puede incluirse la categoría "Entrevista
    inicial con los padres".) Permite acciones de edición.
 
-   Figura 5-4. Tipos de entrada al legajo pedagógica.
+   Figura 12. Tipos de entrada al legajo pedagógico.
 
    [[/img/figura12.png]]
 
-   5) categorías del boletín de concepto: complementa la "escala
+   6) _categorías del boletín de concepto_ : complementa la "escala
    de notas" (punto 3), ofreciendo definir otros ítems que
    integrarán el boletín a nivel conceptual. Los elementos, pueden
    incluirse más allá de la forma de evaluarlos (con nota, con
    comentarios textuales, etc). La carga solicita el nombre del
    ítem, y una breve descripción. Permite acciones de edición.
 
-   Figura 5-5. Categorías del boletín de concepto.
+   Figura 13. Categorías del boletín de concepto.
 
    [[/img/figura13.png]]
      
