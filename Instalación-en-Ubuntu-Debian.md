@@ -190,7 +190,7 @@ Si todo terminó correctamente, debemos poder ejecutar el comando ''symfony'' qu
 
 Ahora, generamos una nueva base de datos en el mysql que llamaremos _albadev_ y le damos permisos al usuario alba para localhost con la clave _miclave_:
 
-> En nuestro ejemplo, el usuario root administrador del mysql no posee clave, en caso contrario debe usar el parámetro_ -p_ para que pregunte por el mismo.
+> En nuestro ejemplo, el usuario root administrador del mysql no posee clave, en caso contrario debe usar el parámetro _-p_ para que pregunte por el mismo.
 
 Ahora, 
 
