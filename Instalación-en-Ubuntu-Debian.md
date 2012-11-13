@@ -685,7 +685,7 @@ Una vez que terminamos con todas las configuraciones, lanzamos la tarea para car
 
 Puede ser que la cantidad de memoria utilizada por Symfony en esta etapa sea mayor que el límite puesto para php en la configuración por defecto. Si aparecen mensajes de error relacionados con esto, debemos aumentar el valor de la directiva PHP de límite de memoria,  _memory_limit_ a 256 Mb.
 
-Editar el archivo _/etc/php5/apache/php.ini_ y dejar la directiva así:
+Editar el archivo _/etc/php5/apache2/php.ini_ y dejar la directiva así:
 
     memory_limit = 256M
 
