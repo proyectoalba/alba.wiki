@@ -20,3 +20,12 @@ Si se desea modificar el juego de iconos de la aplicación, bastará con sustitu
 
     /alba/web/images/small
 
+## Modificar el texto que aparece en la barra del navegador
+
+Dicho texto será usado también al abrir el Proyecto ALBA en una pestaña nueva, o en el caso de guardar como _Favoritos_ . Si se desea modificarlo se debe editar el archivo _apps/principal/config/view.yml_ y cambiar el texto en donde dice _title_ .
+
+Después hay que limpiar la cache de symfony desde la línea de comandos, 
+
+    jordi@jorbian:/var/www/alba$ ./symfony clear-cache
+
+
