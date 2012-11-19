@@ -4,7 +4,7 @@ El Proyecto Alba  se desarrolla en el seno del sistema de control de versiones d
 
 <table>
     <tr>
-        <td>"Aportando nuestro granito de arena en el arenero del que todos nos beneficiamos"</td>
+        <td>"Aportando nuestro granito de arena al arenero del que todos nos beneficiamos"</td>
     </tr>
 </table>
 
