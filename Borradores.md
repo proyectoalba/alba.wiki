@@ -6,7 +6,7 @@
 
 [[EJN]]
 
-[[Boletines]]
+[[Cálculo de Boletines]]
 
 ---
 
