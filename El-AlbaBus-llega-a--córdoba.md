@@ -1,0 +1,17 @@
+**¿qué es el Proyecto Alba?**
+
+El Proyecto Alba, es un proyecto de desarrollo de Software para la realización de un “Sistema Informático Abierto de Gestión Unificada para Unidades Educacionales”, que brinda una herramienta realizada en software libre, para el trabajo cotidiano en estas unidades. Por su tipo de licenciamiento bajo la GNU/GPL, el sistema permitirá una reutilización y actualización constante, como así también la posibilidad de aprovechamiento de módulos ya realizados por otros emprendedores (siempre que sean compatibles con esta licencia).
+
+Pensado para nuestras propias instituciones educativas a partir de información relevada mediante entrevistas a responsables del sector, el software propuesto contempla un conjunto de módulos que pueden clasificarse en:
+
+- Gestión de las Unidades Educacionales (establecimientos, ciclos, calendarios, etc.) - Gestión de Alumnos (Legajos, seguimientos, consultas, etc.) - Gestión de Docentes (Legajos, horarios, etc.)
+
+Este proyecto fue presentado en la convocatoria 2005 de los Proyectos Federales de Innovación Productiva por Open Computación S.A. y fue seleccionado (y confirmado en diciembre de 2005, por medio del Anexo I de la resolucion SCTIP 1888) como uno de los Proyectos aprobados con financiamiento total. (más información disponible en http://www.proyectoalba.com.ar )
+
+**¿qué es el AlbaBus?**
+
+El Proyecto Alba inicia una nueva etapa, con el lanzamiento de su versión 1.2, reédición on-line de la documentación del software, aportación de videotutoriales y otros materiales didácticos que facilitarán la consolidación a futuro del software libre de argentino Alba como el preferido en cuanto a la herramienta elegida en las escuelas en las que se educan nuestros hijos e hijas. El AlbaBus nace como iniciativa de difusión de este apasionante proyecto, con el objetivo de contribuir al impulso del Proyecta Alba en nuestras escuelas, a lo largo y ancho de la geografía argentina.
+
+**Encuentro del AlbaBus con la comunidad educativa sacantina**
+
+En la primera quincena de Octubre, el AlbaBus fue contactado por la Cooperadora Educativa Ituizangó, de la localidad cordobesa de Sacanta. Colaboradores del Proyecto Alba se reunieron en la capital de provincia con miembros de la comunidad educativa sacantina. Ésta explicó que había tenido conocimiento del Proyecto Alba via el Ministerio de Educación,expresó su necesidad y voluntad de introducir el Proyecto Alba en sus escuelas para uso y beneficio de la comunidad educativa de la localidad. En un ambiente cooperativo que caracterizó el encuentro desde el primer momento, se generaron la dinámicas facilitadoras del impulso de http://escuelaituzaingo.edu.ar. Ambas partes reunidas expresaron su predisposición y compromiso con el proyecto, para que en el próximo curso lectivo (2013) el software pueda estar dando servicio a las Escuelas de la Cooperadora Ituzaingó primaria y secundaria de Sacanta, así como a varias escuelitas rurales asociadas. El software libre Alba estaba ya corriendo en pruebas a los pocos días del encuentro, de forma local en servidores web de la cooperadora que ofrece el servicio de Internet a la comunidad Internauta sacantina. Actualmente se está trabajando de forma concertada para que cuanto antes poder dar servicio de la aplicación web a creciente número de miembros de la comunidad educativa sacantina, así como capacitación presencial para una treintena de docentes, personal administrativo y otros futuros usuarios beneficiarios del software libre de gestión educativa. 
