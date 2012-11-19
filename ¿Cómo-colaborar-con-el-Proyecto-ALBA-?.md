@@ -20,7 +20,7 @@ Si querés unirte,
 
 1.- ingresá a nuestra lista de desarrollo:
 
-     https://lists.ourproject.org/mailman/listinfo/alba-desarrollo
+  https://lists.ourproject.org/mailman/listinfo/alba-desarrollo
 
 2.- si no la creaste ya, crea tu propia cuenta en [Github](https://github.com/login) para
 
