@@ -32,9 +32,7 @@
 
 ***
 
-[[Errores conocidos]]
-
-[[Reporte de errores]]
+[[Ah!... Error! ¿Qué hacer?]]
 
 [[Listas de correo]]
 ***
