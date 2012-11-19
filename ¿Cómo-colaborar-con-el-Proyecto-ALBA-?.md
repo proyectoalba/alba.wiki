@@ -1,8 +1,15 @@
 El Proyecto Alba  se desarrolla en el seno del sistema de control de versiones de código abierto [Github](https://github.com), creado por los _padres_ de Linux. Animamos a los usuarios y desarrolladores a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente. El cuidado/mantenimiento/mejora del código de ALBA es una responsabilidad compartida por todos y todas!
 
-  Participando activamente no sólo en lista de correo-e de la comunidad ALBA, sino también desde Github, nuestro sitio de desarrollo. _"Aportando nuestro granito de arena en el arenero del que todos nos beneficiamos"_
+  Participando activamente no sólo en lista de correo-e de la comunidad ALBA, sino también desde Github, nuestro sitio de desarrollo. 
 
-https://github.com/proyectoalba/alba
+<table>
+    <tr>
+        <td>"Aportando nuestro granito de arena en el arenero del que todos nos beneficiamos"
+
+https://github.com/proyectoalba/alba</td>
+    </tr>
+</table>
+
 
 
 
