@@ -24,7 +24,7 @@ Si querés unirte,
 
 2.- si no la creaste ya, crea tu propia cuenta en [Github](https://github.com/login) para
 
-- contribuir al código fuente de ALBA, 
+- [contribuir al código fuente de ALBA](https://help.github.com/articles/fork-a-repo), 
 
 - contribuir al proyecto [[mediante el test y reporte de errores para que podamos desde la comunidad detectarlos y resolverlos cuanto antes|Ah!... error! : ¿qué hacer?]] !
 
