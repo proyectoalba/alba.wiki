@@ -1,8 +1,8 @@
-El Proyecto Alba  se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrolladores a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente. El cuidado/mantenimiento/mejora del código de ALBA es una responsabilidad compartida por todos y todas!
+El Proyecto Alba  se desarrolla en el seno del sistema de control de versiones de código abierto [Github](https://github.com), creado por los _padres_ de Linux. Animamos a los usuarios y desarrolladores a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente. El cuidado/mantenimiento/mejora del código de ALBA es una responsabilidad compartida por todos y todas!
 
-  Participando activamente no sólo de la comunidad ALBA, sino también de Github, nuestro sitio de desarrollo. _"Aportando nuestro granito de arena en el arenero del que todos nos beneficiamos"_
+  Participando activamente no sólo en lista de correo-e de la comunidad ALBA, sino también desde Github, nuestro sitio de desarrollo. _"Aportando nuestro granito de arena en el arenero del que todos nos beneficiamos"_
 
-https://github.com/proyectoalba/alba/issues
+https://github.com/proyectoalba/alba
 
 
 
@@ -22,8 +22,13 @@ Si querés unirte,
 
      https://lists.ourproject.org/mailman/listinfo/alba-desarrollo
 
-2.- si no la creaste ya, crea tu propia cuenta en [Github](https://github.com) para poder realizar tus contribuciones,
+2.- si no la creaste ya, crea tu propia cuenta en [Github](https://github.com/login) para poder realizar tus contribuciones,
 
-    - al código fuente de ALBA, 
+- al código fuente de ALBA, 
+
+- a la documentación en formato wiki del Proyecto ALBA, [[desde acá|Home]]
+
+>Haz click en editar la página del manual que quieras mejorar/corregir/ampliar, previsualiza los cambios realizados en el texto  ( [estamos usando el formato Markdown](http://es.wikipedia.org/wiki/markdown) ) de la página, añade algún comentario para que el resto de la comunidad lo entienda mejor  (al pie de la edición realizada)...y listos!
+> _Gracias por tu granito de arena en el arenero del que todos nos beneficiamos !_
 
 
