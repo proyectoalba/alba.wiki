@@ -2,5 +2,6 @@
 
 
 ---
-[[Practicando con Tablas en la wiki]]
+
+[[Borrador de páginas del wikiManual de ALBA]]
 
