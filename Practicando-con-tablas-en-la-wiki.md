@@ -4,3 +4,6 @@
         <td>Foo12</td>
     </tr>
 </table>
+
+
+fuente : http://daringfireball.net/projects/markdown/syntax
