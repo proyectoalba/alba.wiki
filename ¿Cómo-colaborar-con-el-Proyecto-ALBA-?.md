@@ -26,9 +26,9 @@ Si querés unirte,
 
 - contribuir al código fuente de ALBA, 
 
-- contribuir a la documentación en formato wiki del Proyecto ALBA, [[desde acá|Home]]
+- contribuir al proyecto [[mediante el test y reporte de errores para que podamos desde la comunidad detectarlos y resolverlos cuanto antes|Ah!... error! : ¿qué hacer?]] !
 
-- contribuir al proyecto mediante el test y reporte de errores para que podamos detectarlos y resolverlos cuanto antes !
+- contribuir a la documentación en formato wiki del Proyecto ALBA, [[desde acá|Home]]
 
 >Haz click en editar la página del manual que quieras mejorar/corregir/ampliar, previsualiza los cambios realizados en el texto  ( [estamos usando el formato Markdown](http://es.wikipedia.org/wiki/markdown) ) de la página, añade algún comentario para que el resto de la comunidad lo entienda mejor  (al pie de la edición realizada)...y listos!
 > _Gracias por tu granito de arena en el arenero del que todos nos beneficiamos !_
