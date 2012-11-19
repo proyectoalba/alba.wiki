@@ -22,11 +22,13 @@ Si querés unirte,
 
      https://lists.ourproject.org/mailman/listinfo/alba-desarrollo
 
-2.- si no la creaste ya, crea tu propia cuenta en [Github](https://github.com/login) para poder realizar tus contribuciones,
+2.- si no la creaste ya, crea tu propia cuenta en [Github](https://github.com/login) para
 
-- al código fuente de ALBA, 
+- contribuir al código fuente de ALBA, 
 
-- a la documentación en formato wiki del Proyecto ALBA, [[desde acá|Home]]
+- contribuir a la documentación en formato wiki del Proyecto ALBA, [[desde acá|Home]]
+
+- contribuir al proyecto mediante el test y reporte de errores para que podamos detectarlos y resolverlos cuanto antes !
 
 >Haz click en editar la página del manual que quieras mejorar/corregir/ampliar, previsualiza los cambios realizados en el texto  ( [estamos usando el formato Markdown](http://es.wikipedia.org/wiki/markdown) ) de la página, añade algún comentario para que el resto de la comunidad lo entienda mejor  (al pie de la edición realizada)...y listos!
 > _Gracias por tu granito de arena en el arenero del que todos nos beneficiamos !_
