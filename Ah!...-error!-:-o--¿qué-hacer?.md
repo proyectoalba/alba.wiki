@@ -7,10 +7,12 @@ Pongamos nuestra inteligencia colectiva a trabajar para convertir la detección/
 
 El peor error que existe es aquel que sigue latente en el código sin haber sido descubierto por alguno de los miembros de la comunidad del proyecto ALBA, aún no ha podido ser reproducido por algún desarrollador y corregido posteriormente !
 
-_Sí, si... pero ¿Qué hacemos frente a un error?_
+_Sí, si... pero ¿Qué hacemos frente a un error?_  
 
-[[Errores conocidos]]
+*[[Errores conocidos]]
 
-[[Reporte de errores]]
+*[[Reporte de errores]]
 
-[[Corrección errores]]
+*[[Corrección errores]]
+
+**:-)**
