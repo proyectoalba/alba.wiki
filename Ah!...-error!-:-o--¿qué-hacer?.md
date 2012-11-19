@@ -9,10 +9,11 @@ El peor error que existe es aquel que sigue latente en el código sin haber sido
 
 _Sí, si... pero ¿Qué hacemos frente a un error?_  
 
-*[[Errores conocidos]]
+* [[Errores conocidos]]
 
-*[[Reporte de errores]]
+* [[Reporte de errores]]
 
-*[[Corrección errores]]
+* [[Corrección errores]]
+
 
 **:-)**
