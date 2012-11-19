@@ -5,5 +5,5 @@
 
 ---
 
-[[Borrador de páginas del wikiManual de ALBA]]
+[[Borrador de páginas de la wiki Manual de ALBA]]
 
