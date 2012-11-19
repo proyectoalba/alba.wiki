@@ -4,13 +4,11 @@ El Proyecto Alba  se desarrolla en el seno del sistema de control de versiones d
 
 <table>
     <tr>
-        <td>"Aportando nuestro granito de arena en el arenero del que todos nos beneficiamos"
-
-https://github.com/proyectoalba/alba</td>
+        <td>"Aportando nuestro granito de arena en el arenero del que todos nos beneficiamos"</td>
     </tr>
 </table>
 
-
+## https://github.com/proyectoalba/alba
 
 
 ## Unite al equipo!
