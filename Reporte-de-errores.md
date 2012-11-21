@@ -1,5 +1,5 @@
 # Reporte de errores #
-Antes de reportar un error de ALBA, por favor revise la lista de tickes activos para comprobar si ya ha sido reportado.
+Antes de reportar un error de ALBA, por favor revise la lista de [tickes activos](https://github.com/proyectoalba/alba/issues?state=open) para comprobar si ya ha sido reportado.
 Revise también los [Errores conocidos](Errores-conocidos), en los que se estamos trabajando para tratar de que sean corregidos en próximas versiones del software. Por favor, revise si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
 
 https://github.com/proyectoalba/alba/issues
