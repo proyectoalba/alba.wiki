@@ -180,10 +180,16 @@ https://github.com/proyectoalba/alba/issues/new
 
    [[/img/figura2.png]]
 
+   Figura 2b. 4 libertades del software libre
+
+   [[/img/figura2b.png]]
+
+
    En el vértice superior derecho de la pantalla, podrá ver el
    usuario activo (así como el detalle del establecimiento y el
    ciclo lectivo, si es que ya se encuentran ingresados y el
-   sistema se utilizó con anterioridad).
+   sistema se utilizó con anterioridad. Ciclo y establecimiento 
+   se pueden modificar sencillamente haciendo click sobre ellos).
 
    Figura 3. Recuadro superior
 
