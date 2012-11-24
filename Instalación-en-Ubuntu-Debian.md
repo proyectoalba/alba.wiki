@@ -723,7 +723,8 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
 
 [[/img/figura1.png]]
- 
+
+> Nota: Sustituya _localhost_ por su  _nombre_de_dominio_ en internet, en su caso. 
 
 ## Ingreso al sistema
 
