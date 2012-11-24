@@ -735,12 +735,12 @@ Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el in
 
    [[/img/figura1.png]]
 
-   Importante
+   **Importante**
 
    Recuerde que al ingresar al sistema por primera vez estará
    habilitada únicamente la cuenta de administrador --> Usuario:
    admin y Clave: admin. A partir de allí podrá cambiar la clave y
-   crear los nuevos usuarios (ver Capítulo 5 apartado
+   crear los nuevos usuarios (ver sección [[Administración]],  apartado
    "Seguridad").
 
    Una pantalla de bienvenida le indicará información sobre ALBA,
