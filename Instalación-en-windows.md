@@ -156,14 +156,15 @@ https://github.com/proyectoalba/alba/issues/new
 
 ## Ingreso al sistema
 
-   Una vez instalado, el sistema mostrará la siguiente pantalla de
-   ingreso:
+   Por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el ingreso se realiza a través de  [http://localhost/alba/web/principal_dev.php](http://localhost/alba/web/principal_dev.php) :
 
    Figura 1. ingreso al sistema
 
    [[/img/figura1.png]]
 
-   Importante
+> Nota: Sustituya _localhost_ por su  _nombre_de_dominio_ en internet, en su caso.
+
+   **Importante**
 
    Recuerde que al ingresar al sistema por primera vez estará
    habilitada únicamente la cuenta de administrador --> Usuario:
