@@ -65,7 +65,14 @@ El objetivo del día es configurar un entorno de desarrollo y mostrar una págin
 
 Para ello [[seguiremos paso a paso, de forma sencilla, el proceso de instalación de ALBA en nuestro servidor de prueba|Instalación del programa]]
 
+Figura 1. Árbol de directorios y sus contenidos
 
-First of all, check that you already have a working web development environment with a web server (Apache for example), a database engine (MySQL, PostgreSQL, or SQLite), and PHP 5.2.4 or later.
-
-As we will use the command line a lot, it's better to use a Unix-like OS, but if you run a Windows system, it will also work fine, you'll just have to type a few commands in the cmd prompt.
+Directorio 	Descripción
+apps/ 	Hospeda todas las aplicaciones del proyecto
+cache/ 	Los archivos en caché
+config/ 	Los archivos de configuración del proyecto
+lib/ 	Las bibliotecas y clases del proyecto
+log/ 	Los archivos de registro
+plugins/ 	Los plugins instalados
+test/ 	Los archivos de pruebas unitarias y funcionales
+web/ 	El directorio raíz web (véase más adelante
