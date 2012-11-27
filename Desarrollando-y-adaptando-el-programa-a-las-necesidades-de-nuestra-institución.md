@@ -6,6 +6,10 @@
 
 [Este tutorial es diferente](#este)
 
+[El Proyecto](#El Proyecto)
+
+[¿Que hacemos hoy?](#¿Que hacemos hoy?)
+
 ## Introducción 
 
 En esta sección de la wiki-Manual de ALBA aprenderemos juntos a desarrollar y adaptar el programa a las necesidades de nuestra institución. La potencia del Proyecto ALBA radica en que tanto si detectamos en la aplicación un malfuncionamiento o vemos que alguna funcionalidad nueva o modificada se adapta mejor a las necesidades de gestión del día a día de nuestra institución, tenemos la libertad de corregir o adaptar el código fuente de ALBA como mejor nos parezca.
@@ -22,7 +26,7 @@ Este tutorial es el fruto de las interacciones entre miembros de la comunidad AL
 
 Cada capítulo/día está pensado para tener una duración entorno a una hora, y será la ocasión para aprender Symfony+ALBA programando un sitio web real, desde el inicio hasta el final.
 
-_One hour times twenty-four equals a day, and that's exactly how long we think that a developer needs to learn the fundamentals of symfony+ALBA. Every day, new features will be added to the application, and we'll take advantage of this development to introduce you to new symfony+ALBA functionalities as well as good practices in symfony+ALBA web development._
+Cada día iremos agregando nuevos cambios y funcionalidades a la apliación, y sacaremos partido de este desarrollo para introducirnos en las nuevas funcionalidades de ALBA, así como buenas prácticas en el desarrollo web symfony+ALBA.
 
 ## Este tutorial es diferente
 
@@ -46,13 +50,13 @@ Validación, gestión de errores, seguridad y tests son prioridades en Symfony, 
 
 Todo el código que vas a leer en este tutorial es código que puedes usar en tu proyecto particular. Te animamos a copiar y pegar fragmentos de código, así como páginas enteras de él. 
 
-El Proyecto
+## El Proyecto
 
 El objetivo es demostrar como podemos usar Symfony para desarrollar aplicaciones profesionales como ALBA, elegantes y con poco esfuerzo.
 
 Vamos a mantener en secreto los detalles del Proyecto un día  más, ya que ya tenemos suficiente para hacer hoy. Sin embargo, ya sabes el nombre hoy : Albartida.
 
-## Que hacemos hoy?
+## ¿Que hacemos hoy?
 
 Como más adelante ya tendremos oportunidades de sobras para desarrollar una aplicación con Symfony, hoy no vamos a escribir código PHP. Pero incluso sin escribir una sola linea de código vas a entender los beneficios de utilizar un framework como Symfony simplemente al configurar un nuevo proyecto.
 
