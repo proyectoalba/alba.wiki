@@ -114,3 +114,12 @@ También durante el proceso de instalación, de forma automática, la tarea gene
 | _templates/_ 	|La plantilla global                   |
 
 > Todos los comandos symfony debe ser ejecutados en el directorio raíz del proyecto a menos que se diga expresamente otra cosa.
+
+Al llamar a la tarea _generate:app_ , también hemos pasado dos opciones relacionadas con la seguridad:
+
+    _--escaping-strategy_ : Permite escapar la salida para evitar ataques XSS
+    _--csrf-secret_ : Permite tokens de sesión en los formularios para prevenir los ataques CSRF
+
+Pasando estas dos opciones a la tarea, hemos asegurado nuestro futuro desarrollo de las dos vulnerabilidades más extendidas se encuentran en la web. Así es, Symfony automáticamente toma las medidas de seguridad por nosotros.
+
+> Si no sabes nada acerca de [XSS](http://es.wikipedia.org/wiki/Cross-site_scripting) o [CSRF](http://es.wikipedia.org/wiki/Cross_Site_Request_Forgery), date un tiempo para aprender más de estas vulnerabilidades de seguridad.
