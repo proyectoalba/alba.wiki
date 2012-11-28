@@ -86,19 +86,12 @@ Figura 1. Árbol de directorios y sus contenidos
 | _Directorio_  | 	Descripción                         |
 |:-------------:|:------------------------------------------|
 | _apps/_ 	|Hospeda todas las aplicaciones del proyecto|
-| _cache/_ 	|Los archivos en caché|
-| _config/_     |Los archivos de configuración del proyecto|
-| _data/_       |Los archivos de datos, de ejemplo y .sql|
-| _debian/_     |  Los archivos del instalador Debian (en proyecto) |
-
-
-
-_lib/_  	Las bibliotecas y clases del proyecto
-
-_log/_  	Los archivos de registro
-
-_plugins/_      Los plugins instalados
-
-_test/_ 	Los archivos de pruebas unitarias y funcionales
-
-_web/_ 	        El directorio raíz web (véase más adelante)
+| _cache/_ 	|Los archivos en caché                      |
+| _config/_     |Los archivos de configuración del proyecto |
+| _data/_       |Los archivos de datos, de ejemplo y .sql   |
+| _debian/_     |Los archivos del instalador Debian (en proyecto) |
+| _lib/_  	|Las bibliotecas y clases del proyecto|
+| _log/_  	|Los archivos de registro|
+| _plugins/_    |Los plugins instalados|
+| _test/_ 	|Los archivos de pruebas unitarias y funcionales|
+|_web/_ 	|El directorio raíz web (véase más adelante)|
