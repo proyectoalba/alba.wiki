@@ -83,7 +83,7 @@ Así pues [[seguiremos paso a paso, de forma sencilla, el proceso de instalació
 
 Al finalizar el proceso de instalación, deberíamos ser capaces de ver el siguiente árbol de directorios en la carpeta web de nuestro servidor.
 
-La tarea _generate:project_ completada por el proceso de instalación genera por defecto la estructura de directorios y archivos necesarios para un proyecto symfony, en este caso el proyecto ALBA:
+La tarea _generate:project_ completada de forma automática por el proceso de instalación genera por defecto la estructura de directorios y archivos necesarios para un proyecto symfony, en este caso el proyecto ALBA:
 
 Figura c1. Árbol de directorios y sus contenidos
 
@@ -101,3 +101,14 @@ Figura c1. Árbol de directorios y sus contenidos
 |_web/_ 	|El directorio raíz web (véase más adelante)|
 
 > ¿Por qué Symfony genera tantos archivos? Uno de los principales beneficios de la utilización de un completo framework es normalizar tus desarrollos. Gracias a estructura predeterminada de archivos y directorios de Symfony, cualquier desarrollador con algunos conocimientos de Symfony puede asumir el mantenimiento de cualquier proyecto symfony. En cuestión de minutos, será capaz de bucear en el código, corregir los errores, y añadir nuevas funciones.
+
+También durante el proceso de instalación, de forma automática, la tarea generate:app crea por defecto la estructura necesaria de directorios para una aplicación bajo el directorio _apps/principal_ :
+
+
+| _Directorio_  | 	Descripción                         |
+|:-------------:|:------------------------------------------|
+| _config/_     |Los archivos de configuración de la aplicación |
+| _lib/_        |Las bibliotecas y clases de la aplicación  |
+| _modules/_    |El código de la aplicación (MVC) |
+| _apps/_ 	|Hospeda todas las aplicaciones del proyecto|
+| _templates/_ 	|La plantilla global                   |
