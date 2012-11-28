@@ -1,4 +1,6 @@
-##### Tabla de Contenidos
+<a name=" "/>
+
+##### Tabla de Contenidos                         
 
 [Introducción](#introducción)
 
@@ -22,13 +24,14 @@ En esta sección de la wiki-Manual de ALBA aprenderemos juntos a desarrollar y a
 
 Este tutorial es el fruto de las interacciones entre miembros de la comunidad ALBA, día a día desarrollando y adaptando el programa a las necesidades de la institución educativa con la que colaboremos.
 
-
+<a name="El Reto"/>
 ## El Reto
 
 Cada capítulo/día está pensado para tener una duración entorno a una hora, y será la ocasión para aprender Symfony+ALBA programando un sitio web real, desde el inicio hasta el final.
 
 Cada día iremos agregando nuevos cambios y funcionalidades a la apliación, y sacaremos partido de este desarrollo para introducirnos en las nuevas funcionalidades de ALBA, así como buenas prácticas en el desarrollo web symfony+ALBA.
 
+<a name="Este"/>
 ## Este tutorial es diferente
 
 Recuerdas los inicios de PHP4 !? PHP fue de los primeros lenguajes de programación dedicados a la web y uno de los más sencillos de aprender.
@@ -51,12 +54,14 @@ Validación, gestión de errores, seguridad y tests son prioridades en Symfony, 
 
 Todo el código que vas a leer en este tutorial es código que puedes usar en tu proyecto particular. Te animamos a copiar y pegar fragmentos de código, así como páginas enteras de él. 
 
+<a name="El Proyecto"/>
 ## El Proyecto
 
 El objetivo es demostrar como podemos usar Symfony para desarrollar aplicaciones profesionales como ALBA, elegantes y con poco esfuerzo.
 
 Vamos a mantener en secreto los detalles del Proyecto un día  más, ya que ya tenemos suficiente para hacer hoy. Sin embargo, ya sabes el nombre hoy : Albartida.
 
+<a name="¿Que"/>
 ## ¿Que hacemos hoy?
 
 Como más adelante ya tendremos oportunidades de sobras para desarrollar una aplicación con Symfony, hoy no vamos a escribir código PHP. Pero incluso sin escribir una sola linea de código vas a entender los beneficios de utilizar un framework como Symfony simplemente al configurar un nuevo proyecto.
