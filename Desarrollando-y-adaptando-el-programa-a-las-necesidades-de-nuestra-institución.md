@@ -112,3 +112,5 @@ También durante el proceso de instalación, de forma automática, la tarea gene
 | _modules/_    |El código de la aplicación (MVC) |
 | _apps/_ 	|Hospeda todas las aplicaciones del proyecto|
 | _templates/_ 	|La plantilla global                   |
+
+> Todos los comandos symfony debe ser ejecutados en el directorio raíz del proyecto a menos que se diga expresamente otra cosa.
