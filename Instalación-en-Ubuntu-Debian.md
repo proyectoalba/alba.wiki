@@ -89,7 +89,7 @@ _(si solo desea ejecutar la aplicación)_
 
 Descargar desde el siguiente enlace y descomprimir:
 
-[ https://github.com/proyectoalba/alba/zipball/master]( https://github.com/proyectoalba/alba/zipball/master)
+https://github.com/proyectoalba/alba/archive/develop.zip
 
 Independientemente del método escogido para la de descarga del software, si ingresamos al directorio alba,  visualizaremos un listado similar al siguiente:
 
