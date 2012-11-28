@@ -15,6 +15,7 @@
 [Pre requisitos](#Pre requisitos)
 
 [La Ruta de Symfony](#La Ruta de Symfony)
+[Los Entornos](#Los Entornos)
 
 <a name="introducción"/>
 ## Introducción 
@@ -128,3 +129,34 @@ Pasando estas dos opciones a la tarea, hemos asegurado nuestro futuro desarrollo
 
 <a name="La Ruta de Symfony"/>
 ## La Ruta de Symfony
+
+Puede obtener la versión utilizada de Symfony por su proyecto escribiendo:
+
+    $ php symfony -V
+
+La opción -V también muestra la ruta de acceso al directorio de instalación de Symfony, se almacena en config/ProjectConfiguration.class.php:
+
+    // config/ProjectConfiguration.class.php
+    require_once '/Users/fabien/work/symfony/dev/1.2/lib/autoload/sfCoreAutoload.class.php';
+
+Para mejorar la portabilidad, cambia la ruta absoluta a la instalación de Symfony por una relativa:
+
+    // config/ProjectConfiguration.class.php
+    require_once dirname(__FILE__).'/../lib/vendor/symfony/lib/autoload/sfCoreAutoload.class.php';
+
+De esta manera, puedes mover el directorio del proyecto ALBA a cualquier lugar de tu máquina u a otra, y éste funcionará.
+
+
+<a name="Los Entornos"/>
+## Los Entornos
+
+Si revisas el directorio web/, encontrarás dos archivos PHP: index.php y frontend_dev.php. Estos archivos son llamados controladores frontales: todas las peticiones a la aplicación se hacen a través de ellos. Pero, ¿por qué tenemos dos controladores frontales si hemos definido sólo una aplicación?
+
+Ambos archivos apuntan a la misma aplicación pero para distintos entornos. Cuando desarrollas una aplicación, excepto si desarrollas directamente en el servidor de producción, necesitas varios entornos:
+
+    El entorno de desarrollo: Este es el ambiente utilizado por desarrolladores web para añadir nuevas funciones, corregir los errores, ...
+    El entorno de prueba: Este entorno se utiliza para probar automáticamente la aplicación.
+    El entorno staging: Este entorno es utilizado por el cliente para poner a prueba la aplicación e informar errores o características faltantes.
+    El entorno de producción: Este es el entorno donde un usuario final interactúa.
+
+¿Qué hace que un entorno sea único? En el entorno de desarrollo, la aplicación necesita registrar todos los detalles de una petición para facilitar la depuración, debe mostrar la excepción en el navegador, pero la cache debe ser deshabilitada para que todos los cambios realizados al código se tengan en cuenta de inmediato. El entorno de desarrollo debe ser optimizado para el desarrollador:
