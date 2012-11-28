@@ -4,9 +4,9 @@
 
 [Introducción](#introducción)
 
-[El Reto](#el reto)
+[El Reto](#El Reto)
 
-[Este tutorial es diferente](#este)
+[Este tutorial es diferente](#Este tutorial es diferente)
 
 [El Proyecto](#El Proyecto)
 
