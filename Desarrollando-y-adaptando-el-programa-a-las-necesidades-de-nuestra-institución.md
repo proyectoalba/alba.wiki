@@ -12,6 +12,8 @@
 
 [¿Que hacemos hoy?](#¿Que hacemos hoy?)
 
+[Pre requisitos](#Pre requisitos)
+
 <a name="introducción"/>
 ## Introducción 
 
@@ -68,16 +70,35 @@ Como más adelante ya tendremos oportunidades de sobras para desarrollar una apl
 
 El objetivo del día es configurar un entorno de desarrollo y mostrar una página web de la aplicación en el navegador web. Esto incluye la instalación de Symfony, la creación de una aplicación y la configuración del servidor web.
 
+<a name="Pre requisitos"/>
+## Pre requisitos
+
+Primero que nada, asegúrate de que cuentas con un entorno de desarrollo web funcioando: un servidor web (Apache por ejemplo), un motor de bases de datos (MySQL, PostgreSQL, o SQLite), y PHP 5.2.4 o superior.
+
+Como utilizaremos la línea de comandos constantemente, es preferible utilizar un sistema operativo tipo Unix, si utilizas Windows, va a funcionar de todas formas, simplemente vas a tener que ingresar comandos en la consola _cmd_ .
+
 Para ello [[seguiremos paso a paso, de forma sencilla, el proceso de instalación de ALBA en nuestro servidor de prueba|Instalación del programa]]
+
+Al finalizar el proceso de instalación, deberíamos ser capaces de ver el siguiente árbol de directorios en la carpeta web de nuestro servidor.
 
 Figura 1. Árbol de directorios y sus contenidos
 
-Directorio 	Descripción
-apps/ 	Hospeda todas las aplicaciones del proyecto
-cache/ 	Los archivos en caché
-config/ 	Los archivos de configuración del proyecto
-lib/ 	Las bibliotecas y clases del proyecto
-log/ 	Los archivos de registro
-plugins/ 	Los plugins instalados
-test/ 	Los archivos de pruebas unitarias y funcionales
-web/ 	El directorio raíz web (véase más adelante
+| _Directorio_  | 	Descripción                         |
+|:-------------:|:------------------------------------------|
+| _apps/_ 	|Hospeda todas las aplicaciones del proyecto|
+| _cache/_ 	|Los archivos en caché|
+| _config/_     |Los archivos de configuración del proyecto|
+| _data/_       |Los archivos de datos, de ejemplo y .sql|
+| _debian/_     |  Los archivos del instalador Debian (en proyecto) |
+
+
+
+_lib/_  	Las bibliotecas y clases del proyecto
+
+_log/_  	Los archivos de registro
+
+_plugins/_      Los plugins instalados
+
+_test/_ 	Los archivos de pruebas unitarias y funcionales
+
+_web/_ 	        El directorio raíz web (véase más adelante)
