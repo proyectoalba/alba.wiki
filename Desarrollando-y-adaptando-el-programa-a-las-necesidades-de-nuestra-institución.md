@@ -18,6 +18,8 @@
 
 [Los Entornos](#Los Entornos)
 
+[Github](#Github)
+
 <a name="introducción"/>
 ## Introducción 
 
@@ -162,4 +164,20 @@ Ambos archivos apuntan a la misma aplicación pero para distintos entornos. Cuan
 ¿Qué hace que un entorno sea único? En el entorno de desarrollo, la aplicación necesita registrar todos los detalles de una petición para facilitar la depuración, debe mostrar la excepción en el navegador, pero la cache debe ser deshabilitada para que todos los cambios realizados al código se tengan en cuenta de inmediato. El entorno de desarrollo debe ser optimizado para el desarrollador:
 
 [[/img/exception_dev.png]]
+
+<a name="Github"/>
+## Github
+
+Es una buena práctica utilizar control de versiones de código fuente en el desarrollo de una aplicación web. Usar el control de versiones de código fuente nos permitirá:
+
+*trabajar con confianza
+*volver a una versión anterior si un cambio rompe algo
+*permitir a más de una persona para trabajar eficientemente en el proyecto
+*tener acceso a todas las versiones sucesivas de la aplicación
+
+&&En construcción (En esta sección, vamos a describir cómo utilizar Github con Symfony)
+Suponemos que ya tienes acceso a un servidor Github.
+
+>Si no tienes aún una cuenta en el servidor de Github a tu disposición, puedes crear una gratis cribir "free github repository" en Google para obtenerla de forma sencilla!
+
 
