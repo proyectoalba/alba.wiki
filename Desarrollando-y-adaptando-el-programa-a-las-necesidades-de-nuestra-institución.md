@@ -77,11 +77,15 @@ Primero que nada, asegúrate de que cuentas con un entorno de desarrollo web fun
 
 Como utilizaremos la línea de comandos constantemente, es preferible utilizar un sistema operativo tipo Unix, si utilizas Windows, va a funcionar de todas formas, simplemente vas a tener que ingresar comandos en la consola _cmd_ .
 
-Para ello [[seguiremos paso a paso, de forma sencilla, el proceso de instalación de ALBA en nuestro servidor de prueba|Instalación del programa]]
+> Como este tutorial se concentra en el framework Symfony, asumimos que ya cuentas con un conocimiento sólido de PHP 5 y de Programación Orientada a Objetos.
+
+Así pues [[seguiremos paso a paso, de forma sencilla, el proceso de instalación de ALBA en nuestro servidor de prueba|Instalación del programa]]
 
 Al finalizar el proceso de instalación, deberíamos ser capaces de ver el siguiente árbol de directorios en la carpeta web de nuestro servidor.
 
-Figura 1. Árbol de directorios y sus contenidos
+La tarea _generate:project_ completada por el proceso de instalación genera por defecto la estructura de directorios y archivos necesarios para un proyecto symfony, en este caso el proyecto ALBA:
+
+Figura c1. Árbol de directorios y sus contenidos
 
 | _Directorio_  | 	Descripción                         |
 |:-------------:|:------------------------------------------|
@@ -95,3 +99,5 @@ Figura 1. Árbol de directorios y sus contenidos
 | _plugins/_    |Los plugins instalados|
 | _test/_ 	|Los archivos de pruebas unitarias y funcionales|
 |_web/_ 	|El directorio raíz web (véase más adelante)|
+
+> ¿Por qué Symfony genera tantos archivos? Uno de los principales beneficios de la utilización de un completo framework es normalizar tus desarrollos. Gracias a estructura predeterminada de archivos y directorios de Symfony, cualquier desarrollador con algunos conocimientos de Symfony puede asumir el mantenimiento de cualquier proyecto symfony. En cuestión de minutos, será capaz de bucear en el código, corregir los errores, y añadir nuevas funciones.
