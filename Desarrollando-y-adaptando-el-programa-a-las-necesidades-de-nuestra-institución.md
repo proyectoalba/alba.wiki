@@ -20,6 +20,8 @@
 
 [Github](#Github)
 
+[Nos vemos mañana!](#Nos vemos mañana!)
+
 <a name="introducción"/>
 ## Introducción 
 
@@ -168,7 +170,11 @@ Ambos archivos apuntan a la misma aplicación pero para distintos entornos. Cuan
 <a name="Github"/>
 ## Github
 
-Es una buena práctica utilizar control de versiones de código fuente en el desarrollo de una aplicación web. Usar el control de versiones de código fuente nos permitirá:
+Con este comando que utilizamos durante el proceso de instalación clonamos en nuestro servidor el código con la última versión de ALBA,
+
+    $ sudo git clone git://github.com/proyectoalba/alba.git alba
+
+Es una buena práctica utilizar control de versiones de código fuente en el desarrollo de una aplicación web. Usar el control de versiones de código fuente nos permitirá, a lo largo de nuestro proyecto de desarrollo y adaptación del software a nuestras necesidades :
 
 *trabajar con confianza
 *volver a una versión anterior si un cambio rompe algo
@@ -178,6 +184,18 @@ Es una buena práctica utilizar control de versiones de código fuente en el des
 &&En construcción (En esta sección, vamos a describir cómo utilizar Github con Symfony)
 Suponemos que ya tienes acceso a un servidor Github.
 
->Si no tienes aún una cuenta en el servidor de Github a tu disposición, puedes crear una gratis cribir "free github repository" en Google para obtenerla de forma sencilla!
+>Si no tienes aún una cuenta en el servidor de Github a tu disposición, puedes crear una gratis simplemente al escribir "free github repository" en Google para obtenerla de forma sencilla!
+
+<a name="Nos vemos mañana!"/>
+## Nos vemos mañana!
+
+Bien, ¡el tiempo terminó por hoy! Incluso si aún no hemos comenzado a hablar de Symfony, hemos configurado un entorno de desarrollo sólido, hemos hablado de las mejores prácticas sobre desarrollo web, y estamos listos para iniciar la programación.
+
+Mañana, vamos a revelar lo que hará la aplicación y conversar sobre los requisitos que necesitamos poner en práctica durante el tutorial.
+
+
+
+
+
 
 
