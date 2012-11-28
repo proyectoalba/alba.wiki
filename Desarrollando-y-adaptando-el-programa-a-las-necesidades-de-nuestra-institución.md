@@ -61,7 +61,7 @@ El objetivo es demostrar como podemos usar Symfony para desarrollar aplicaciones
 
 Vamos a mantener en secreto los detalles del Proyecto un día  más, ya que ya tenemos suficiente para hacer hoy. Sin embargo, ya sabes el nombre hoy : Albartida.
 
-<a name="¿Que"/>
+<a name="¿Que hacemos hoy?"/>
 ## ¿Que hacemos hoy?
 
 Como más adelante ya tendremos oportunidades de sobras para desarrollar una aplicación con Symfony, hoy no vamos a escribir código PHP. Pero incluso sin escribir una sola linea de código vas a entender los beneficios de utilizar un framework como Symfony simplemente al configurar un nuevo proyecto.
