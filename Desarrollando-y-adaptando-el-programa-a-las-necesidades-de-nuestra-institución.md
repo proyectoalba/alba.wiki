@@ -31,7 +31,7 @@ Cada capítulo/día está pensado para tener una duración entorno a una hora, y
 
 Cada día iremos agregando nuevos cambios y funcionalidades a la apliación, y sacaremos partido de este desarrollo para introducirnos en las nuevas funcionalidades de ALBA, así como buenas prácticas en el desarrollo web symfony+ALBA.
 
-<a name="Este"/>
+<a name="Este tutorial es diferente"/>
 ## Este tutorial es diferente
 
 Recuerdas los inicios de PHP4 !? PHP fue de los primeros lenguajes de programación dedicados a la web y uno de los más sencillos de aprender.
