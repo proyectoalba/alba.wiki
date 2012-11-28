@@ -15,6 +15,7 @@
 [Pre requisitos](#Pre requisitos)
 
 [La Ruta de Symfony](#La Ruta de Symfony)
+
 [Los Entornos](#Los Entornos)
 
 <a name="introducción"/>
@@ -150,13 +151,15 @@ De esta manera, puedes mover el directorio del proyecto ALBA a cualquier lugar d
 <a name="Los Entornos"/>
 ## Los Entornos
 
-Si revisas el directorio web/, encontrarás dos archivos PHP: index.php y frontend_dev.php. Estos archivos son llamados controladores frontales: todas las peticiones a la aplicación se hacen a través de ellos. Pero, ¿por qué tenemos dos controladores frontales si hemos definido sólo una aplicación?
+Si revisas el directorio _web/_ , encontrarás dos archivos PHP: _index.php y principal_dev.php. Estos archivos son llamados controladores frontales: todas las peticiones a la aplicación se hacen a través de ellos. Pero, ¿por qué tenemos dos controladores frontales si hemos definido sólo una aplicación?
 
 Ambos archivos apuntan a la misma aplicación pero para distintos entornos. Cuando desarrollas una aplicación, excepto si desarrollas directamente en el servidor de producción, necesitas varios entornos:
 
-    El entorno de desarrollo: Este es el ambiente utilizado por desarrolladores web para añadir nuevas funciones, corregir los errores, ...
-    El entorno de prueba: Este entorno se utiliza para probar automáticamente la aplicación.
-    El entorno staging: Este entorno es utilizado por el cliente para poner a prueba la aplicación e informar errores o características faltantes.
-    El entorno de producción: Este es el entorno donde un usuario final interactúa.
+*El entorno de desarrollo: Este es el ambiente utilizado por desarrolladores web para añadir nuevas funciones, corregir los errores, ...
+*El entorno de prueba: Este entorno se utiliza para probar automáticamente la aplicación.
+*El entorno de producción: Este es el entorno donde un usuario final interactúa.
 
 ¿Qué hace que un entorno sea único? En el entorno de desarrollo, la aplicación necesita registrar todos los detalles de una petición para facilitar la depuración, debe mostrar la excepción en el navegador, pero la cache debe ser deshabilitada para que todos los cambios realizados al código se tengan en cuenta de inmediato. El entorno de desarrollo debe ser optimizado para el desarrollador:
+
+[[/img/exception_dev.png]]
+
