@@ -740,6 +740,18 @@ Se soluciona instalando el paquete php5-xsl de la siguiente manera:
 
     apt-get install php5-xsl
 
+En ocasiones s nos podría mostrar un mensaje de error como este :
+
+
+[[/img/errores/Error-Unable to open PDO connection.png]]
+
+
+Puede ser que quedaron algunos signos "%" en los archivos de configuración, _ %mysql%;dbname=%albadev%_ ... [Como se indica acá, en este preciso instante en el videotutorial de instalación de ALBA](http://www.youtube.com/watch?feature=player_detailpage&v=sORPfhv382M#t=253s)
+
+Se debe en ese caso revisar cuidadosamente la syntaxis de los archivos _databases.yml_  y _propel.ini_ , como se indico en al apartado anterior.
+
+
+
 <a name="Ingreso al sistema"/>
 ## Ingreso al sistema
 
