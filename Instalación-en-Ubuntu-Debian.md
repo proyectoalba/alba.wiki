@@ -13,7 +13,7 @@
 
 
 <a name="Requerimientos de hardware:"/>
-### Requerimientos de hardware:
+## Requerimientos de hardware:
 
 
    Los requerimientos del servidor son:
@@ -32,7 +32,7 @@
 
 
 <a name="Requerimientos de software:"/>
-### Requerimientos de software:
+## Requerimientos de software:
 
    Los requerimientos de software del servidor son:
 
