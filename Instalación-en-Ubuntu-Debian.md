@@ -1,10 +1,3 @@
-
-<a name="  "/>
-
-[Requerimientos de hardware:](#Requerimientos de hardware:)
-
-[Requerimientos de software:](#Requerimientos de software:)
-
 [Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.](#instalación de la plataforma)
 
 [Instalación del software del Proyecto ALBA](#instalación del)
@@ -15,8 +8,8 @@
 
 [Salida del sistema](#Salida del sistema)
 
-<a name="Requerimientos de hardware:"/>
-## Requerimientos de hardware:
+
+### Requerimientos de hardware:
 
 
    Los requerimientos del servidor son:
@@ -34,8 +27,7 @@
      * Resolución : 800 x 600 mínima (recomendado 1024 x 768)
 
 
-<a name="Requerimientos de software:"/>
-## Requerimientos de software:
+### Requerimientos de software:
 
    Los requerimientos de software del servidor son:
 
