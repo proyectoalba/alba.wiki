@@ -9,6 +9,7 @@
 
 [Instalación del software del Proyecto ALBA](#instalación del)
 
+[Posibles errores de esta etapa](#Posibles errores de esta etapa)
 
 
 
@@ -700,8 +701,8 @@ Una vez que terminamos con todas las configuraciones, lanzamos la tarea para car
     >> file-     /var/www/alba/config/generated-schema.xml
     >> propel    load data from "/var/www/alba/data/fixtures"
  
-
-**Posibles errores de esta etapa**
+<a name="Posibles errores de esta etapa"/>
+###Posibles errores de esta etapa
 
 Puede ser que la cantidad de memoria utilizada por Symfony en esta etapa sea mayor que el límite puesto para php en la configuración por defecto. Si aparecen mensajes de error relacionados con esto, debemos aumentar el valor de la directiva PHP de límite de memoria,  _memory_limit_ a 256 Mb.
 
