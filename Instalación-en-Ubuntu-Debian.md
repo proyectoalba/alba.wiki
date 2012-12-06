@@ -1,4 +1,20 @@
+
+<a name="  "/>
+
+[Requerimientos de hardware:](#Requerimientos de hardware:)
+
+[Requerimientos de software:](#Requerimientos de software:)
+
+[Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.](#instalación de la plataforma)
+
+[Instalación del software del Proyecto ALBA](#instalación del)
+
+
+
+
+<a name="Requerimientos de hardware:"/>
 ### Requerimientos de hardware:
+
 
    Los requerimientos del servidor son:
 
@@ -14,7 +30,9 @@
      * Memoria RAM : 128 en adelante (recomendado)
      * Resolución : 800 x 600 mínima (recomendado 1024 x 768)
 
-### Requerimientos de software
+
+<a name="Requerimientos de software:"/>
+### Requerimientos de software:
 
    Los requerimientos de software del servidor son:
 
@@ -46,6 +64,7 @@ En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) en [Ubu
 2.-Instalación del software del Proyecto ALBA.
 
 
+<a name="instalación de la plataforma"/>
 ##Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.
 
 **Básicamente**, instalaremos sobre la popular arquitectura [LAMP](http://es.wikipedia.org/wiki/LAMP),  un servicio de páginas web. Para ello debemos descargar e instalar, en la computadora que alojará la aplicación web ALBA, los paquetes [Apache](http://es.wikipedia.org/wiki/Servidor_HTTP_Apache), [MySQL](http://es.wikipedia.org/wiki/MySQL) y [PHP](http://es.wikipedia.org/wiki/PHP) necesarios en el servidor web LAMP.
@@ -60,6 +79,7 @@ Se deben instalar los siguientes paquetes para poder ejecutar la aplicación en 
 
 Suponiendo que la instalación se realizará en /var/www, debemos tener en cuenta que en ese directorio sólo puede escribir el usuario root o (por defecto) www-data, entonces (por ejemplo), debemos usar el comando sudo para obtener los permisos suficientes o hacer todo directamente con el usuario root aunque ésto último no es lo recomendable. 
 
+<a name="instalación del"/>
 ##Instalación del software del Proyecto ALBA.
 
 La instalación puede realizarse de manera manual para Ubuntu/Debian desde GitHub.Puede encontrar un [videotutorial de instalación (YouTube) haciendo clic aquí](http://www.youtube.com/watch?v=sORPfhv382M&feature=g-upl)
