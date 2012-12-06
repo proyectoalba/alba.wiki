@@ -9,6 +9,18 @@
 [Salida del sistema](#Salida del sistema)
 
 
+***
+
+> Si ud. ya tiene instalada la aplicacion, por favor revise la sección de este Manual relativa a la [[Actualización del programa]]
+
+En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) en [Ubuntu](http://es.wikipedia.org/wiki/ubuntu) [Debian](http://es.wikipedia.org/wiki/debian). El proceso consta de dos etapas:
+
+1.-Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.
+
+2.-Instalación del software del Proyecto ALBA.
+
+Conozcamos antes cuales son los requisitos hardware y software de nuestro servidor web.
+
 ### Requerimientos de hardware:
 
 
@@ -49,14 +61,6 @@
           + Mozilla Firefox (recomendado sobre cualquier sistema
             operativo)
 
-
-> Si ud. ya tiene instalada la aplicacion, por favor revise la sección de este Manual relativa a la [[Actualización del programa]]
-
-En este tutorial vamos a instalar [Alba](http://www.proyectoalba.com.ar) en [Ubuntu](http://es.wikipedia.org/wiki/ubuntu) [Debian](http://es.wikipedia.org/wiki/debian). El proceso consta de dos etapas:
-
-1.-Instalación de la plataforma de funcionamiento de aplicaciones web, como requisito previo.
-
-2.-Instalación del software del Proyecto ALBA.
 
 
 <a name="instalación de la plataforma"/>
