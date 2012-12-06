@@ -11,7 +11,9 @@
 
 [Posibles errores de esta etapa](#Posibles errores de esta etapa)
 
+[Ingreso al sistema](#Ingreso al sistema)
 
+[Salida del sistema](#Salida del sistema)
 
 <a name="Requerimientos de hardware:"/>
 ## Requerimientos de hardware:
@@ -738,6 +740,7 @@ Se soluciona instalando el paquete php5-xsl de la siguiente manera:
 
     apt-get install php5-xsl
 
+<a name="Ingreso al sistema"/>
 ## Ingreso al sistema
 
 Una vez instalado, por medio del navegador, ingrese al sistema ALBA. En el ejemplo propuesto, el ingreso se realiza a través de  [http://localhost/alba/web/principal_dev.php](http://localhost/alba/web/principal_dev.php)
@@ -780,6 +783,7 @@ Figura 1. ingreso al sistema
    [[/img/figura3.png]]
 
 
+<a name="Salida del sistema">
 ## Salida del sistema
 
    Para salir de ALBA es posible utilizar el acceso de la barra
