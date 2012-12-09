@@ -744,8 +744,19 @@ En ocasiones s nos podría mostrar un mensaje de error como este :
 
 Puede ser que quedaron algunos signos "%" en los archivos de configuración, _ %mysql%;dbname=%albadev%_ ... [Como se indica acá, en este preciso instante en el videotutorial de instalación de ALBA](http://www.youtube.com/watch?feature=player_detailpage&v=sORPfhv382M#t=253s)
 
-Se debe en ese caso revisar cuidadosamente la syntaxis de los archivos _databases.yml_  y _propel.ini_ , como se indico en al apartado anterior.
+Se debe en ese caso revisar cuidadosamente la syntaxis de los archivos _databases.yml_  y _propel.ini_ , como se indicó en al apartado anterior. Si aún así los anteriores archivos de configuración son correctos, y no contienen ningún error en su sintaxis, pasaremos a la siguiente hipótesis. 
 
+Cabe la posibilidad de que el paquete _php5-mysql_ se encontrara ausente en el sistema. Podremos verificar dicha hipótesis comprobando que en el listado de modulos aparezca _pdo_mysql_ , tecleando el siguiente comando en la terminal de nuestro servidor ALBA
+
+     php -m
+ 
+
+Si es el caso, bastará con agregar el paquete faltante :
+
+
+     sudo apt-get install php5-mysql
+
+Si el problema persiste, proceder según se indica en [en la sección de reporte de errores](Reporte de errores)
 
 
 <a name="Ingreso al sistema"/>
