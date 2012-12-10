@@ -1,10 +1,36 @@
-# Errores conocidos #
+# Errores conocidos 
 
 Puede encontrar acá una lista de errores conocidos en los que se estamos trabajando para tratar de que sean corregidos en próximas versiones del software. Por favor, revise si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
 
 https://github.com/proyectoalba/alba/issues
 
 > El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores que a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
+
+[1) Parse error:](#1) Parse error:)
+
+[2) Warning:](#2) Warning:)
+
+[3) Internal Server Error](#3) Internal Server Error)
+
+[4) Error de php.ini:](#4) Error de php.ini:)
+
+[5) Errores 404 (Not Found):](#5) Errores 404 (Not Found):)
+
+[6) Error 500](#6) Error 500)
+
+7) PHP con safe_mode = on ##
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 1) Parse error: syntax error, unexpected ',', expecting ##
 
@@ -32,12 +58,12 @@ Para poder resolver mejor este error debe correr el sistema en modo **debug**
 recuerde verificar el log de error del apache.
 Para usar el sistema en modo **debug** tiene que usar como URL http://servidor/principal_dev.php
 
-**Nota:** Puede ser que no tenga permisos desde el APACHE para usar *.htaccess*.
+> **Nota:** Puede ser que no tenga permisos desde el APACHE para usar *.htaccess*.
 Puede verificarlo encontrando: Options not allowed here** en el log de error:
 
     ntbkragnarok:~# cat /var/log/apache2/error.log
 
-**Nota:** Es posible que no tenga instalado el mod_rewrite en el servidor apache.
+> **Nota:** Es posible que no tenga instalado el mod_rewrite en el servidor apache.
 (en Apache 2 generalmente viene instalado, sólo que no está habilitado por defecto)
 para activar el modulo:
 
