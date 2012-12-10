@@ -6,32 +6,7 @@ https://github.com/proyectoalba/alba/issues
 
 > El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores que a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
 
-[1) Parse error:](#1)
 
-[2) Warning:](#2) Warning:)
-
-[3) Internal Server Error](#3) Internal Server Error)
-
-[4) Error de php.ini:](#4) Error de php.ini:)
-
-[5) Errores 404 (Not Found):](#5) Errores 404 (Not Found):)
-
-[6) Error 500](#6) Error 500)
-
-7) PHP con safe_mode = on ##
-
-
-
-
-
-
-
-
-
-
-
-
-<a name="1)"/>
 ## 1) Parse error: syntax error, unexpected ',', expecting ##
 
 Si visualiza este error (por ejemplo ejecutar desde la línea de comandos el symfony):
