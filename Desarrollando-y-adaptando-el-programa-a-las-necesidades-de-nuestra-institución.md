@@ -1,4 +1,3 @@
-<a name=" "/>
 
 ##### Tabla de Contenidos                         
 
@@ -110,7 +109,7 @@ Figura c1. Árbol de directorios y sus contenidos
 
 > ¿Por qué Symfony genera tantos archivos? Uno de los principales beneficios de la utilización de un completo framework es normalizar tus desarrollos. Gracias a estructura predeterminada de archivos y directorios de Symfony, cualquier desarrollador con algunos conocimientos de Symfony puede asumir el mantenimiento de cualquier proyecto symfony. En cuestión de minutos, será capaz de bucear en el código, corregir los errores, y añadir nuevas funciones.
 
-También durante el proceso de instalación, de forma automática, la tarea generate:app crea por defecto la estructura necesaria de directorios para una aplicación bajo el directorio _apps/principal_ :
+También durante el proceso de instalación, de forma automática, la tarea `generate:app` crea por defecto la estructura necesaria de directorios para una aplicación bajo el directorio _apps/principal_ :
 
 
 | _Directorio_  | 	Descripción                         |
@@ -123,10 +122,11 @@ También durante el proceso de instalación, de forma automática, la tarea gene
 
 > Todos los comandos symfony debe ser ejecutados en el directorio raíz del proyecto a menos que se diga expresamente otra cosa.
 
-Al llamar a la tarea _generate:app_ , también hemos pasado dos opciones relacionadas con la seguridad:
+Al llamar a la tarea `generate:app` , también hemos pasado dos opciones relacionadas con la seguridad:
 
-    _--escaping-strategy_ : Permite escapar la salida para evitar ataques XSS
-    _--csrf-secret_ : Permite tokens de sesión en los formularios para prevenir los ataques CSRF
+**--escaping-strategy** : Permite escapar la salida para evitar ataques XSS
+
+**--csrf-secret** : Permite tokens de sesión en los formularios para prevenir los ataques CSRF
 
 Pasando estas dos opciones a la tarea, hemos asegurado nuestro futuro desarrollo de las dos vulnerabilidades más extendidas se encuentran en la web. Así es, Symfony automáticamente toma las medidas de seguridad por nosotros.
 
@@ -151,11 +151,10 @@ Para mejorar la portabilidad, cambia la ruta absoluta a la instalación de Symfo
 
 De esta manera, puedes mover el directorio del proyecto ALBA a cualquier lugar de tu máquina u a otra, y éste funcionará.
 
-
 <a name="Los Entornos"/>
 ## Los Entornos
 
-Si revisas el directorio _web/_ , encontrarás dos archivos PHP: _index.php y principal_dev.php. Estos archivos son llamados controladores frontales: todas las peticiones a la aplicación se hacen a través de ellos. Pero, ¿por qué tenemos dos controladores frontales si hemos definido sólo una aplicación?
+Si revisas el directorio _web/_ , encontrarás dos archivos PHP: `index.php` y `principal_dev.php` . Estos archivos son llamados controladores frontales: todas las peticiones a la aplicación se hacen a través de ellos. Pero, ¿por qué tenemos dos controladores frontales si hemos definido sólo una aplicación?
 
 Ambos archivos apuntan a la misma aplicación pero para distintos entornos. Cuando desarrollas una aplicación, excepto si desarrollas directamente en el servidor de producción, necesitas varios entornos:
 
