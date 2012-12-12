@@ -1,4 +1,3 @@
-
 ##### Tabla de Contenidos                         
 
 [Introducción](#introducción)
@@ -80,7 +79,7 @@ El objetivo del día es configurar un entorno de desarrollo y mostrar una págin
 <a name="Pre requisitos"/>
 ## Pre requisitos
 
-Primero que nada, asegúrate de que cuentas con un entorno de desarrollo web funcioando: un servidor web (Apache por ejemplo), un motor de bases de datos (MySQL, PostgreSQL, o SQLite), y PHP 5.2.4 o superior.
+Primero que nada, asegúrate de que cuentas con un entorno de desarrollo web funcionando: un servidor web (Apache por ejemplo), un motor de bases de datos (MySQL, PostgreSQL, o SQLite), y PHP 5.2.4 o superior.
 
 Como utilizaremos la línea de comandos constantemente, es preferible utilizar un sistema operativo tipo Unix, si utilizas Windows, va a funcionar de todas formas, simplemente vas a tener que ingresar comandos en la consola _cmd_ .
 
@@ -90,7 +89,7 @@ Así pues [[seguiremos paso a paso, de forma sencilla, el proceso de instalació
 
 Al finalizar el proceso de instalación, deberíamos ser capaces de ver el siguiente árbol de directorios en la carpeta web de nuestro servidor.
 
-La tarea _generate:project_ completada de forma automática por el proceso de instalación genera por defecto la estructura de directorios y archivos necesarios para un proyecto symfony, en este caso el proyecto ALBA:
+La tarea `generate:project` completada de forma automática por el proceso de instalación genera por defecto la estructura de directorios y archivos necesarios para un proyecto symfony, en este caso el proyecto ALBA:
 
 Figura c1. Árbol de directorios y sus contenidos
 
