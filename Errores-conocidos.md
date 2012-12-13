@@ -141,3 +141,29 @@ Siempre intente ejecutar el sistema el modo depuración cuando ocurre éste prob
 ## 12) No veo imágenes ni estilos correctamente ##
 
 Recuerde ejecutar la tarea *symfony plugin:publish-assets*
+
+Compruebe que estén creados los enlaces simbólicos (en linux) o copiar los archivos (en windows)
+en el directorio web
+ 
+    ragnarok@jola:~/public_html/alba/web$ ls -l
+    total 56
+    drwxr-xr-x 3 ragnarok ragnarok 4096 sep 26 14:32 css
+    -rw-r--r-- 1 ragnarok ragnarok   27 feb 28  2012 error.php
+    -rw-r--r-- 1 ragnarok ragnarok  766 feb 28  2012 favicon.ico
+    -rw-r--r-- 1 ragnarok ragnarok  626 sep 21 17:25 htaccess.dist
+    drwxr-xr-x 4 ragnarok ragnarok 4096 jun  8  2012 icalVisualizador
+    drwxr-xr-x 8 ragnarok ragnarok 4096 sep 26 13:25 images
+    -rw-r--r-- 1 ragnarok ragnarok  236 sep 23 18:53 index.php
+    drwxr-xr-x 6 ragnarok ragnarok 4096 jun  8  2012 js
+    -rw-r--r-- 1 ragnarok ragnarok  596 feb 28  2012 principal_demo.php
+    -rw-r--r-- 1 ragnarok ragnarok  594 mar  2  2012 principal_dev.php
+    -rw-r--r-- 1 ragnarok ragnarok   24 feb 28  2012 robots.txt
+    lrwxrwxrwx 1 ragnarok ragnarok   34 ago 14 13:25 sf -> ../lib/vendor/symfony/data/web/sf/
+    lrwxrwxrwx 1 ragnarok ragnarok   35 jun 13  2012 sfMediaLibraryPlugin -> ../plugins/sfMediaLibraryPlugin/web
+    lrwxrwxrwx 1 ragnarok ragnarok   52 ago 14 13:25 sfPropelPlugin -> ../lib/vendor/symfony/lib/plugins/sfPropelPlugin/web
+    lrwxrwxrwx 1 ragnarok ragnarok   57 ago 14 13:25 sfProtoculousPlugin -> ../lib/vendor/symfony/lib/plugins/sfProtoculousPlugin/web
+    drwxr-xr-x 2 ragnarok ragnarok 4096 jun  8  2012 tmp
+    -rw-r--r-- 1 ragnarok ragnarok  391 feb 28  2012 unavailable.html
+    drwxrwxrwx 5 ragnarok ragnarok 4096 sep 23 17:44 uploads
+
+
