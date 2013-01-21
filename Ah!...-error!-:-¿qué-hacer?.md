@@ -12,5 +12,3 @@ _Sí, si... pero ¿Qué hacemos frente a un error?_
 * [[Errores conocidos]]
 
 * [[Reporte de errores]]
-
-**:-)**
