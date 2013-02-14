@@ -34,5 +34,5 @@
 
 [[Posibles Errores]]
 
-[[Listas de correo]]
+[[Ayuda Listas de correo y Soporte]]
 ***
