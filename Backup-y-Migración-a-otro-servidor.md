@@ -30,3 +30,11 @@ Si quiere realizar la migración de ALBA de un servidor a otro :
 * Vuelva a configurar sus archivos de conexion a la base config/databases.yml y config/propel.ini , como se indica en [[el procedimiento habitual|Instalación del programa]].
 
 * Ingrese a la aplicación desde su navegador. 
+
+***
+
+[[Posibles Errores]]
+
+[[Ayuda Listas de Correo Soporte Desarrollo]]
+
+***
