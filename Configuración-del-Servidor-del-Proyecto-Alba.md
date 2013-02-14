@@ -86,3 +86,10 @@ Añade la siguiente línea:
 ### Probar la nueva configuración
 
 Reinicia Apache, y comprueba que ahora tienes acceso a la nueva aplicación abriendo un navegador y escribiendo http://localhost:8080/index.php/, o http://jobeet.localhost/index.php/ dependiendo de la configuración de Apache que has elegido en la sección anterior.
+
+
+***
+[[Posibles Errores]]
+
+[[Ayuda Listas de Correo Soporte Desarrollo]]
+***
