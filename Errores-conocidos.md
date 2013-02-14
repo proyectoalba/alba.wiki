@@ -42,9 +42,9 @@ Puede también copiar los archivos (en Windows) en el directorio web. En este ca
 - sf -> ../lib/vendor/symfony/data/web/sf/
 - sfMediaLibraryPlugin -> ../plugins/sfMediaLibraryPlugin/web
 - sfPropelPlugin -> ../lib/vendor/symfony/lib/plugins/sfPropelPlugin/web
-- sfProtoculousPlugin -> ../lib/vendor/symfony/lib/plugins/sfProtoculousPlugin/web`
+- sfProtoculousPlugin -> ../lib/vendor/symfony/lib/plugins/sfProtoculousPlugin/web
 
-De esta forma se restablecen las imágenes ni estilos correctamente de la apliación web.
+De esta forma se restablecen las imágenes y estilos correctamente de la apliación web.
 
 
 ## 1) Parse error: syntax error, unexpected ',', expecting ##
