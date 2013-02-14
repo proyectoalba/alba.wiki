@@ -27,3 +27,10 @@ Es necesario tener en cuenta los siguientes pasos:
 `# ./symfony clear-cache`
 
 * Ingrese a la aplicación desde su navegador. 
+
+
+***
+[[Posibles Errores]]
+
+[[Ayuda Listas de Correo Soporte Desarrollo]]
+***
