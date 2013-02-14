@@ -7,6 +7,46 @@ https://github.com/proyectoalba/alba/issues
 > El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores  a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
 
 
+## 0) No veo imágenes ni estilos correctamente ##
+
+Recuerde ejecutar la tarea *symfony plugin:publish-assets* . Su omisión puede ser una de las causas del problema.
+
+En otros casos, en instalaciones realizadas en remoto desde sistemas no basados en Linux hacia servidores Linux, puede que la estructura de directorios y archivos de la aplicación no sea respetada. Ello provoca un problema con la carga de Java Scripts (JS) y hojas de estilo (CSS), reflejándose en una pérdida de la estética y el estilo de la aplicación, sin llegar a bloquear del todo su funcionamiento.
+
+Para evitar este problema, compruebe que estén creados los enlaces simbólicos (en Linux se indican con la sintaxis _-> .._ ) 
+ 
+    ragnarok@jola:~/public_html/alba/web$ ls -l
+    total 56
+    drwxr-xr-x 3 ragnarok ragnarok 4096 sep 26 14:32 css
+    -rw-r--r-- 1 ragnarok ragnarok   27 feb 28  2012 error.php
+    -rw-r--r-- 1 ragnarok ragnarok  766 feb 28  2012 favicon.ico
+    -rw-r--r-- 1 ragnarok ragnarok  626 sep 21 17:25 htaccess.dist
+    drwxr-xr-x 4 ragnarok ragnarok 4096 jun  8  2012 icalVisualizador
+    drwxr-xr-x 8 ragnarok ragnarok 4096 sep 26 13:25 images
+    -rw-r--r-- 1 ragnarok ragnarok  236 sep 23 18:53 index.php
+    drwxr-xr-x 6 ragnarok ragnarok 4096 jun  8  2012 js
+    -rw-r--r-- 1 ragnarok ragnarok  596 feb 28  2012 principal_demo.php
+    -rw-r--r-- 1 ragnarok ragnarok  594 mar  2  2012 principal_dev.php
+    -rw-r--r-- 1 ragnarok ragnarok   24 feb 28  2012 robots.txt
+    lrwxrwxrwx 1 ragnarok ragnarok   34 ago 14 13:25 sf -> ../lib/vendor/symfony/data/web/sf/
+    lrwxrwxrwx 1 ragnarok ragnarok   35 jun 13  2012 sfMediaLibraryPlugin -> ../plugins/sfMediaLibraryPlugin/web
+    lrwxrwxrwx 1 ragnarok ragnarok   52 ago 14 13:25 sfPropelPlugin -> ../lib/vendor/symfony/lib/plugins/sfPropelPlugin/web
+    lrwxrwxrwx 1 ragnarok ragnarok   57 ago 14 13:25 sfProtoculousPlugin -> ../lib/vendor/symfony/lib/plugins/sfProtoculousPlugin/web
+    drwxr-xr-x 2 ragnarok ragnarok 4096 jun  8  2012 tmp
+    -rw-r--r-- 1 ragnarok ragnarok  391 feb 28  2012 unavailable.html
+    drwxrwxrwx 5 ragnarok ragnarok 4096 sep 23 17:44 uploads
+
+
+Puede también copiar los archivos (en Windows) en el directorio web. En este caso es fundamental reemplazar el archivo-enlace simbólico dañado por el directorio (y su contenido) al que este apuntaba desde el directorio /web :
+
+- sf -> ../lib/vendor/symfony/data/web/sf/
+- sfMediaLibraryPlugin -> ../plugins/sfMediaLibraryPlugin/web
+- sfPropelPlugin -> ../lib/vendor/symfony/lib/plugins/sfPropelPlugin/web
+- sfProtoculousPlugin -> ../lib/vendor/symfony/lib/plugins/sfProtoculousPlugin/web`
+
+De esta forma se restablecen las imágenes ni estilos correctamente de la apliación web.
+
+
 ## 1) Parse error: syntax error, unexpected ',', expecting ##
 
 Si visualiza este error (por ejemplo ejecutar desde la línea de comandos el symfony):
@@ -138,32 +178,5 @@ Pruebe ejecutar la tarea *symfony project:permissions*
 Siempre intente ejecutar el sistema el modo depuración cuando ocurre éste problema como se indica en ReporteDeErrores
 
 
-## 12) No veo imágenes ni estilos correctamente ##
-
-Recuerde ejecutar la tarea *symfony plugin:publish-assets*
-
-Compruebe que estén creados los enlaces simbólicos (en linux) o copiar los archivos (en windows)
-en el directorio web
- 
-    ragnarok@jola:~/public_html/alba/web$ ls -l
-    total 56
-    drwxr-xr-x 3 ragnarok ragnarok 4096 sep 26 14:32 css
-    -rw-r--r-- 1 ragnarok ragnarok   27 feb 28  2012 error.php
-    -rw-r--r-- 1 ragnarok ragnarok  766 feb 28  2012 favicon.ico
-    -rw-r--r-- 1 ragnarok ragnarok  626 sep 21 17:25 htaccess.dist
-    drwxr-xr-x 4 ragnarok ragnarok 4096 jun  8  2012 icalVisualizador
-    drwxr-xr-x 8 ragnarok ragnarok 4096 sep 26 13:25 images
-    -rw-r--r-- 1 ragnarok ragnarok  236 sep 23 18:53 index.php
-    drwxr-xr-x 6 ragnarok ragnarok 4096 jun  8  2012 js
-    -rw-r--r-- 1 ragnarok ragnarok  596 feb 28  2012 principal_demo.php
-    -rw-r--r-- 1 ragnarok ragnarok  594 mar  2  2012 principal_dev.php
-    -rw-r--r-- 1 ragnarok ragnarok   24 feb 28  2012 robots.txt
-    lrwxrwxrwx 1 ragnarok ragnarok   34 ago 14 13:25 sf -> ../lib/vendor/symfony/data/web/sf/
-    lrwxrwxrwx 1 ragnarok ragnarok   35 jun 13  2012 sfMediaLibraryPlugin -> ../plugins/sfMediaLibraryPlugin/web
-    lrwxrwxrwx 1 ragnarok ragnarok   52 ago 14 13:25 sfPropelPlugin -> ../lib/vendor/symfony/lib/plugins/sfPropelPlugin/web
-    lrwxrwxrwx 1 ragnarok ragnarok   57 ago 14 13:25 sfProtoculousPlugin -> ../lib/vendor/symfony/lib/plugins/sfProtoculousPlugin/web
-    drwxr-xr-x 2 ragnarok ragnarok 4096 jun  8  2012 tmp
-    -rw-r--r-- 1 ragnarok ragnarok  391 feb 28  2012 unavailable.html
-    drwxrwxrwx 5 ragnarok ragnarok 4096 sep 23 17:44 uploads
 
 
