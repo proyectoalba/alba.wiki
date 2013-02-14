@@ -8,6 +8,13 @@
 
 [[Backup y Migración a otro servidor]]
 
+***
+
+[[Posibles Errores]]
+
+[[Ayuda Listas de Correo Soporte Desarrollo]]
+***
+
 [[Interfaz de ALBA]]
 
 [[Diccionario de conceptos]]
@@ -30,9 +37,3 @@
 
 [[Informes y Consultas]]
 
-***
-
-[[Posibles Errores]]
-
-[[Ayuda Listas de correo y Soporte]]
-***
