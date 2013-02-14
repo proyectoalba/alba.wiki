@@ -32,7 +32,7 @@
 
 ***
 
-[[Ah!... Error! : ¿qué hacer?]]
+[[Posibles Errores]]
 
 [[Listas de correo]]
 ***
