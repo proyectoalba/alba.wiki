@@ -1,4 +1,6 @@
-# Listas de Correo del proyecto Alba #
+# Listas de Correo del Proyecto Alba #
+
+Abiertas a la participación, a cualquiera que quiera sumarse de un modo u otro al Proyecto. 
 
 ## alba-usuario ##
 
@@ -21,3 +23,12 @@ canal: **#proyectoalba**
 servidor: **irc.freenode.org**
 
 http://webchat.freenode.net/?channels=proyectoalba
+
+
+***
+
+> Para Soporte Técnico o Desarrollo a medida, por favor contactar con 
+
+## http://pressenter.com.ar/projects/alba
+
+***
