@@ -1,7 +1,7 @@
 Como dijo el filósofo
 >Pienso, luego existo !
 
-El software contiene errores, esa es la prueba de su existencia. 
+El software, como ente vivo y en constante progreso, es susceptible de contener algunos errores: esa es la prueba de su existencia. 
 
 Pongamos nuestra inteligencia colectiva a trabajar para convertir la detección/reporte/corrección de errores del software del proyecto ALBA en un proceso de aprendizaje colaborativo y permanente. 
 
