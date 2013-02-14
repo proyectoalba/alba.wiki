@@ -4,6 +4,8 @@
 
 [[Instalación del programa]]
 
+[[Configuración del Servidor del Proyecto Alba]]
+
 [[Actualización del programa]]
 
 [[Backup y Migración a otro servidor]]
