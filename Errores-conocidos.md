@@ -10,6 +10,12 @@ https://github.com/proyectoalba/alba/issues
 
 [1. Parse error: syntax error, unexpected ',', expecting](#1.)
 
+[2. Warning: require_once(PEAR.php)](#2.)
+
+[3. Internal Server Error](#3.)
+
+[4. Error de php.ini:](#4.)
+
 <a name="0."/>
 ## 0. No veo imágenes ni estilos correctamente ##
 
@@ -60,14 +66,16 @@ Si visualiza este error (por ejemplo ejecutar desde la línea de comandos el sym
 Se debe a que no tiene instalado el cliente para línea de comando de php5. (ej: paquete en debian php5-cli)
 También puede deberse a que esté usando php4.
 
-## 2) Warning: require_once(PEAR.php) ##
+<a name="2."/>
+## 2. Warning: require_once(PEAR.php) ##
 
     Warning: require_once(PEAR.php): failed to open stream: No such file or directory in /var/www/alba/dist/phing.sandbox/lib/Zip.php on line 21
     Fatal error: require_once(): Failed opening required 'PEAR.php' (include_path='/var/www/alba/alba/lib:/var/www/alba/alba/apps//lib::/var/www/alba/dist/symfony-0.6.2/lib/vendor:/var/www/alba/alba/bin/../lib:bin/lib:.:/usr/share/php:/usr/share/pear') in /var/www/alba/dist/phing.sandbox/lib/Zip.php on line 21
 
 Se debe a que no tiene instalado Pear (ej: paquete de debian php-pear)
 
-## 3) Internal Server Error ##
+<a name="3."/>
+## 3. Internal Server Error ##
 
 Si al entrar al sitio visualiza este error:
 
@@ -97,7 +105,8 @@ Otro posible error es que no tenga configurado en el Apache la opción:
 
 **Nota:** recuerde que estas acciones se deben realizar como usuario **root** en el sistema.
 
-## 4) Error de php.ini: ##
+<a name="4."/>
+## 4. Error de php.ini: ##
 
     Configuration file "/home/vlad/alba/alba/data/symfony/config/php.yml"
     specifies that php.ini "magic_quotes_gpc" key must be set to "".
