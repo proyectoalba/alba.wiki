@@ -1,13 +1,17 @@
 # Errores conocidos 
 
-Puede encontrar acá una lista de errores conocidos en los que se estamos trabajando para tratar de que sean corregidos en próximas versiones del software. Por favor, revise si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
+> Puede encontrar acá una lista de errores conocidos en los que se estamos trabajando para tratar de que sean corregidos en próximas versiones del software. Por favor, revise si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
 
 https://github.com/proyectoalba/alba/issues
 
 > El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores  a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
 
+[0. No veo imágenes ni estilos correctamente](#0.)
 
-## 0) No veo imágenes ni estilos correctamente ##
+[1. Parse error: syntax error, unexpected ',', expecting](#1.)
+
+<a name="0."/>
+## 0. No veo imágenes ni estilos correctamente ##
 
 Recuerde ejecutar la tarea *symfony plugin:publish-assets* . Su omisión puede ser una de las causas del problema.
 
@@ -46,8 +50,8 @@ Puede también copiar los archivos (en Windows) en el directorio web. En este ca
 
 De esta forma se restablecen las imágenes y estilos correctamente de la apliación web.
 
-
-## 1) Parse error: syntax error, unexpected ',', expecting ##
+<a name="1."/>
+## 1. Parse error: syntax error, unexpected ',', expecting ##
 
 Si visualiza este error (por ejemplo ejecutar desde la línea de comandos el symfony):
 
