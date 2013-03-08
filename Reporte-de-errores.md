@@ -9,7 +9,7 @@ https://github.com/proyectoalba/alba/issues
 
 Para enviar un nuevo error, ingrese al sistema en **modo depuración** usando el entorno de desarrollo (**dev**) así puede ver un mensaje detallado de los errores del tipo "Internal Server Error" y obtener un registro en un archivo de log.
 
-    Recuerde que el directorio log debe tener los permisos suficientes para que la aplicación pueda crear el archivo.
+>Recuerde que el directorio log debe tener los permisos suficientes para que la aplicación pueda crear el archivo.
 
 El URL de la aplicación en modo de producción se compone de la siguiente forma (dependiendo de la instalación):
 
