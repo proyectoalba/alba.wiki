@@ -18,6 +18,14 @@
 
 [8. Limite de memoria de php](#8.)
 
+[9. Hosting no tiene habilitado algunas funciones como ini_set](#9.)
+
+[10. Deprecated: Function eregi() is deprecated](#10.)
+
+[11. Pantalla en blanco al ingresar](#11.)
+
+***
+
 > Puede encontrar acá una lista de errores conocidos en los que se estamos trabajando para tratar de que sean corregidos en próximas versiones del software. Por favor, revise si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
 
 https://github.com/proyectoalba/alba/issues
@@ -175,7 +183,8 @@ El archivo php.ini puede buscarlo en:
  - Windows: c:\windows\php.ini
  - Lamp en Linux: /opt/lampp/etc
 
-## 9) Hosting no tiene habilitado algunas funciones como ini_set ##
+<a name="9."/>
+## 9. Hosting no tiene habilitado algunas funciones como ini_set ##
 
 El error que muestra en pantalla es:
 
@@ -187,20 +196,22 @@ El error que muestra en pantalla es:
 Hasta el momento la única solución que existe es cambiar de hosting o pedir que habiliten esas funciones.
 El problema este es que Symfony necesita estas funciones para poder actuar correctamente.
 
-## 10) Deprecated: Function eregi() is deprecated ##
+<a name="10."/>
+## 10. Deprecated: Function eregi() is deprecated ##
 
 [Leer mas](http://devthought.com/tumble/2009/06/fix-ereg-is-deprecated-errors-in-php-53/)
 
 Gracias Héctor González por enviar la solución
 
-## 11) Pantalla en blanco al ingresar ##
+<a name="11."/>
+## 11. Pantalla en blanco al ingresar ##
 
 Una de las posibles causas de éste error es que no se tenga acceso para escribir en los directorios **cache** y **log** que se encuentran en la raíz del proyecto.
 Verificar que tenga los permisos suficientes para crear archivos en esos dos directorios para el usuario que se ejecuta el servidor web (*www-data* en debian/ubuntu, *httpd* en fedora/redhat).
 
 Pruebe ejecutar la tarea *symfony project:permissions*
 
-Siempre intente ejecutar el sistema el modo depuración cuando ocurre éste problema como se indica en ReporteDeErrores
+Siempre intente ejecutar el sistema el modo depuración cuando ocurre éste problema como se indica en la sección de [[Reporte de Errores]].
 
 
 
