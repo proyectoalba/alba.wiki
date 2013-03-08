@@ -1,11 +1,5 @@
 # Errores conocidos 
 
-> Puede encontrar acá una lista de errores conocidos en los que se estamos trabajando para tratar de que sean corregidos en próximas versiones del software. Por favor, revise si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
-
-https://github.com/proyectoalba/alba/issues
-
-> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores  a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
-
 [0. No veo imágenes ni estilos correctamente](#0.)
 
 [1. Parse error: syntax error, unexpected ',', expecting](#1.)
@@ -15,6 +9,20 @@ https://github.com/proyectoalba/alba/issues
 [3. Internal Server Error](#3.)
 
 [4. Error de php.ini:](#4.)
+
+[5. Errores 404 (Not Found):](#5.)
+
+[6. Error 500](#6.)
+
+[7. PHP con safe_mode = on](#7.)
+
+[8. Limite de memoria de php](#8.)
+
+> Puede encontrar acá una lista de errores conocidos en los que se estamos trabajando para tratar de que sean corregidos en próximas versiones del software. Por favor, revise si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
+
+https://github.com/proyectoalba/alba/issues
+
+> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto Github, creado por los _padres_ de Linux. Animamos a los usuarios y desarrollodores  a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
 
 <a name="0."/>
 ## 0. No veo imágenes ni estilos correctamente ##
@@ -115,11 +123,13 @@ Otro posible error es que no tenga configurado en el Apache la opción:
 A partir de la versión de symfony 0.6.3 es necesario cambiar la configuración del php.ini.
 (si no tiene acceso sobre ese archivo, debe hacerlo desde un .htaccess)
 
-## 5) Errores 404 (Not Found): ##
+<a name="5."/>
+## 5. Errores 404 (Not Found): ##
 
 Si bien debe tener instalado el mod_rewrite del Apache, compruebe que en la configuración del virtual host, en el directorio, tenga la opción *AllowOverride All* para que sean procesadas las directivas del archivo .htaccess.
 
-## 6) Error 500 ##
+<a name="6."/>
+## 6. Error 500 ##
 
 Por favor compruebe si en el log del apache encuentra el siguiente texto:
 
@@ -130,11 +140,13 @@ Si lo encontró, la solución es que use el siguiente en el vhost:
     Options Indexes ExecCGI Includes SymLinksIfOwnerMatch
     AllowOverride Indexes AuthConfig FileInfo Limit
 
-## 7) PHP con safe_mode = on ##
+<a name="7."/>
+## 7. PHP con safe_mode = on ##
 
 Si esta corriendo php con la opción *safe_mode = on* y obtiene mensajes de warning acerca de no poder usar *chmod* o *mkdir*; deberá evaluar el poder cambiar esa opción, debido a que en ciertos lugares del sistema se utilizan crear directorios (Eje Biblioteca de archivos).
 
-## 8) Limite de memoria de php ##
+<a name="8."/>
+## 8. Limite de memoria de php ##
 
 Algunos de los paquetes de instalación del tipo LAMP o XAMP como diferentes versiones de php contiene por defecto un límite de memoria de ejecución de los scripts muy bajo para correr el sistema de Gestión Educativa Alba.
 Si ud. visualiza el siguiente error, por ejemplo al ejecutar la instalación automática con el alba_loader:
