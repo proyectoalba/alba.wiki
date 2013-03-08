@@ -1,11 +1,11 @@
 # Reporte de errores #
+
+> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto [Github](https://github.com) , creado por los _padres_ de Linux. Animamos a los usuarios y desarrolladores a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente. El cuidado/mantenimiento/mejora del código de ALBA es una responsabilidad compartida por todos y todas!
+
 Antes de reportar un error de ALBA, por favor revise la lista de [tickes activos](https://github.com/proyectoalba/alba/issues?state=open) para comprobar si ya ha sido reportado.
 Revise también los [Errores conocidos](Errores-conocidos), en los que se estamos trabajando para tratar de que sean corregidos en próximas versiones del software. Por favor, revise si el error que encontró se encuentra en dicha lista. Si no es el caso, la comunidad del Proyecto Alba en general y sus desarrolladores en particular agradecerán que se tome la molestia de informar del error encontrado accediendo a :
 
 https://github.com/proyectoalba/alba/issues
-
-> El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto [Github](https://github.com) , creado por los _padres_ de Linux. Animamos a los usuarios y desarrolladores a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente. El cuidado/mantenimiento/mejora del código de ALBA es una responsabilidad compartida por todos y todas!
-
 
 Para enviar un nuevo error, ingrese al sistema en **modo depuración** usando el entorno de desarrollo (**dev**) así puede ver un mensaje detallado de los errores del tipo "Internal Server Error" y obtener un registro en un archivo de log.
 
