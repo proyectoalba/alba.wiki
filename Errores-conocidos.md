@@ -62,8 +62,9 @@ Para evitar este problema, compruebe que estén creados los enlaces simbólicos 
     -rw-r--r-- 1 ragnarok ragnarok  391 feb 28  2012 unavailable.html
     drwxrwxrwx 5 ragnarok ragnarok 4096 sep 23 17:44 uploads
 
+Si tenemos acceso al terminal de comandos del servidor en que está alojado nuestro Proyecto Alba, podemos resolver el problema sencillamente como [nos muestran en esta conversación sliria y ftoledo](https://github.com/proyectoalba/alba/issues/25)
 
-Puede también copiar los archivos (en Windows) en el directorio web. En este caso es fundamental reemplazar el archivo-enlace simbólico dañado por el directorio (y su contenido) al que este apuntaba desde el directorio /web :
+Alternativamente, podemos reparar la inconsistencia de los enlaces simbólicos copiando las carpetas a las que apuntan en el directorio web. En este caso es fundamental reemplazar el archivo-enlace simbólico dañado por el directorio (y su contenido) al que este apuntaba desde el directorio /web :
 
 - sf -> ../lib/vendor/symfony/data/web/sf/
 - sfMediaLibraryPlugin -> ../plugins/sfMediaLibraryPlugin/web
