@@ -14,3 +14,8 @@ Para la instalación del Proyecto ALBA, se requiere de un servidor web al que te
 
 
  
+Recién se planteó  el caso de la compatibilidad con RedHat/CentOS, dentro de la familia GNU/Linux.
+
+Lo que hicimos desde la comunidad Alba para chequearlo fue usar Virtual Box para poder comprobar de forma sencilla y virtual, ahorrando en recursos hardware. El resultado fue positivo. Se verificó, como era de esperar,  la compatibilidad del software desarrollado principalmente en la rama Debian de la familia GNU/Linux. 
+
+Si tuviste ocasión de comprobar el buen funcionamiento del Proyecto Alba en algun sistema operativo que no se mencione más arriba, por favor comunicanoslo en la lista de correo-e o mejor aún, informa tu mismo editando este wiki Manual !
