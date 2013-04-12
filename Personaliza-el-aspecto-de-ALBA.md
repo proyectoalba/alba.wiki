@@ -4,7 +4,7 @@ Si se quiere se puede modificar fácilmente algunos elementos del diseño de Alb
 
 La imagen de cabecera _(Header)_ puede ser sustiuida por otra. Basta con localizarla en la siguiente ruta de archivo :
 
-    /alba/web/images/index_1x1.png
+    /alba/web/images/gui/index_1x1.png
 
 
 ## Modificar el icono de página
