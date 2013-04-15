@@ -92,11 +92,11 @@ El proceso de la instalación de ALBA  consta de 3 pasos:
 3. Cargar una base de datos inicial 
 
 
-El punto de partida es obtener la última versión del software desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en una computadora en la que previamente hemos dispuesto una plataforma de funcionamiento de aplicaciones web.
+El punto de partida es obtener la última versión del software desde el repositorio [Github](http://es.wikipedia.org/wiki/Github), para poder instalarlo de forma local en una computadora en la que previamente hemos dispuesto una plataforma de funcionamiento de aplicaciones web. Dependiendo del uso que queramos darle al software, descargaremos el código fuente del Proyecto Alba de una forma o de otra (obteniendo el mismo resultado).
 
 
 **Descargar el código fuente** desde el repositorio de _GitHub_
-_(si tiene pensado participar del desarrollo)_
+_(si tiene pensado participar del desarrollo, por un camino algo más largo)_
 
 La siguiente tarea a realizar es obtener el código fuente desde el repositorio de _GitHub_, estando parados en el directorio /var/www debemos escribir:
 
@@ -104,7 +104,7 @@ La siguiente tarea a realizar es obtener el código fuente desde el repositorio 
 
 
 **Descargar el código fuente** desde el paquete comprimido en _GitHub_
-_(si solo desea ejecutar la aplicación)_
+_(si solo desea ejecutar la aplicación, por el camino más corto y habitual)_
 
 Descargar desde el siguiente enlace y descomprimir:
 
