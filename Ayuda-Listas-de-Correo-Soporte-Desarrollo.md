@@ -14,6 +14,17 @@ https://lists.ourproject.org/mailman/listinfo/alba-desarrollo
 
 Lista de desarrollo. Aquí podrán ver toda la vida del desarrollo del sistema, los commits del código fuente y la evolución del proyecto. Si sos desarrollador y tenés ganas de colaborar, ésta es tu lista! 
 
+----
+> … ya me suscribi a las listas, pero donde veo los mensajes que han enviado en el pasado?
+
+tecleando en tu buscador preferido 
+
+    -SVN informes [Alba-usuario] [Alba-desarrollo] site:ourproject.org
+
+encontrarás los hilos de correos pasados en ambas listas ( usuario y desarrollo) que no atañen a la fase germinal de desarrollo del Proyecto Alba (que utilizó la herramienta en ese momento SVN , antes de que migraramos a Github.com )
+
+----
+
 ## Canal de Chat (IRC) ##
 
 Estamos conectados al canal de IRC en freenode:
