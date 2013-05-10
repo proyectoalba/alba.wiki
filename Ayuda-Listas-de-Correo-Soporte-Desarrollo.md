@@ -19,7 +19,7 @@ Lista de desarrollo. Aquí podrán ver toda la vida del desarrollo del sistema, 
 
 tecleando en tu buscador preferido 
 
-    informes -SVN [Alba-usuario] [Alba-desarrollo] site:ourproject.org
+    informes -SVN [Alba-usuario] [Alba-desarrollo] site:ourproject.org/pipermail/alba-*
 
 encontrarás los hilos relacionados con 'informes', de correos pasados en ambas listas ( usuario y desarrollo) que no atañen a la fase germinal de desarrollo del Proyecto Alba (que utilizó la herramienta en ese momento SVN , antes de que migraramos a Github.com )
 
