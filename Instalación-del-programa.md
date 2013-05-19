@@ -12,6 +12,7 @@ Para la instalación del Proyecto ALBA, se requiere de un servidor web al que te
 
 * ## [[ Instalación en Windows ]]
 
+* ## [[ Instalación en local FTP al Servidor de Hosting ]]
 
 ---- 
 
