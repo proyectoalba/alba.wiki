@@ -1,4 +1,3 @@
-
 Lo habitual en los planes de Hosting más populares es que, por motivos de seguridad no se proporcione al cliente el acceso al servidor mediante protocolo SSH. En este caso, alternativamente podemos realizar la instalación mediante protocolo FTP, "subiendo" de forma sencilla la aplicación al servidor que la va a alojar desde nuestra computadora.
 Ello no debería ser un obstáculo para poder instalar el Proyecto Alba en nuestro Hosting. 
 
@@ -20,7 +19,7 @@ De forma similar a como haríamos para hacer un backup, procedemos al volcado de
 
 ## Subida de la base datos local al Hosting
 
-Mediante 
+Mediante [phpMyAdmin](http://es.wikipedia.org/wiki/PhpMyAdmin) importamos la base datos ( _backup_alba.sql_ ) que generamos en el paso anterior
 
 
 ## Subida de los archivos del programa via FTP al Hosting
