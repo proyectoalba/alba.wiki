@@ -25,7 +25,7 @@ Mediante [phpMyAdmin](http://es.wikipedia.org/wiki/PhpMyAdmin) _importamos_: la 
 
 ## Subida de los archivos del programa via FTP al Hosting
 
-A continuación mediante cualquier aplicación de transmisión de ficheros (FTP), nuestra preferida es [FileZilla]((http://es.wikipedia.org/wiki/Filezilla), procedemos a subir los ficheros de la aplicación, desde nuestro disco duro al servidor del servicio de Hosting al que confiamos la publicación.
+A continuación mediante cualquier aplicación de transmisión de ficheros (FTP), nuestra preferida es [FileZilla](http://es.wikipedia.org/wiki/Filezilla), procedemos a subir los ficheros de la aplicación, desde nuestro disco duro al servidor del servicio de Hosting al que confiamos la publicación.
 
 Una vez finalizada la transmisión de archivos, el Poyecto Alba debería estar accesible para todos y todas en Internet, tecleando la dirección web pertinente en nuestro navegador. Por ejemplo :
 
