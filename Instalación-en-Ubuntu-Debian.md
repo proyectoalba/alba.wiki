@@ -389,7 +389,7 @@ Una vez que terminamos con todas las configuraciones, lanzamos la tarea para car
 
 > **NOTA 1:** _Esta tarea siempre elimina todos los datos de la base e instala los datos de ejemplo desde cero._ **NO UTILIZE NUNCA ESTA TAREA EN PRODUCCION.**
 
-> **NOTA 2:** _Si no quiere cargar los datos de ejemplo, y prefiere iniciar una base de datos 'vacía', use el siguiente comando ./symfony propel:build-all en vez de ./symfony propel:build-all-load ._ 
+> **NOTA 2:** _Si no quiere cargar los datos de ejemplo, y prefiere iniciar una base sin los datos de ejemplo que se presentan por defecto, siga estas_ [[instrucciones acá|AlbaHack2 : cargando la base sin datos de ejemplo .]]
 
     ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony propel:build-all-load
     >> schema    converting "/var/www/alba/config/schema.yml" to XML
