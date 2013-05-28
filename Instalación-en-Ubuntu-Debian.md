@@ -387,7 +387,9 @@ Debemos ejecutar tambien, la tarea para que Symfony nos cree los directorios cor
 
 Una vez que terminamos con todas las configuraciones, lanzamos la tarea para cargar una base de datos inicial:
 
-> **IMPORTANTE:** _Esta tarea siempre elimina todos los datos de la base e instala los datos de ejemplo desde cero._ **NO UTILIZE NUNCA ESTA TAREA EN PRODUCCION.**
+> **NOTA 1:** _Esta tarea siempre elimina todos los datos de la base e instala los datos de ejemplo desde cero._ **NO UTILIZE NUNCA ESTA TAREA EN PRODUCCION.**
+
+> **NOTA 2:** _Si no quiere cargar los datos de ejemplo, y prefiere iniciar una base de datos 'vacía', use el siguiente comando ./symfony propel:build-all en vez de ./symfony propel:build-all-load ._ 
 
     ftoledo@ntbkragnarok:/var/www/alba$ sudo ./symfony propel:build-all-load
     >> schema    converting "/var/www/alba/config/schema.yml" to XML
