@@ -1,0 +1,3 @@
+Problema... instala la versión 1.1 ...
+
+### git checkout develop ?!
