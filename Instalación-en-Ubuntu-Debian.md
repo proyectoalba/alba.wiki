@@ -110,7 +110,7 @@ Descargar desde el siguiente enlace y descomprimir:
 
 https://github.com/proyectoalba/alba/archive/develop.zip
 
-Independientemente del método escogido para la de descarga del software, si ingresamos al directorio alba,  visualizaremos un listado similar al siguiente:
+Independientemente del método escogido para la descarga del software, si ingresamos al directorio alba,  visualizaremos un listado similar al siguiente:
 
      ftoledo@ntbkragnarok:/var/www$ cd alba
      ftoledo@ntbkragnarok:/var/www/alba$ sudo ls -l
