@@ -1,6 +1,6 @@
 # Errores conocidos 
 
-[0. No veo imágenes ni estilos correctamente](#0.)
+[0. Error:"el campo provincia es obligatorio"(No veo imágenes ni estilos correctamente)](#0.)
 
 [1. Parse error: syntax error, unexpected ',', expecting](#1.)
 
@@ -33,7 +33,9 @@ https://github.com/proyectoalba/alba/issues
 > El Proyecto Alba se desarrolla en el seno del sistema de control de versiones de código abierto [Github](http://github.com). Animamos a los usuarios y desarrolladores  a que contribuyan al crecimiento del Proyecto Alba participando desde _Github_ con sus comentarios, sugerencias, reporte de errores y contribuciones al código fuente.
 
 <a name="0."/>
-## 0. No veo imágenes ni estilos correctamente ##
+## 0. Error:"el campo provincia es obligatorio"(No veo imágenes ni estilos correctamente) ##
+
+Al cargar un nuevo alumno o docente, la aplicación nos devuelve un mensaje de error: _el campo provincia es obligatorio_ . ( videosecuencia del problema acá: http://db.tt/XxKlILrC )
 
 Recuerde ejecutar la tarea *symfony plugin:publish-assets* . Su omisión puede ser una de las causas del problema.
 
