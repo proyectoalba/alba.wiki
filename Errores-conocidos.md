@@ -39,7 +39,9 @@ Al cargar un nuevo alumno o docente, la aplicación nos devuelve un mensaje de e
 
 Recuerde ejecutar la tarea *symfony plugin:publish-assets* . Su omisión puede ser una de las causas del problema.
 
-En otros casos, en instalaciones realizadas en remoto desde sistemas no basados en Linux hacia servidores Linux, puede que la estructura de directorios y archivos de la aplicación no sea respetada. Ello provoca un problema con la carga de Java Scripts (JS) y hojas de estilo (CSS), reflejándose en una pérdida de la estética y el estilo de la aplicación, sin llegar a bloquear del todo su funcionamiento.
+En otros casos, en instalaciones realizadas en remoto desde sistemas no basados en Linux hacia servidores Linux, puede que la estructura de directorios y archivos de la aplicación no sea respetada, y quede incompleta.
+
+ Ello provoca un problema con la carga de Java Scripts (JS) y hojas de estilo (CSS), reflejándose en una pérdida de la estética y el estilo de la aplicación, sin llegar a bloquear del todo su funcionamiento.
 
 Para evitar este problema, compruebe que estén creados los enlaces simbólicos (en Linux se indican con la sintaxis _-> .._ ) 
  
