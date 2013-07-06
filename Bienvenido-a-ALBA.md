@@ -9,7 +9,7 @@
 
 ###    Licencia del documento
 
-   'Manual del Usuario de ALBA' es: Licencia Creative Commons
+   _Manual del Usuario de ALBA_ es: Licencia Creative Commons
    Atribución - CompartirDerivadasIgual 2.5 Argentina
 
    La presente obra está liberada bajo una Licencia Creative
