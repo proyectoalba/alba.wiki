@@ -39,7 +39,9 @@ Al cargar un nuevo alumno o docente, la aplicación nos devuelve un mensaje de e
 
 Recuerde ejecutar la tarea *symfony plugin:publish-assets* . Su omisión puede ser una de las causas del problema.
 
-En otros casos, en instalaciones realizadas en remoto desde sistemas no basados en Linux hacia servidores Linux, puede que la estructura de directorios y archivos de la aplicación no sea respetada, y quede incompleta.
+En otros casos, en instalaciones realizadas en remoto desde sistemas no basados en Linux hacia servidores Linux, puede que la estructura de directorios y archivos de la aplicación no sea respetada, y quede incompleta:
+
+[[/img/errores/ALBA - Error - Campo Provincia Obligatorio.png]]
 
  Ello provoca un problema con la carga de Java Scripts (JS) y hojas de estilo (CSS), reflejándose en una pérdida de la estética y el estilo de la aplicación, sin llegar a bloquear del todo su funcionamiento.
 
