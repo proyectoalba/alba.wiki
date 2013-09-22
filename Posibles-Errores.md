@@ -1,7 +1,4 @@
-Como dijo el filósofo
->Pienso, luego existo !
-
-_El software, como ente vivo y en constante progreso, es susceptible de contener algunos errores: esa es la prueba de su existencia._
+_El software, como ente vivo y en permanente construcción, es susceptible de contener algunos errores: esa es la prueba de su existencia._
 
 Por favor, verifica que el error que encontraste no fue detectado ya, y comprueba posibles soluciones o alternativas :
 
