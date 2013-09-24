@@ -1,3 +1,5 @@
+> NOTA: el soporte a sistema privativos se ha ido reduciendo progresivamente. Las última versión comprobada es Windows XP.
+
 Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación haciendo clic aquí.](http://www.youtube.com/watch?v=zFUT2boFCNE&feature=share&list=UUbQw3N7lOQqb_SwgXMK9vqQ )
 
      > Nota: Recordamos que el sistema ha sido probado en la versión XP y Windows 7.
