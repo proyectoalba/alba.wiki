@@ -1,4 +1,4 @@
-> NOTA: el soporte a sistema privativos se ha ido reduciendo progresivamente. Las última versión comprobada es Windows XP.
+> NOTA: el soporte a sistema privativos se ha ido reduciendo progresivamente. Las última versión comprobada es Windows XP . ATENCIÓN!  Se recomienda el uso de software libre.
 
 Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación haciendo clic aquí.](http://www.youtube.com/watch?v=zFUT2boFCNE&feature=share&list=UUbQw3N7lOQqb_SwgXMK9vqQ )
 
