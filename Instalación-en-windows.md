@@ -1,4 +1,5 @@
 > NOTA: el soporte a sistema privativos se ha ido reduciendo progresivamente. Las última versión comprobada es Windows XP . ATENCIÓN!  Se recomienda [[el uso de software libre|Instalación-del-programa]].
+> NOTA 2: Este tutorial se considera obsoleto. La sección que hace referencia al *alba_loader.txt* no debe ser tenida en cuenta a partir de Alba 1.2.
 
 Puede encontrar un [videotutorial (YouTube) sobre el proceso de instalación haciendo clic aquí.](http://www.youtube.com/watch?v=zFUT2boFCNE&feature=share&list=UUbQw3N7lOQqb_SwgXMK9vqQ )
 
