@@ -1,3 +1,7 @@
+   [Acá se puede ver un videotutorial introducción al sistema](https://www.youtube.com/watch?v=bO5bZD-ZUYw)
+
+   [Y acá se puede acceder a la maqueta puesta a disposición online para pruebas](http://demo.proyectoalba.com.ar/alba)
+
    La interfaz de [[alba.jpg|width=50px]] está compuesta por diversos elementos 
    gráficos con características que se detallan a continuación. Es
    importante recordar que, como se trata de una aplicación cuyo
