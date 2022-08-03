@@ -1,9 +1,7 @@
 [[alba.jpg|width=100px]]
 
-# http://proyectoalba.com.ar
 
-
-## [http://pressenter.com.ar](http://www.pressenter.com.ar/training/proyecto-alba)
+## [http://pressenter.com.ar](http://www.pressenter.com.ar)
 
 [[Bienvenido a ALBA ]]
 
